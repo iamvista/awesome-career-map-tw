@@ -13,11 +13,11 @@
 - ⭐ [上班族的年度回顾怎么写？别再只写感想和愿望清单：把工作与生活一起覆盘，订出追得了的新年计划](https://www.vista.tw/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：用 AAR、KPT 与 OKR 把工作和生活一起覆盘，写出追得了的新年目标
 - ⭐ [推石头的人不一定在受罚：读蒋甲的《轻松自律》，谈我对自律的看法](https://www.vista.tw/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：撑得久靠的不是意志力，而是乐趣、系统与单一行动目标
 - ⭐ [专注力是你最珍贵的资产：《谁也偷不走你的专注力》读书心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：专注力不是被偷走而是被自己交出去，学会把它守回来
+- ⭐ [超越工具：建立持久的时间管理习惯（线上迷你课）](https://share.minicoursegenerator.com/-638741370857962175)（课程）：五章十九课，从自我认知、优先顺序到日常习惯，练出撑得住的时间管理
 - [我读《能量复利》：电商人最会算复利，却最晚算到自己](https://www.vista.tw/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：把精力当成会复利的资本来管理，先算清楚自己每天的能量帐
 - [目标拆解九宫格](https://lab.vista.tw/m/mandala/)（工具，2026）：把年度大目标摊成八个领域、六十四件事，找出最该先做的那件
 - [自律不是苦行，是自由的乘法：听刘奕酉谈《自律到自由的本事》](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：自律不是苦行，从最低有效自律开始，换来更多自由
 - [《聚焦 20% 高密度工作力：学会「挑工作做」，用最少时间得到最大成效》推荐序：告别完美主义，做一个高密度工作者](https://www.vista.tw/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2025）：学会挑工作做、告别完美主义，用最少时间得到最大成效
-- [「慢一秒钟」哲学：追求快慢有致的节奏](https://www.vista.tw/blog/slow-down-for-a-second-philosophy-1?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2025）：多工成为常态时刻意慢一秒，找回快慢有致的工作节奏
 
 看这一站的全部资源：[第 02 站｜时间与精力管理](../stations/02-time.md)
 

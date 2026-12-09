@@ -30,11 +30,11 @@
 - ⭐ [やったからといって、うまくいったとは限らない：会社員、学生、事件受信者が実践できる3つの仕事習慣](https://www.vista.tw/ja/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：着手前に確認し、途中で自分から報告し、納品時に要約を添える。成果を上司に認めてもらうための習慣。
 - ⭐ [Vista ニュースレター No.166：終わったことは、うまくできたことではない](https://iamvista.substack.com/p/vista-no166)（2026）：着手前に3つの質問、途中で報告、納品時に要約。3つのテンプレート付き。
 - ⭐ [集中力はあなたの最も貴重な財産です：「あなたの集中力は誰にも盗めない」の読書体験談](https://www.vista.tw/ja/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：集中力は奪われるのではなく自分から差し出している。それを取り戻す方法を学ぶ。
+- ⭐ [ツールを超えて：続く時間管理の習慣をつくる（オンラインミニ講座）](https://share.minicoursegenerator.com/-638741370857962175)（講座）：5章19レッスン。自己理解と優先順位から日々の習慣まで、続けられる時間管理を身につける
 - [Vista ニュースレター No.135：AI 時代の知識管理術](https://iamvista.substack.com/p/vista-no135ai)（2026）：知識管理の重点は集めることから引き出すことへ。毎日実際にやっている四つのことも紹介。
 - [盲点チェッカー](https://lab.vista.tw/blindspot/)（ツール、2026）：AI に任せる前に、読み手、形式、譲れない線、制約を補っておけば、直しが十回減る。
 - [読んだあと忘れるのは記憶力が悪いからではない：すべての本を行動のための「アウトプットノート」に変える](https://www.vista.tw/ja/blog/output-note?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：読んだそばから忘れるのはインプットだけだから。アウトプットノートで本を行動に変える。
 - [アウトプットノートメーカー](https://lab.vista.tw/m/output-note/)（ツール、2026）：読み終えた本の要点を短い文に凝縮し、一つずつ具体的な仕事の行動につなげる。
-- [『You Just Look Hard』の読書体験記：AI時代、偽りの努力にエネルギーを飲み込まれないように](https://www.vista.tw/ja/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：見せかけの努力を見抜き、無駄な不安をやめて、本当に成果が出るところに力を使う。
 
 このステップのすべてのリソース：[ステップ 01｜効率と仕事の進め方](../stations/01-efficiency.md)
 

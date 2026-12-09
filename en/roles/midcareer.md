@@ -13,13 +13,13 @@ Follow the stations in this order. Pick a few items at each station, and open th
 Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.
 
 - ⭐ [AI transformation course for middle and high school students: Your experience is the most lacking golden asset of AI](https://www.vista.tw/en/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Experience, intuition and trust are assets AI lacks, and mid-career and older workers can take the lead.
+- ⭐ [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) (Course): Seven chapters, 18 lessons on bringing AI into your daily workflow and staying competitive in your career
 - [A stepping stone, it doesn’t look like the destination](https://www.vista.tw/en/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): When the goal is ambitious, don't force it into milestones; watch for stepping stones that look like detours.
 - [The more accurately the goal is set, the further away from greatness? Read "Why Greatness Cannot Be Planned"](https://www.vista.tw/en/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Goals set too precisely tie your hands; build options for the next step through exploration and novelty.
 - [I read "The Age of Computing Power": Use the Industrial Revolution as a mirror to see clearly which side you are on](https://www.vista.tw/en/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Use the Industrial Revolution as a mirror to see which side of the great AI divergence you should stand on.
 - [Think about your retreat before you dare to move forward: Experience from reading "The Start-up of You", use the ABZ plan to treat your career as a new venture](https://www.vista.tw/en/blog/startup-of-you-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Run your career like a new venture: an ABZ plan gives you a fallback so you dare to push forward.
 - [Book review of "Open to Work": When AI starts to take over your job, what value will you have left?](https://www.vista.tw/en/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): As AI takes over part of your work, take stock of the value you still bring and the skills you need to add.
 - [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/) (Slides, 2026): Before teaching yourself vibe coding after work, judge whether AI can actually build your idea.
-- [Vista Newsletter No.133: When Answers Become Cheap, Judgment Is Your Only Compounding Asset](https://iamvista.substack.com/p/vista-no133) (2026): Train judgment through attention, micro-decisions and rehearsal, with a 90-minute weekly practice.
 
 Everything at this station: [Station 08 · Salary Talks, Job Changes and Career Planning](../stations/08-career.md)
 
@@ -29,12 +29,12 @@ Use AI to break down your workflow and hand off chores, while building the judgm
 
 - ⭐ [AI transformation course for middle and high school students: Your experience is the most lacking golden asset of AI](https://www.vista.tw/en/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Experience, intuition and trust are assets AI lacks, and mid-career and older workers can take the lead.
 - ⭐ [EP163 | Personal Branding Expert Vista Cheng on AI and Job Hunting: Self-Marketing Strategies for the AI Era | Workplace Ice Cream](https://www.youtube.com/watch?v=R-gHyc9mRo8) (Interview · 品碩創新・職場冰淇淋, 2024): How to write a resume and market yourself in the AI era, also useful for mid-career job changers.
+- ⭐ [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) (Course): Seven chapters, 18 lessons on bringing AI into your daily workflow and staying competitive in your career
 - [I read "The Age of Computing Power": Use the Industrial Revolution as a mirror to see clearly which side you are on](https://www.vista.tw/en/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Use the Industrial Revolution as a mirror to see which side of the great AI divergence you should stand on.
 - [Anthropic's listing application form S-1 vernacular interpretation: In more than 300 pages of documents, seven things that office workers should understand in the AI era](https://www.vista.tw/en/blog/anthropic-s1-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Read Anthropic's IPO filing to understand the logic of the AI industry and what it means for work.
 - [Book review of "Open to Work": When AI starts to take over your job, what value will you have left?](https://www.vista.tw/en/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): As AI takes over part of your work, take stock of the value you still bring and the skills you need to add.
 - [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/) (Slides, 2026): Before teaching yourself vibe coding after work, judge whether AI can actually build your idea.
 - [Vista Newsletter No.133: When Answers Become Cheap, Judgment Is Your Only Compounding Asset](https://iamvista.substack.com/p/vista-no133) (2026): Train judgment through attention, micro-decisions and rehearsal, with a 90-minute weekly practice.
-- [After AI makes answers cheap, what is really scarce is a sense of direction: reading Superagency](https://www.vista.tw/en/blog/superagency-direction-over-answers?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): AI makes answers cheap; what is truly scarce is a sense of which way to go.
 
 Everything at this station: [Station 09 · Career Skills for the AI Era](../stations/09-ai.md)
 
@@ -42,6 +42,7 @@ Everything at this station: [Station 09 · Career Skills for the AI Era](../stat
 
 Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
 
+- ⭐ [Beyond Tools: Building Time Management Habits That Last (Online Mini Course)](https://share.minicoursegenerator.com/-638741370857962175) (Course): Five chapters, 19 lessons, from self-awareness and priorities to daily habits that keep your time management on track
 - [I read "Energy Compound Interest": E-commerce merchants are the best at calculating compound interest, but they are the last to calculate it.](https://www.vista.tw/en/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Manage energy as capital that compounds, starting with an honest account of your daily energy.
 - [Treat health as a depreciating asset: Chen Xiaowei’s “wisdom of no longer holding on” provides health risk management lessons to the sandwich generation](https://www.vista.tw/en/blog/health-as-depreciating-asset?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): After 35, treat your health as a depreciating asset: take stock, then slow the depreciation a little each day.
 - [Vista's Little Voice EP.129: How to Manage Your Time Effectively, feat. Hsiao Yi, Author of "Five-Color Time Management"](https://www.youtube.com/watch?v=yOww9WZLsFo) (Podcast · Vista Cheng, 2023): Use the five-color time management method to allocate every minute the way you allocate assets.
@@ -54,6 +55,7 @@ Everything at this station: [Station 02 · Managing Time and Energy](../stations
 
 Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 
+- ⭐ [Beyond Tools: Building Time Management Habits That Last (Online Mini Course)](https://share.minicoursegenerator.com/-638741370857962175) (Course): Five chapters, 19 lessons, from self-awareness and priorities to daily habits that keep your time management on track
 - [Vista Newsletter No.117: I Built an AI Persona Generator to Turn ChatGPT into a Team of Expert Assistants](https://iamvista.substack.com/p/vista-no117-ai-10-ai) (2026): Four steps to train ChatGPT into several expert assistants, so one person works like a team.
 - [AI Persona Generator](https://lab.vista.tw/persona/) (Tool, 2026): Create several AI persona settings in ten minutes so ChatGPT and Claude each play their own role.
 - [Vista's Little Voice EP.65: Making Good Use of the Power of Notes, feat. Chang Chun-hung, Public-Sector IT Manager](https://www.youtube.com/watch?v=M_Dw9f2oA7Y) (Podcast · Vista Cheng, 2022): A public-sector IT manager shares how he uses notes to connect learning and work.

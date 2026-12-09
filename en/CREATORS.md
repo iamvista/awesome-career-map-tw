@@ -8,4 +8,4 @@ Every resource on the map names its author. Workplace trainers, career coaches a
 
 | Author | About | Free resources |
 |---|---|---|
-| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He has been a software product manager, editor-in-chief at Business Next and product director at The Storm Media, and has taught presentations, workplace writing, time management and AI at work in companies and schools for many years. | 301 |
+| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He has been a software product manager, editor-in-chief at Business Next and product director at The Storm Media, and has taught presentations, workplace writing, time management and AI at work in companies and schools for many years. | 303 |

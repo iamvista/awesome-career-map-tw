@@ -15,11 +15,11 @@
 - ⭐ [会社員の年次振り返りはどうやって書くの？ 自分の考えや欲しいものリストをただ書き留めるのではなく、自分の仕事と生活を一緒に見直し、達成可能な新年の抱負を立てましょう。](https://www.vista.tw/ja/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AAR、KPT、OKR で仕事と生活をまとめて振り返り、追いかけられる新年の目標を書く。
 - ⭐ [石を押す人が必ずしも罰せられるわけではありません: Jia Jiang の「Easy Self-Discipline」を読んで、自己規律についての私の見解を話してください](https://www.vista.tw/ja/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：続けられるかを決めるのは意志力ではなく、楽しさと仕組み、そしてひとつに絞った行動目標。
 - ⭐ [集中力はあなたの最も貴重な財産です：「あなたの集中力は誰にも盗めない」の読書体験談](https://www.vista.tw/ja/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：集中力は奪われるのではなく自分から差し出している。それを取り戻す方法を学ぶ。
+- ⭐ [ツールを超えて：続く時間管理の習慣をつくる（オンラインミニ講座）](https://share.minicoursegenerator.com/-638741370857962175)（講座）：5章19レッスン。自己理解と優先順位から日々の習慣まで、続けられる時間管理を身につける
 - [「エネルギー複利」を読みました。電子商取引業者は複利の計算が最も得意ですが、計算するのは最後です。](https://www.vista.tw/ja/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：エネルギーを複利で増える資本として管理し、まず毎日のエネルギー収支を把握する。
 - [目標分解マンダラチャート](https://lab.vista.tw/m/mandala/)（ツール、2026）：年間の大きな目標を八つの領域と 64 の行動に広げ、まず取り組むべき一つを見つける。
 - [自己規律は禁欲ではなく、自由の増大です:「自由への自己規律」についてリウ・イーヨウの話を聞く](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：自律は苦行ではない。最小限の効果的な自律から始めて、より多くの自由を手に入れる。
 - [「20% の高強度の仕事に集中する: 「やるべき仕事を選ぶ」ことを学び、最小限の時間で最大の結果を得る」 推奨序文: 完璧主義に別れを告げて、高濃度の労働者になろう](https://www.vista.tw/ja/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：仕事を選び、完璧主義をやめて、最小の時間で最大の成果を出す。
-- [「ちょっとゆっくり」の理念：速いと遅いの両方のリズムを追求する](https://www.vista.tw/ja/blog/slow-down-for-a-second-philosophy-1?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：マルチタスクが当たり前のときこそ、意識して一秒遅くし、緩急のある仕事のリズムを取り戻す。
 
 このステップのすべてのリソース：[ステップ 02｜時間とエネルギーの管理](../stations/02-time.md)
 

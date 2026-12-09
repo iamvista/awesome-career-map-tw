@@ -28,11 +28,11 @@
 - ⭐ [做完了，不等於做好了：上班族、學生與接案者都用得上的三個工作習慣](https://www.vista.tw/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：開工先問清楚、做到一半主動回報、交件附摘要，讓成果被主管認可
 - ⭐ [Vista電子報 No.166：做完了，不等於做好了](https://iamvista.substack.com/p/vista-no166)（2026）：開工先問三個問題、中途回報、交件附摘要，附三份範本
 - ⭐ [專注力是你最珍貴的資產：《誰也偷不走你的專注力》讀書心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：專注力不是被偷走而是被自己交出去，學會把它守回來
+- ⭐ [超越工具：建立持久的時間管理習慣（線上迷你課）](https://share.minicoursegenerator.com/-638741370857962175)（課程）：五章十九課，從自我認知、優先順序到日常習慣，練出撐得住的時間管理
 - [Vista電子報 No.135：AI 時代的知識管理術](https://iamvista.substack.com/p/vista-no135ai)（2026）：知識管理的重點從收藏轉向調用，附每天實際做的四件事
 - [盲點巡查器](https://lab.vista.tw/blindspot/)（工具，2026）：交辦 AI 前先補齊受眾、格式、底線與限制，少改十遍
 - [讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：讀完就忘是只輸入不輸出，用輸出筆記把書變成行動
 - [輸出筆記器](https://lab.vista.tw/m/output-note/)（工具，2026）：讀完書把精華濃縮成短句，每條接上一個具體的工作行動
-- [《你只是看起來很努力》讀書心得：AI 時代，別讓假努力吞噬你的能量](https://www.vista.tw/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：辨識假努力、停止無謂焦慮，把力氣花在真正有產出的地方
 
 看這一站的全部資源：[第 01 站｜效率與工作方法](../stations/01-efficiency.md)
 

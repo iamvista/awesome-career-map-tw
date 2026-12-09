@@ -5767,5 +5767,43 @@
     "takeaway": "把上級交辦寫成一頁部門年度計畫，拆給團隊、每季檢討",
     "featured": false,
     "paid": true
+  },
+  {
+    "id": "builder-mini-course-time-habits",
+    "kind": "course",
+    "title": "超越工具：建立持久的時間管理習慣（線上迷你課）",
+    "url": "https://share.minicoursegenerator.com/-638741370857962175",
+    "creator": "vista",
+    "stations": [
+      "time",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie",
+      "midcareer"
+    ],
+    "takeaway": "五章十九課，從自我認知、優先順序到日常習慣，練出撐得住的時間管理",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "builder-mini-course-ai-work",
+    "kind": "course",
+    "title": "預見未來的 AI 工作術（線上迷你課）",
+    "url": "https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "manager",
+      "midcareer"
+    ],
+    "takeaway": "七章十八課，把 AI 接進日常工作流程，重塑 AI 時代的職涯競爭力",
+    "featured": true,
+    "paid": false
   }
 ]

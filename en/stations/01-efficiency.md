@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 
-80 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+81 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -109,9 +109,10 @@ The maintainer's suggested order. Skip around as you need.
 - [Claude Code × Anytype: Building a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/) (Slides, 2026): Upgrade your note-taking app into a workplace knowledge system that answers questions and takes action.
 - [Creativity Has a Method: Running the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/) (Slides, 2026): Even office workers who think they lack creativity can run all five creative steps with AI.
 
-## Free tools, guides and courses (6)
+## Free tools, guides and courses (7)
 
 - ⭐ [Should You Hand This Off?](https://lab.vista.tw/m/handoff/) (Tool, 2026): Use eight signals to decide whether to do a task yourself or delegate it, and get a delegation brief along the way.
+- ⭐ [Beyond Tools: Building Time Management Habits That Last (Online Mini Course)](https://share.minicoursegenerator.com/-638741370857962175) (Course): Five chapters, 19 lessons, from self-awareness and priorities to daily habits that keep your time management on track
 - [AI Delegation Map](https://lab.vista.tw/m/delegate/) (Tool, 2026): Sort your tasks into four quadrants and, in five minutes, get a list of what to hand to AI and what to keep.
 - [Signature Skill Recipe Card](https://lab.vista.tw/m/recipe/) (Tool, 2026): Write the work method you keep re-explaining on one card, plus a version AI can follow.
 - [Blind Spot Checker](https://lab.vista.tw/blindspot/) (Tool, 2026): Before delegating to AI, fill in audience, format, bottom lines and constraints so you revise ten times less.

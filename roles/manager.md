@@ -56,12 +56,12 @@
 
 - ⭐ [活用 AI 的起點不是挑工具，而是拆解工作流程：寫給 AI agent 與 vibe coding 元年的你](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：活用 AI 的起點不是挑工具，而是先拆解自己的工作流程
 - ⭐ [還在跟 AI 搶工作？學會帶 AI 同事，你才有被加薪與升職的資格](https://www.youtube.com/watch?v=wbxBRtS-L_E)（自製節目・Vista Cheng，2025）：別跟 AI 搶工作，學會帶 AI 同事，才有加薪升職的本錢
+- ⭐ [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（課程）：七章十八課，把 AI 接進日常工作流程，重塑 AI 時代的職涯競爭力
 - [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：讓 AI 交叉比對全年報表並壓力測試企畫，年終檢討與預算提案更有底氣
 - [AI 情報轉譯，擴大競爭力](https://www.vista.tw/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：先定義情報用途再教 AI 轉譯，讓產業資訊真正變成內部行動
 - [AI 時代的專案經理該何去何從？從日本 JSOL 一場「利益」定義之爭，看懂 PM 的五個新基本功](https://www.vista.tw/blog/ai-era-project-manager-skills?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 接手進度追蹤後，PM 的價值在翻譯業務語言與定義問題
 - [老闆與主管必讀的 BCG 新研究：AI 跑在前面的公司，改變的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 領先企業改的是工作方式，決策權、知識沉澱與評估標準都要跟著變
 - [以 AI 驅動創意，打造 Z 世代有感創新的職場解題藍圖](https://www.vista.tw/blog/second-answer-ai-creativity-gen-z?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 讓標準答案貶值，用第二答案思維做出 Z 世代有感的創新
-- [AI 委派地圖](https://lab.vista.tw/m/delegate/)（工具，2026）：把手上工作擺進四象限，五分鐘拿到該交給 AI 與該自己留的清單
 
 看這一站的全部資源：[第 09 站｜AI 時代的職場力](../stations/09-ai.md)
 

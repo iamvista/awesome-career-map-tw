@@ -58,12 +58,12 @@ AI で仕事の流れを分解して雑務を手放しつつ、AI に代えら�
 
 - ⭐ [AI を最大限に活用するための出発点は、ツールを選択することではなく、ワークフローを解体することです: AI エージェントとバイブ コーディングの初年度のあなたのために書かれました](https://www.vista.tw/ja/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI 活用の出発点はツール選びではなく、自分の仕事の流れを分解すること。
 - ⭐ [まだ AI と仕事を奪い合う？AI の同僚を率いることを学べば、昇給と昇進の資格が得られる](https://www.youtube.com/watch?v=wbxBRtS-L_E)（自主制作・Vista Cheng、2025）：AI と仕事を奪い合うのではなく、AI の同僚を率いることを学ぶことが、昇給と昇進への元手になる。
+- ⭐ [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（講座）：7章18レッスン。AI を日々の仕事の流れに組み込み、AI 時代のキャリア競争力を高める
 - [年末の振り返りレポート、AIが大いに役立つ](https://www.vista.tw/ja/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI に一年分のレポートを突き合わせさせ、企画をストレステストすれば、年末の振り返りと予算提案に自信が持てる。
 - [競争力を拡大するAIインテリジェンス翻訳](https://www.vista.tw/ja/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：情報の用途を先に定義してから AI に翻訳させ、業界情報を社内の行動に変える。
 - [AI時代にプロジェクトマネージャーはどこへ向かうべきなのか？ 日本のJSOLにおける「利益」の定義を巡る論争からPMの新たな5つの基本スキルを理解する](https://www.vista.tw/ja/blog/ai-era-project-manager-skills?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：進捗管理を AI が担うようになると、PM の価値はビジネスの言葉の翻訳と問題の定義に移る。
 - [BCG の新しい調査、上司と監督者必読: AI で時代の先を行く企業は働き方を変えています。](https://www.vista.tw/ja/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI の先行企業が変えているのは働き方そのもの。意思決定の権限、知識の蓄積、評価基準もあわせて変える必要がある。
 - [AI を使用して創造性を高め、Z 世代向けの革新的な職場の問題解決の青写真を作成します。](https://www.vista.tw/ja/blog/second-answer-ai-creativity-gen-z?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI で標準的な答えの価値は下がる。「二番目の答え」の発想で、Z 世代に響くイノベーションを生み出す。
-- [AI 委任マップ](https://lab.vista.tw/m/delegate/)（ツール、2026）：手元の仕事を4象限に並べ、5分で AI に任せるものと自分に残すもののリストを得る。
 
 このステップのすべてのリソース：[ステップ 09｜AI 時代の仕事力](../stations/09-ai.md)
 

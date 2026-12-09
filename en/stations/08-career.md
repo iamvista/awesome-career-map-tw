@@ -6,7 +6,7 @@
 
 **What this station answers**: Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.
 
-86 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+87 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -119,8 +119,9 @@ The maintainer's suggested order. Skip around as you need.
 
 - [Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding](https://slides.vista.tw/vibe-coding-idea-alignment/) (Slides, 2026): Before teaching yourself vibe coding after work, judge whether AI can actually build your idea.
 
-## Free tools, guides and courses (2)
+## Free tools, guides and courses (3)
 
+- ⭐ [AI Work Skills for the Future (Online Mini Course)](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7) (Course): Seven chapters, 18 lessons on bringing AI into your daily workflow and staying competitive in your career
 - [Output Note Maker](https://lab.vista.tw/m/output-note/) (Tool, 2026): Distill a book into short lines after reading, and connect each one to a concrete work action.
 - [Ten Ideal Selves](https://lab.vista.tw/m/ideal-self/) (Tool, 2026): Write ten versions of your ideal self and use two yardsticks, excitement and belief, to find your career north star.
 

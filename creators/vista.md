@@ -18,15 +18,15 @@
 | 站別 | 免費 | 付費 |
 |---|---|---|
 | [第 00 站｜看懂職場文化](../stations/00-culture.md) | 31 | 0 |
-| [第 01 站｜效率與工作方法](../stations/01-efficiency.md) | 80 | 0 |
-| [第 02 站｜時間與精力管理](../stations/02-time.md) | 37 | 1 |
+| [第 01 站｜效率與工作方法](../stations/01-efficiency.md) | 81 | 0 |
+| [第 02 站｜時間與精力管理](../stations/02-time.md) | 38 | 1 |
 | [第 03 站｜溝通、簡報與職場寫作](../stations/03-communication.md) | 59 | 2 |
 | [第 04 站｜向上管理與工作報告](../stations/04-managing-up.md) | 16 | 3 |
 | [第 05 站｜年終考核與目標設定](../stations/05-review.md) | 23 | 3 |
 | [第 06 站｜升遷與帶團隊](../stations/06-promotion.md) | 29 | 1 |
 | [第 07 站｜求職：履歷與面試](../stations/07-job-search.md) | 20 | 3 |
-| [第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md) | 86 | 1 |
-| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 90 | 1 |
+| [第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md) | 87 | 1 |
+| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 91 | 1 |
 
 ---
 
