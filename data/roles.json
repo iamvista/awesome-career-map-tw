@@ -1,0 +1,7 @@
+[
+  {"id": "newbie", "title": "職場新鮮人", "intro": "剛畢業或工作一到三年，想站穩腳步、學會做事方法，讓主管放心交辦。", "stations": ["culture", "efficiency", "communication", "job-search"]},
+  {"id": "staff", "title": "中堅上班族", "intro": "工作幾年，想做出成績被看見，拿到好考績，爭取升遷與加薪。", "stations": ["time", "managing-up", "review", "promotion"]},
+  {"id": "manager", "title": "新手主管", "intro": "第一次帶人，要訂目標、做考核、向上也向下溝通，還要帶團隊用好 AI。", "stations": ["promotion", "review", "communication", "ai"]},
+  {"id": "switcher", "title": "求職與轉職者", "intro": "正在找工作、想換跑道，或手上有 offer 要比較、要談薪。", "stations": ["job-search", "career", "culture", "ai"]},
+  {"id": "midcareer", "title": "職涯中場轉彎者", "intro": "工作十年以上或中高齡，想找第二曲線、經營個人品牌，或在 AI 時代重新定位。", "stations": ["career", "ai", "time", "efficiency"]}
+]

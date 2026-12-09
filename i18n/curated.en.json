@@ -1,0 +1,230 @@
+{
+  "stations": {
+    "culture": {
+      "title": "Reading Workplace Culture",
+      "solves": "The unspoken rules of the workplace, how colleagues get along and where energy drains away: understand the environment first, then decide where to put your effort.",
+      "task": "I just joined a company or changed teams and can't figure out the rules of the game here",
+      "path": [
+        "Nobody teaches the language rules at work: start by saying \"but\" one time less",
+        "Recognize the four postures of internal drain and stop replaying scenes in your head",
+        "Tell real effort from looking busy so that busyness doesn't eat your results"
+      ],
+      "exercise": {
+        "title": "Map Your Workplace",
+        "steps": [
+          "5 min: List the five people you work with most, and write one line for each on what they care about most.",
+          "5 min: Recall the last situation that left you stuck or uncomfortable. Write down the facts of what happened, then on a separate line write how you felt.",
+          "5 min: Pick one of the five and write one small thing you can do this week to make working together smoother (for example, aligning in advance or reporting back unprompted)."
+        ],
+        "done": "A relationship map of five people, plus one small action you can take this week."
+      }
+    },
+    "efficiency": {
+      "title": "Productivity and Ways of Working",
+      "solves": "Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.",
+      "task": "I'm busy every day, but when I look back I can't say what I got done",
+      "path": [
+        "Done is not the same as done well: first get clear on what the result should look like",
+        "By the fifth time you do something, turn it into a process or a tool",
+        "Protect your focus so you have time for the work that really matters"
+      ],
+      "exercise": {
+        "title": "Find Your Fifth Time",
+        "steps": [
+          "5 min: Open last week's calendar or to-do list and list every task you did more than once.",
+          "5 min: Pick the one you repeat most and write down its steps, one per line.",
+          "5 min: Next to each step, mark which could become a template, a checklist or a job for AI, and choose one step to change next week."
+        ],
+        "done": "A step list for one repeated task, with at least one step turned into a template or checklist."
+      }
+    },
+    "time": {
+      "title": "Managing Time and Energy",
+      "solves": "Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.",
+      "task": "My to-do list never ends, and I'm still thinking about work after I leave the office",
+      "path": [
+        "Eat the frog first: put the hardest task at the start of the day",
+        "Lasting discipline comes from systems and enjoyment, not willpower",
+        "Beyond time, count the compounding of your energy"
+      ],
+      "exercise": {
+        "title": "A One-Week Time Audit",
+        "steps": [
+          "5 min: Write down the three most important things this week, and next to each, what done looks like.",
+          "5 min: Open your calendar and block one uninterrupted slot for each of the three.",
+          "5 min: List three things you can postpone, decline or hand to someone else, and write one sentence for how you'll say it."
+        ],
+        "done": "Three protected slots on your calendar and a \"not-to-do\" list."
+      }
+    },
+    "communication": {
+      "title": "Communication, Presentations and Workplace Writing",
+      "solves": "Meetings, presentations, emails and reports: say and write your ideas clearly so others understand at once and can decide at a glance.",
+      "task": "I did a lot of work, but my presentations and reports don't get the main point across",
+      "path": [
+        "Lead with the conclusion so both people and AI get your point",
+        "Unclear speaking is rarely about eloquence; it usually means you didn't organize first",
+        "A proposal is a negotiation: understand the other side's position before you speak"
+      ],
+      "exercise": {
+        "title": "One Page, Conclusion First",
+        "steps": [
+          "5 min: Pick a report or presentation due soon and write, in one sentence, the decision you want the other person to make.",
+          "5 min: Under that sentence, list three supporting reasons, each backed by a number or fact.",
+          "5 min: Read it aloud once to a colleague or yourself, and cut everything unrelated to those three reasons."
+        ],
+        "done": "One page with \"one conclusion plus three reasons\" that you can say in under thirty seconds."
+      }
+    },
+    "managing-up": {
+      "title": "Managing Up and Reporting Your Work",
+      "solves": "Ask what your manager really wants, report back midway without being asked, and attach a summary when you deliver, so your effort is seen and understood.",
+      "task": "I do a lot, but my manager never seems to know what I'm working on",
+      "path": [
+        "Clarify before you start, report back halfway, and attach a summary when you deliver",
+        "Presentations that get your manager to say yes: easy to convey, understand and decide on",
+        "Turn the ideas in your head into a proposal with clear goals that your manager can approve"
+      ],
+      "exercise": {
+        "title": "Three Questions Before You Start",
+        "steps": [
+          "5 min: Pick a task your manager just assigned and write down your understanding of its purpose, the deadline and what done looks like.",
+          "5 min: Write three questions to confirm with your manager, such as priority, available resources and who will see the result.",
+          "5 min: Set a midway check-in time and draft a three-line report format: progress, blockers, help needed."
+        ],
+        "done": "A confirmation message you can send your manager as is, and a check-in time on your calendar."
+      }
+    },
+    "review": {
+      "title": "Performance Reviews and Goal Setting",
+      "solves": "Self-assessments, review meetings, KPIs and OKRs, and the annual retrospective: turn a year of results into evidence, then set goals you can actually reach.",
+      "task": "My year-end self-assessment is due, and I can't remember what I achieved all year",
+      "path": [
+        "Write your self-assessment as evidence your manager can cite in the review meeting",
+        "Review work and life together, and set New Year goals you can actually track",
+        "Keep a done list all year so you have something to write at year's end"
+      ],
+      "exercise": {
+        "title": "A Fifteen-Minute Results Inventory",
+        "steps": [
+          "5 min: Go month by month through your calendar, email or chat apps and list the projects and tasks you did this year, big or small.",
+          "5 min: Add one piece of evidence to each: a number, a deliverable or someone's feedback. Mark a question mark where you can't find any.",
+          "5 min: Pick the three that best match your department's goals and write one sentence for each: \"what I did and what it achieved.\""
+        ],
+        "done": "A month-by-month list of results, with three already written as self-assessment sentences."
+      }
+    },
+    "promotion": {
+      "title": "Promotion and Leading a Team",
+      "solves": "From doing your own work well to getting work done through others: the skills to build before a promotion, how new managers lead people, and coaching conversations.",
+      "task": "I want to become a manager, or I just became one and don't know how to lead people",
+      "path": [
+        "Top performer doesn't mean ready to manage: build three things before a promotion",
+        "Being nice to the team isn't the same as leading it: four keys to leading people",
+        "Shift manager conversations from orders to questions and guidance so the team responds"
+      ],
+      "exercise": {
+        "title": "A Delegation Brief",
+        "steps": [
+          "5 min: Pick a task you usually do yourself but could hand off, and write down its purpose and what counts as done.",
+          "5 min: Write the resources, deadline and midway checkpoints you'll give when you delegate it.",
+          "5 min: Write three questions to ask the other person after delegating, using questions instead of handing them the answer."
+        ],
+        "done": "A brief you can use to delegate right away, plus three coaching questions."
+      }
+    },
+    "job-search": {
+      "title": "Job Hunting: Résumés and Interviews",
+      "solves": "Organize your real experience into material, write a résumé that holds up to follow-up questions, and prepare stories you can tell in an interview.",
+      "task": "I've sent out many résumés but rarely get called for interviews",
+      "path": [
+        "One experience worksheet that covers your résumé, interviews, salary talks and promotion",
+        "Résumés and self-marketing in the AI era, including for mid-career changes",
+        "When asked about weaknesses, plan in advance how to turn them into strengths"
+      ],
+      "exercise": {
+        "title": "One Experience That Holds Up",
+        "steps": [
+          "5 min: Pick the experience you most want on your résumé and write down the situation and the task you were responsible for.",
+          "5 min: Write what you actually did and what the result was, with a number or a concrete outcome.",
+          "5 min: Play the interviewer and ask three \"why\" or \"how did you do it\" questions about it, then mark the places you can't answer."
+        ],
+        "done": "One experience written out with situation, task, action and result, plus three follow-up points to strengthen."
+      }
+    },
+    "career": {
+      "title": "Salary Talks, Job Changes and Career Planning",
+      "solves": "Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.",
+      "task": "I have two opportunities in hand, or I want to change jobs but don't know where to go",
+      "path": [
+        "Break each offer into three columns, then negotiate salary with evidence",
+        "Plan your fallback before you charge ahead: map your career with an ABZ plan",
+        "Experience is the asset AI lacks most; people in later career can transform too"
+      ],
+      "exercise": {
+        "title": "Your A, B and Z Plans",
+        "steps": [
+          "5 min: Write Plan A: the one thing you most want to achieve in your current job in the next year.",
+          "5 min: Write Plan B: if you changed direction, the field you'd most likely move to and the one skill you're missing.",
+          "5 min: Write Plan Z: in the worst case, how many months you could last and what would carry you through, then one thing you can prepare this month."
+        ],
+        "done": "A three-line career plan you can actually write down, and one preparation you can start this month."
+      }
+    },
+    "ai": {
+      "title": "Career Skills for the AI Era",
+      "solves": "Use AI to break down your workflow and hand off chores, while building the judgment, questioning and communication skills AI can't replace.",
+      "task": "I worry AI will take my job, or I don't know how to use AI in my daily work",
+      "path": [
+        "Using AI well starts with breaking down your workflow, not choosing tools",
+        "Draw your AI delegation map to see clearly what you can hand off",
+        "Once answers are cheap, judgment becomes your compounding asset"
+      ],
+      "exercise": {
+        "title": "Break Down One Workflow",
+        "steps": [
+          "5 min: Pick a task you do every week and break it into five to eight steps.",
+          "5 min: Mark each step: needs my judgment, can go to AI, or AI does it and I check.",
+          "5 min: Pick one step that can go to AI, write a prompt that spells out the purpose, materials and format, and run it once."
+        ],
+        "done": "A workflow with roles marked, and one AI prompt you have actually run."
+      }
+    }
+  },
+  "roles": {
+    "newbie": {
+      "title": "New Graduates and Early-Career Professionals",
+      "intro": "You just graduated or have worked one to three years, and want to find your footing, learn how to get things done and earn your manager's trust."
+    },
+    "staff": {
+      "title": "Mid-Level Professionals",
+      "intro": "You've worked a few years and want results that get noticed, a good performance review, and a promotion or raise."
+    },
+    "manager": {
+      "title": "New Managers",
+      "intro": "You're leading people for the first time: setting goals, running reviews, communicating up and down, and helping your team use AI well."
+    },
+    "switcher": {
+      "title": "Job Seekers and Career Changers",
+      "intro": "You're looking for work, want to change tracks, or have offers in hand to compare and negotiate."
+    },
+    "midcareer": {
+      "title": "Mid-Career Professionals Changing Course",
+      "intro": "You've worked ten years or more, or are in later career, and want a second curve, a personal brand, or a new position in the AI era."
+    }
+  },
+  "creators": {
+    "vista": {
+      "name": "Vista Cheng",
+      "intro": "Author, speaker and solo-company operator, and maintainer of this map. He has been a software product manager, editor-in-chief at Business Next and product director at The Storm Media, and has taught presentations, workplace writing, time management and AI at work in companies and schools for many years.",
+      "sites": [
+        "Selected articles on time management, ways of working and productivity",
+        "Career toolkits for year-end reviews, résumés, interviews, salary talks and annual planning",
+        "Purchase pages for career and academic toolkits",
+        "Free online tools; each tool is an AI employee",
+        "A weekly newsletter on solo companies, writing and AI in practice",
+        "Interviews and conversations; also available on Spotify"
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+name: 推薦職場資源
+description: 推薦一篇文章、一支影片、一門免費課或一個工具
+title: "[推薦] "
+labels: ["recommend"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝推薦！收錄標準見 [CONTRIBUTING.md](https://github.com/iamvista/awesome-career-map-tw/blob/main/CONTRIBUTING.md)。送出的內容會公開在這個 issue 裡。
+  - type: input
+    id: url
+    attributes:
+      label: 網址
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 標題與作者
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 它能幫讀者解決什麼職場問題？
+      description: 一兩句就好
+    validations:
+      required: true
+  - type: dropdown
+    id: station
+    attributes:
+      label: 你覺得適合哪一站？
+      options:
+        - 00 看懂職場文化
+        - 01 效率與工作方法
+        - 02 時間與精力管理
+        - 03 溝通、簡報與職場寫作
+        - 04 向上管理與工作報告
+        - 05 年終考核與目標設定
+        - 06 升遷與帶團隊
+        - 07 求職：履歷與面試
+        - 08 談薪、轉職與職涯規劃
+        - 09 AI 時代的職場力
+        - 不確定
+  - type: dropdown
+    id: roles
+    attributes:
+      label: 適合的身分（可複選）
+      multiple: true
+      options:
+        - 職場新鮮人
+        - 中堅上班族
+        - 新手主管
+        - 求職與轉職者
+        - 職涯中場轉彎者
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 資源類型
+      options:
+        - 文章與電子報
+        - 影片與 Podcast
+        - 簡報
+        - 工具
+        - 免費手冊
+        - 課程
+        - 職場手冊
+        - 書
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: 免費或付費
+      description: 免費資源要不用付費、不用登入就看得到實質內容；職場手冊、書與課程付費也可以列，只放在付費延伸。
+      options:
+        - 免費
+        - 付費
+  - type: checkboxes
+    id: disclose
+    attributes:
+      label: 揭露
+      options:
+        - label: 這是我自己的作品（沒關係，勾起來讓大家知道就好）

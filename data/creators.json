@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "vista",
+    "name": "Vista Cheng（鄭緯筌）",
+    "maintainer": true,
+    "intro": "作家、講師與一人公司經營者，本地圖維護者。當過軟體產品經理、《數位時代》主編與風傳媒產品總監，多年在企業與學校教簡報、職場寫作、時間管理與 AI 工作術。",
+    "sites": [
+      { "name": "vista.tw 生產力系統", "url": "https://www.vista.tw/topic/productivity", "desc": "時間管理、工作方法與生產力文章精選" },
+      { "name": "vista.tw 職場工具包", "url": "https://www.vista.tw/shop", "desc": "年終考核、履歷、面試、談薪與年度計畫的職場手冊" },
+      { "name": "go.vista.tw", "url": "https://go.vista.tw/", "desc": "職場與學術手冊的購買頁" },
+      { "name": "lab.vista.tw", "url": "https://lab.vista.tw/", "desc": "免費線上小工具，每個工具都是一位 AI 員工" },
+      { "name": "電子報", "url": "https://iamvista.substack.com/", "desc": "每週一人公司、寫作與 AI 實戰分享" },
+      { "name": "Podcast《Vista的小聲音》", "url": "https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832", "desc": "訪談與分享，也可在 Spotify 收聽" }
+    ]
+  }
+]

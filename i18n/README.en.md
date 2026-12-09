@@ -1,0 +1,88 @@
+# Taiwan Career Resource Map
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
+[![Language: English](https://img.shields.io/badge/Language-English-blue.svg)](README.md)
+
+<!-- BEGIN:lang -->
+[繁體中文](../README.md)｜[简体中文](../zh-CN/README.md)｜**English**｜[日本語](../ja/README.md)
+<!-- END:lang -->
+
+Workplace experience scattered across blogs, newsletters, courses and interview videos, arranged into a ten-station career route by **what you are stuck on right now**: reading workplace culture, working faster and better, managing your time, speaking and writing clearly, managing up, performance reviews, promotion and leading people, job hunting, salary talks and job changes, and career skills for the AI era. Every item comes with a one-line takeaway, so before you open it you know **which problem at work it can help you solve**.
+
+> **About this English edition**: most of the resources on this map are in Traditional Chinese. Article links point to English translations on vista.tw; videos and tools are in Chinese. Titles and takeaways are translated here so you can decide what to open, and browser translation works well on most of the linked pages.
+
+The map starts from the workplace articles, courses, interviews and career toolkits of Vista Cheng (鄭緯筌). Other workplace trainers, career coaches and HR professionals are welcome to [join the map](JOIN.md) or [recommend a career resource you find useful](CONTRIBUTING.md).
+
+<!-- BEGIN:stats -->
+<!-- END:stats -->
+
+---
+
+## Three principles
+
+1. **Workplace problems first, not people.** Stations are organized by where you get stuck. One station can hold resources from different authors, so you can compare viewpoints yourself. For now every resource comes from the maintainer, and other workplace trainers and career coaches are being invited to join, so treat the current map as one author's experience rather than the whole picture.
+2. **Free resources first.** Articles, videos, newsletters, free tools and guides make up the body of the map. Career toolkits, books and paid courses appear only in the "Paid extras" at the end of each station and on the [Paid extras](PRODUCTS.md) page, with the same rules for every author, the maintainer included.
+3. **Say what it does for you.** Every item has a one-line takeaway instead of vague praise, and nothing here promises a promotion, a raise or a job offer, so you can judge whether it is worth your time. Article and video titles are listed as originally published; any figures in a title are the original author's claim, not an endorsement by this map.
+
+---
+
+## Get started
+
+**By what you're stuck on:**
+
+<!-- BEGIN:tasks -->
+<!-- END:tasks -->
+
+**By who you are:**
+
+<!-- BEGIN:roles -->
+<!-- END:roles -->
+
+**The ten stations:**
+
+<!-- BEGIN:stations -->
+<!-- END:stations -->
+
+**Not sure where to begin? Try these first:**
+
+<!-- BEGIN:featured -->
+<!-- END:featured -->
+
+---
+
+## Full lists
+
+- [All articles](ARTICLES.md): arranged by year, newsletters included
+- [Videos, interviews and talks](VIDEOS.md): interviews, talks and podcasts
+- [Paid extras](PRODUCTS.md): career toolkits and paid courses
+- [Listed authors](CREATORS.md)
+
+Looking for good books on ways of working, management and leadership? See the [management, leadership and teams shelf](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/shelves/06-leadership.md) on the sister Taiwan Reading Map. To get everyday work done faster with AI, see the office-worker route on the [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md).
+
+## Share with us
+
+- **Recommend a career resource**: articles, videos, free courses and tools are all welcome. [Recommend it with the form](https://github.com/iamvista/awesome-career-map-tw/issues/new?template=recommend-resource.yml) (the form is in Chinese; English is fine).
+- **Workplace trainers, career coaches and HR professionals, join the map**: if you have five or more free, public workplace resources, you can [apply to be a listed author](JOIN.md). If you are not comfortable with GitHub, see the [guide for teachers](../FOR-TEACHERS.md) (in Chinese) and just send one set of information.
+- **Report a broken link or typo**: [open an issue](https://github.com/iamvista/awesome-career-map-tw/issues/new), or send a pull request directly.
+
+No GitHub account? You can also write via the [vista.tw contact page](https://www.vista.tw/contact). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
+
+## License
+
+The resource list, one-line takeaways and exercises are released under [CC BY 4.0](../LICENSE); the articles, videos, courses and toolkits linked from here remain the copyright of their authors and channels. The build scripts are released under the MIT License.
+
+## Maintainer
+
+This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a talk or discuss collaboration, see the [maintainer page](MAINTAINER.md).
+
+## Sister Maps
+
+Five more open-source maps from the same maintainer:
+
+- [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw/blob/main/en/README.md): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
+- [Taiwan Academic Research Resource Map](https://github.com/iamvista/awesome-academic-map-tw/blob/main/en/README.md): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing and submission, with the AI tools and limits for each stage.
+- [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw/blob/main/en/README.md): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.
+- [Taiwan Reading Map](https://github.com/iamvista/awesome-reading-map-tw/blob/main/en/README.md): book reviews and forewords arranged on ten topic shelves, so you can find your next book by the problem you are facing.
+- [Taiwan Startup Resource Map](https://github.com/iamvista/awesome-startup-map-tw/blob/main/en/README.md): a ten-station route for one-person companies, freelancers, expertise businesses and small firms, from thinking it through before you start to running it for the long term.
+
+All six maps at a glance: [vista.tw/en/maps](https://www.vista.tw/en/maps).

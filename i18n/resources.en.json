@@ -1,0 +1,1238 @@
+{
+  "how-i-design-slides-with-claude": {
+    "title": "Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable",
+    "takeaway": "To make slides with AI, set up a design system and checks first so every slide stays editable and verifiable."
+  },
+  "annual-review-new-year-plan": {
+    "title": "How to write an annual review for office workers? Don’t just write down your thoughts and wish lists: review your work and life together and make achievable New Year’s resolutions",
+    "takeaway": "Review work and life together with AAR, KPT and OKR, then write New Year goals you can actually track."
+  },
+  "done-is-not-done-well": {
+    "title": "Just because you’ve done it doesn’t mean it’s done well: three work habits that can be used by office workers, students and case recipients",
+    "takeaway": "Clarify the brief before you start, report back halfway and attach a summary when you deliver, so your manager recognizes the work."
+  },
+  "ai-year-end-marketing-review": {
+    "title": "Year-end review report, AI helps a lot",
+    "takeaway": "Let AI cross-check a year of reports and stress-test your plans so your year-end review and budget pitch stand on firmer ground."
+  },
+  "outcome-thinking-ryu-rang-do-review": {
+    "title": "Done Is Not the Same as Done Well: Reading Ryu Rang-do's \"Outcome Thinking\" on the Work Habits That Matter Most in the AI Era",
+    "takeaway": "Being busy no longer proves your value: first ask what the other person needs, then let results speak."
+  },
+  "stepping-stones-dont-look-like-destinations": {
+    "title": "A stepping stone, it doesn’t look like the destination",
+    "takeaway": "When the goal is ambitious, don't force it into milestones; watch for stepping stones that look like detours."
+  },
+  "easy-discipline-jia-jiang-review": {
+    "title": "Pushing the Boulder Isn't Always a Punishment: Reading Jia Jiang's \"Easy Discipline\" and My Take on Self-Discipline",
+    "takeaway": "What keeps you going is not willpower but enjoyment, systems and a single action goal."
+  },
+  "ai-intel-translation-competitiveness": {
+    "title": "AI intelligence translation to expand competitiveness",
+    "takeaway": "Define what the intelligence is for before teaching AI to translate it, so industry information becomes internal action."
+  },
+  "good-judgment-book-review": {
+    "title": "Whether a person is accurate or not has less to do with experience than you think: Thoughts after reading \"Knowing People: How to Choose the Right People, Make Accurate Judgments and Employment Dec...",
+    "takeaway": "You judge people better with a framework than with experience: five personality dimensions and questions only about the past."
+  },
+  "presentation-17-wins-1-loss-book-review": {
+    "title": "I would rather know about the game I lost: read \"17 wins and 1 loss!\" Thoughts on \"High Win Rate Brief Strengthening Technique\"",
+    "takeaway": "A pitch is a negotiation: map positions and stakes first, and most of the outcome is decided before you speak."
+  },
+  "why-greatness-cannot-be-planned-review": {
+    "title": "The more accurately the goal is set, the further away from greatness? Read \"Why Greatness Cannot Be Planned\"",
+    "takeaway": "Goals set too precisely tie your hands; build options for the next step through exploration and novelty."
+  },
+  "turn-repeated-work-into-tools": {
+    "title": "When you do the same thing for the fifth time, it’s time to turn it into a tool",
+    "takeaway": "By the fifth time you do something, turn it into a process; what you keep telling AI, turn into a tool."
+  },
+  "offer-three-columns-salary-negotiation": {
+    "title": "How to choose between the two offers? First break it into three columns, and then use the basis to discuss salary.",
+    "takeaway": "Break salary into layers, sort each offer into guaranteed, expected and uncertain columns, then negotiate with evidence."
+  },
+  "eighty-thousand-hours-career-book-review": {
+    "title": "80,000 hours, don’t just use it in exchange for salary: read \"80,000 Hours of Career Compound Interest\"",
+    "takeaway": "Over 80,000 working hours, curiosity, skills, mentors and connections compound into a career."
+  },
+  "compute-age-book-review": {
+    "title": "I read \"The Age of Computing Power\": Use the Industrial Revolution as a mirror to see clearly which side you are on",
+    "takeaway": "Use the Industrial Revolution as a mirror to see which side of the great AI divergence you should stand on."
+  },
+  "career-four-gates-resume-interview-salary-promotion": {
+    "title": "The four hurdles for office workers, from resume submission, interview, salary negotiation to promotion",
+    "takeaway": "One experience inventory covers your resume, interviews, salary talks and promotion, turning what you have done into evidence."
+  },
+  "ogsm-2-book-review": {
+    "title": "Reading experience of \"OGSM 2.0 Bringing Out High Collaboration Teams\": The company uses a table to align the goals, and your year-end self-evaluation is to turn in the paper",
+    "takeaway": "Use OGSM to align company goals with your own work, so the year-end self-review is just handing in your answers."
+  },
+  "ai-agent-networking-management": {
+    "title": "People management, making good use of AI Agent",
+    "takeaway": "Let an AI agent log your conversations and remind you to reach out, so your network never goes cold."
+  },
+  "year-end-self-evaluation-how-to-write": {
+    "title": "How to write your year-end performance self-evaluation?",
+    "takeaway": "Write your self-evaluation as evidence your manager can clearly argue for you in the calibration meeting."
+  },
+  "ai-era-project-manager-skills": {
+    "title": "Where should project managers go in the AI ​​era? Understand the five new basic skills of PM from Japan’s JSOL debate over the definition of “interests”",
+    "takeaway": "Once AI takes over progress tracking, a PM's value lies in translating business language and defining problems."
+  },
+  "anthropic-s1-ai-era": {
+    "title": "Anthropic's listing application form S-1 vernacular interpretation: In more than 300 pages of documents, seven things that office workers should understand in the AI ​​era",
+    "takeaway": "Read Anthropic's IPO filing to understand the logic of the AI industry and what it means for work."
+  },
+  "bcg-ai-front-runners-redesign-work": {
+    "title": "BCG’s new research, a must-read for bosses and supervisors: Companies that are ahead of the curve in AI are changing the way they work.",
+    "takeaway": "AI leaders change how work is done: decision rights, knowledge capture and evaluation criteria all have to change with it."
+  },
+  "energy-compounding-book-review": {
+    "title": "I read \"Energy Compound Interest\": E-commerce merchants are the best at calculating compound interest, but they are the last to calculate it.",
+    "takeaway": "Manage energy as capital that compounds, starting with an honest account of your daily energy."
+  },
+  "mckinsey-ceo-for-all-seasons-book-review": {
+    "title": "Which Season Are You In? Reading McKinsey's A CEO for All Seasons",
+    "takeaway": "Leaders should first see which season of their tenure they are in, then decide what to do."
+  },
+  "second-answer-ai-creativity-gen-z": {
+    "title": "Use AI to drive creativity to create an innovative workplace problem-solving blueprint for Generation Z",
+    "takeaway": "AI cheapens the standard answer; use second-answer thinking to create innovation that resonates with Gen Z."
+  },
+  "colleague-communication-secrets-book-review": {
+    "title": "A \"but\" ruins an entire good sentence: My reading experience from \"Colleagues who are good at communicating have secrets\" and learn the invisible lessons that no one teaches in the workplace",
+    "takeaway": "Learn the unspoken language rules of the workplace, starting with one fewer \"but.\""
+  },
+  "startup-of-you-book-review": {
+    "title": "Think about your retreat before you dare to move forward: Experience from reading \"The Start-up of You\", use the ABZ plan to treat your career as a new venture",
+    "takeaway": "Run your career like a new venture: an ABZ plan gives you a fallback so you dare to push forward."
+  },
+  "work-reorganized-book-review": {
+    "title": "Book review of \"Open to Work\": When AI starts to take over your job, what value will you have left?",
+    "takeaway": "As AI takes over part of your work, take stock of the value you still bring and the skills you need to add."
+  },
+  "manager-work-method-book-review": {
+    "title": "Reading experience of \"The Supervisor's Strongest Work Technique\": When AI can give the answer, why does the supervisor have to define the problem himself?",
+    "takeaway": "AI can give answers; a manager's job is to define the problem clearly first."
+  },
+  "emotionally-charged-book-review": {
+    "title": "Reading experience of \"Emotional Overwork\": Leading people is more tiring than doing work. How to repair the emotional labor of supervisors",
+    "takeaway": "Managing people is more draining than doing the work; understand a manager's emotional labor and how to recover."
+  },
+  "precise-expression-3-minute-note-taking": {
+    "title": "Not being able to explain yourself clearly is rarely an eloquence problem: the 3-minute note-taking method from \"Learn Precise Expression in 5 Days\"",
+    "takeaway": "Unclear speech usually comes from unclear thinking: organize with a 3-minute note before you speak."
+  },
+  "taste-judgment-ai-era-workplace": {
+    "title": "Taste × Judgment: Two weapons for professionals in the AI ​​era to refuse to be reduced to machine OEMs",
+    "takeaway": "AI raises the passing grade; taste and judgment are the two weapons machines can't replace."
+  },
+  "judgment-is-the-real-compounding-asset": {
+    "title": "When answers become worthless, judgment is your only compound interest asset",
+    "takeaway": "Once answers are cheap, training judgment and mental rehearsal is what compounds over the long run."
+  },
+  "mental-rehearsal-uncertain-times": {
+    "title": "Read \"Do the right brain exercises and your performance will improve\": The more uncertain the world is, the more you need to run through it in your mind first.",
+    "takeaway": "The more uncertain the world, the more it pays to rehearse in your head first to keep your performance steady."
+  },
+  "superagency-direction-over-answers": {
+    "title": "After AI makes answers cheap, what is really scarce is a sense of direction: reading Superagency",
+    "takeaway": "AI makes answers cheap; what is truly scarce is a sense of which way to go."
+  },
+  "workplace-iceberg-stop-inner-drain": {
+    "title": "The most tiring thing is not the work you do, but the unfinished work replaying in your mind: \"Perspective on the Workplace Iceberg\" and four survival stances of burnout",
+    "takeaway": "Recognize the four survival postures behind workplace burnout, and stop replaying unfinished tasks in your head."
+  },
+  "office-worker-personal-brand": {
+    "title": "Can office workers still run a personal brand if they have no time, no resources, and are afraid of exposure? You have three cards in your hand that the creator cannot buy",
+    "takeaway": "Office workers don't need to quit to build a personal brand: start by saving problems you have solved as visible work."
+  },
+  "team-motivation-four-keys": {
+    "title": "Why are you so nice to your team, but they still have no motivation? Four keys for managers to lead people in the AI ​​era",
+    "takeaway": "Being nice to your team isn't the same as leading it: four keys to winning people over as a manager in the AI era."
+  },
+  "ai-for-export-teams": {
+    "title": "How does the foreign sales team use AI? 5 ways to cut your workload in half",
+    "takeaway": "Export sales teams can use AI for customer research and prospecting, cutting repetitive work in half."
+  },
+  "infographic-not-just-charts": {
+    "title": "The picture is beautiful, but no one understands the point: the 30,000-year evolution of infographics and three check questions for content workers",
+    "takeaway": "Run three check questions before making a chart so readers get the point at a glance."
+  },
+  "50plus-take-back-pricing-power": {
+    "title": "To the 50+ friends whose resumes have been read and cannot be read back: The AI ​​that rejects you is the biggest lever for you to turn around.",
+    "takeaway": "Workers over 50 whose résumés get ignored can use AI to turn experience into their own pricing power."
+  },
+  "reverse-division-of-labor": {
+    "title": "Read \"Inverse Division of Labor\": The productivity revolution in the AI ​​era, when one person starts to own an AI army",
+    "takeaway": "When one person works with an army of AI, comb-shaped talent and fluid intelligence matter more."
+  },
+  "personal-brand-tag": {
+    "title": "Let the value be seen: In the AI ​​era, create an in-depth personal brand label",
+    "takeaway": "A personal brand is the label others put on you, and in the AI era it needs more depth."
+  },
+  "primal-intelligence": {
+    "title": "The stronger the AI, the more you should practice these four instincts: Thoughts after reading \"Primal Wisdom\"",
+    "takeaway": "Don't rush to think like AI; train your intuition, imagination, emotion and common sense back up."
+  },
+  "personal-brand-tag-complete-guide": {
+    "title": "In the age of AI, how to use one word to describe you: a complete tutorial on personal branding for young people",
+    "takeaway": "From finding your position and building depth to making content, grow a personal label people remember."
+  },
+  "health-as-depreciating-asset": {
+    "title": "Treat health as a depreciating asset: Chen Xiaowei’s “wisdom of no longer holding on” provides health risk management lessons to the sandwich generation",
+    "takeaway": "After 35, treat your health as a depreciating asset: take stock, then slow the depreciation a little each day."
+  },
+  "ai-marketing-workflow": {
+    "title": "Self-help guide in the workplace: AI won’t replace you, but people with AI workflows will",
+    "takeaway": "AI won't replace you directly; peers with their own AI workflow will."
+  },
+  "output-note": {
+    "title": "Forgetting after reading is not because of your poor memory: turn every book into an \"output note\" for action",
+    "takeaway": "You forget books because you only take in and never put out; output notes turn reading into action."
+  },
+  "ai-second-brain-career-upgrade": {
+    "title": "Use AI smartly, and your functions will be greatly upgraded: Don’t just use it to write copy, 4 advanced ways to connect AI to your second brain",
+    "takeaway": "Connect AI to your note system to review decisions, find knowledge gaps and turn drafts into finished work."
+  },
+  "turn-your-skill-into-a-recipe-card": {
+    "title": "That thing you know but have to repeat every time deserves to be written down as a card: Instructions for turning your special skills into AI",
+    "takeaway": "Write the know-how that lives only in your head onto a card, so you can hand it to a newcomer or to AI."
+  },
+  "top-performer-cant-be-manager": {
+    "title": "Why can’t the person with the best performance be promoted to a supervisor? After listening to Chen Zongxian, I made three key points for knowledge workers that no one reminded them of.",
+    "takeaway": "Top performers don't always make good managers; before a promotion, build systems and tell leading from managing."
+  },
+  "discipline-to-freedom-liu-yiyou": {
+    "title": "Self-discipline is not asceticism, it is the multiplication of freedom: Listen to Liu Yiyou talk about \"Self-Discipline to Freedom\"",
+    "takeaway": "Self-discipline is not self-punishment: start with the minimum effective discipline and gain more freedom."
+  },
+  "claude-read-your-notes-anytype-mcp-guide": {
+    "title": "Let Claude read your notes: Anytype × MCP Second Brain Getting Started Guide for Office Workers",
+    "takeaway": "Connect Claude to your notes app from scratch so your second brain can answer work questions."
+  },
+  "ai-agent-era-decompose-your-workflow": {
+    "title": "The starting point for making full use of AI is not to pick tools, but to dismantle the workflow: Written for you in the first year of AI agent and vibe coding",
+    "takeaway": "Making good use of AI starts not with picking tools but with breaking down your own workflow."
+  },
+  "hao-reading-book-review": {
+    "title": "Read \"Hao Hui Reading\" from the perspective of the book club host: Turn the books you have read into a part of your life",
+    "takeaway": "Use the 4-1 reading method to connect a book's story with your own so the knowledge actually sticks."
+  },
+  "precise-data-storytelling-monetize-reports": {
+    "title": "Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI ​​era",
+    "takeaway": "Pulling data is common; people who can turn reports into business stories are rare."
+  },
+  "stop-collecting-design-ai-workflow": {
+    "title": "Don’t just collect AI tools anymore: Four-step design workflow to take advantage of the second wave of AI dividends",
+    "takeaway": "Stop collecting AI tools; design your own workflow in four steps on one sheet of A4 paper."
+  },
+  "5c-framework-ai-era": {
+    "title": "Five things that AI cannot do: LinkedIn CEO personally taught the 5C framework and became irreplaceable in the AI ​​era",
+    "takeaway": "Curiosity, courage, creativity, empathy and communication are five things AI cannot replace."
+  },
+  "ai-agent-digital-twin-workflow": {
+    "title": "Make good use of AI Agent digital clones to upgrade from mid- to senior-level executives to Agent Commander-in-Chief",
+    "takeaway": "Mid- and senior-level managers rebuild their workflow so an AI agent digital twin shares the execution."
+  },
+  "debono-beautiful-mind-book-review": {
+    "title": "After reading \"Di Bono's Horizontal Thinking Dialogue Method\", I re-understood what it means to be able to chat.",
+    "takeaway": "Learn additive agreement and the art of digression to make workplace conversations more interesting and productive."
+  },
+  "presentation-technique-book-review": {
+    "title": "Presentation is not only a technology, but also a practice of communication: what it feels like to participate in the release of Fu Ge's new book \"Technology of Presentation\"",
+    "takeaway": "Presenting is a discipline of communication, and in the AI era it is still you on stage who persuades."
+  },
+  "focus-book-review": {
+    "title": "Concentration is your most precious asset: Reading experience of \"No one can steal your concentration\"",
+    "takeaway": "Your focus isn't stolen, you hand it over; learn to take it back."
+  },
+  "liberal-arts-ai-era-positioning": {
+    "title": "How can liberal arts students gain a foothold in the AI ​​era? Your strengths are stronger than you think",
+    "takeaway": "Humanities graduates' critical thinking, comfort with ambiguity and storytelling are advantages in the AI era."
+  },
+  "you-just-look-hardworking-book-review": {
+    "title": "Reading experience of \"You Just Look Hard\": In the AI ​​era, don't let fake efforts swallow up your energy",
+    "takeaway": "Spot fake effort, stop pointless anxiety, and spend your energy where it really produces results."
+  },
+  "how-professionals-leverage-ai-agents": {
+    "title": "How can professionals make good use of AI Agent? The key shift from asking AI to letting AI do it for you",
+    "takeaway": "From asking AI to having AI do the work: three scenarios where professionals should adopt AI agents first."
+  },
+  "innovation-workshop-unlock-potential": {
+    "title": "From stuck to breakthrough—unlock your workplace innovation potential",
+    "takeaway": "When work gets stuck, a six-step innovation formula takes you from defining the problem to execution."
+  },
+  "claude-code-for-knowledge-workers": {
+    "title": "Claude Code is not just a tool for engineers: five practical uses that amaze knowledge workers",
+    "takeaway": "Claude Code is not just for engineers: knowledge workers can use it for research reports and organizing notes."
+  },
+  "three-minute-logic": {
+    "title": "The most underestimated superpower in the AI ​​era: Logic - 9 practical inspirations from reading \"The Three-Minute Logic Lesson\"",
+    "takeaway": "In the AI era, logic is what sets people apart: nine lessons for clear thinking and expression."
+  },
+  "find-your-sweet-spot": {
+    "title": "Thoughts after reading \"Find Your Sweet Spot\": Find your best position in the hitting zone of life",
+    "takeaway": "Beyond effort, find the right position and bring curiosity and leadership to your own sweet spot."
+  },
+  "something-big-is-happening": {
+    "title": "Something big is happening, and are you ready? ——Reflections on reading Matt Schumer's \"Something Big Is Happening\"",
+    "takeaway": "AI is changing faster than you think; ten suggestions to start adjusting how you work now."
+  },
+  "para-ai-era-information-management": {
+    "title": "Is PARA really the key to information management in the AI ​​era?",
+    "takeaway": "PARA is no cure-all: let AI keep order and leave humans the meaningful chaos."
+  },
+  "ai-presentation-book-review": {
+    "title": "When AI Meets Briefing: A Practical Guide to Rethinking Your Workflow",
+    "takeaway": "Chain AI tools into a presentation workflow so everything from ideas to design is faster and richer."
+  },
+  "honnold-career-ladder": {
+    "title": "Inspiration from Honnold’s climb to Taipei 101: Learn career ladder thinking from extreme athletes",
+    "takeaway": "Learn career-ladder thinking from Honnold climbing Taipei 101: talent, risk and focus all take practice."
+  },
+  "pm-beautiful-sorrow-ai-era": {
+    "title": "The beauty and sorrow of PM: In the AI ​​era, will product managers be replaced or forced to upgrade?",
+    "takeaway": "AI is reshaping the product manager role: a three-layer skill upgrade from coordinator to builder."
+  },
+  "multipotentialite-value-creation-guide": {
+    "title": "With multiple interests, how can you turn \"wanting to learn everything\" into a unique advantage?",
+    "takeaway": "Having too many interests is not a flaw; combine fields into a unique edge no one else has."
+  },
+  "precision-questioning-skills-ai-era": {
+    "title": "When AI makes answers cheap, what’s really valuable is whether your questions are accurate enough",
+    "takeaway": "As answers get cheap, good questions are worth more: use them to take the lead in meetings and negotiations."
+  },
+  "okr-digital-marketing-transformation": {
+    "title": "The key to success in precision marketing: using OKR to drive digital transformation",
+    "takeaway": "OKR isn't only goal setting but a full strategy cycle that drives team change."
+  },
+  "build-your-unbeatable-system": {
+    "title": "Stop chasing tools! Create your own “invincible system” in the AI ​​era",
+    "takeaway": "Stop chasing new tools; build a four-layer work system to stay in control of your direction."
+  },
+  "senior-ai-awakening": {
+    "title": "AI transformation course for middle and high school students: Your experience is the most lacking golden asset of AI",
+    "takeaway": "Experience, intuition and trust are assets AI lacks, and mid-career and older workers can take the lead."
+  },
+  "i-read-the-yield-of-thinking": {
+    "title": "I read \"The Yield of Thinking\": Strengthen the Four Thinking Abilities and Develop Business Thinking",
+    "takeaway": "Borrow the semiconductor idea of yield to strengthen four kinds of thinking and build business sense."
+  },
+  "i-read-where-do-first-class-people": {
+    "title": "I read \"Where do first-class people draw the line when reading?\" : Deep Thinking Techniques for Elite Reading: Don’t draw lines on existing beliefs, but absorb the unknown",
+    "takeaway": "Don't just underline what confirms your beliefs; underline where you take in what you didn't know."
+  },
+  "test-tools-21-thinking-tools-to-effectively": {
+    "title": "\"Test Tools: 21 Thinking Tools to Effectively Master Planning and Ideation\" Recommended Preface: A good book that can stand the test of time",
+    "takeaway": "21 thinking tools to help planners and marketers generate ideas effectively."
+  },
+  "build-your-private-board-of-directors": {
+    "title": "Build your private board of directors: let growth no longer be lonely or blind",
+    "takeaway": "Gather a mentor, coach, supporter, challenger and peers into your own private board of directors."
+  },
+  "dont-let-your-efforts-be-forgotten": {
+    "title": "Don’t let your efforts be forgotten, skillfully use AI to create a second brain for your career",
+    "takeaway": "Store your projects and learning in an AI second brain so your effort isn't forgotten at review or job-change time."
+  },
+  "i-read-mindset-to-win-in": {
+    "title": "I read \"Mindset to Win\": In the pursuit of excellence, please build in a growth mindset",
+    "takeaway": "Build in a growth mindset and treat setbacks as practice in pursuing excellence."
+  },
+  "focus-20-high-density-work": {
+    "title": "\"Focus on 20% High-Intensity Work: Learn to \"Pick Work to Do\" and Get Maximum Results in the Minimum Time\" Recommended Preface: Say goodbye to perfectionism and become a high-density worker",
+    "takeaway": "Learn to choose your work and let go of perfectionism to get the most out of the least time."
+  },
+  "should-i-take-certification-only-with": {
+    "title": "Should I take certification? Only with strength can you move forward in the workplace unimpeded",
+    "takeaway": "A certificate is not a workplace passport; first ask whether it actually proves your ability."
+  },
+  "slow-down-for-a-second-philosophy-1": {
+    "title": "\"Slow down for a second\" philosophy: pursue a rhythm that is both fast and slow",
+    "takeaway": "When multitasking is the norm, deliberately slow down a second to regain a work rhythm with both speed and pause."
+  },
+  "welcome-the-advent-of-the-part-time": {
+    "title": "Welcome the advent of the \"part-time professional\" era: how to balance interests and majors",
+    "takeaway": "Take stock of your interests and expertise and find your own path that combines both in the pro-am era."
+  },
+  "facing-the-advent-of-the-era": {
+    "title": "The era of generative artificial intelligence is coming: An AI action guide for professionals",
+    "takeaway": "An action guide for professionals as generative AI changes what work looks like."
+  },
+  "make-good-use-of-generative-ai-tools-to": {
+    "title": "Make good use of generative AI tools to enhance the creativity of professionals",
+    "takeaway": "Use generative AI tools to spark ideas and boost creativity at work."
+  },
+  "i-read-key-thinking-power-learn": {
+    "title": "I read \"Key Thinking Power\": Learn to think cleanly, and life will naturally become simpler",
+    "takeaway": "Thinking isn't thinking more: cut the noise first so you can focus on the right things."
+  },
+  "rereading-the-pyramid-principle-with-ai-thinking": {
+    "title": "Re-read \"The Pyramid Principle\" with AI thinking: A thinking guide for professionals in the intelligent era",
+    "takeaway": "Reread the Pyramid Principle with AI thinking: lead with the conclusion so both people and AI understand you."
+  },
+  "the-power-of-not-telling-huang": {
+    "title": "The power of \"not telling\": Huang Tingjian's eternal silence brings inspiration to the AI ​​era",
+    "takeaway": "When everyone is speaking up, knowing when to stay silent is also a form of workplace expression."
+  },
+  "not-sacrifice-but-fulfillment-to-every": {
+    "title": "Not Sacrifice, but Fulfillment: To Every Working Mother Who Writes Life with Love - Thoughts after reading Qiu Meizhen's \"Things Working Mothers Learn\"",
+    "takeaway": "A working mother's turns in leaving and returning to work: success needn't be defined by sacrifice."
+  },
+  "make-good-use-of-ogstm-strategy-tools": {
+    "title": "Make good use of OGSTM strategy tools to build an action blueprint",
+    "takeaway": "Use OGSTM to link objectives, goals, strategies, tactics and measures into an actionable blueprint."
+  },
+  "how-to-make-your-life-better": {
+    "title": "How to make your life better? The intersection of three circles is the true wealth of life",
+    "takeaway": "Finding where what you love, what you are good at and what pays overlap takes long-term planning, not luck."
+  },
+  "ai-action-guide-to-learning-and-application": {
+    "title": "Action Guide for AI Learning and Application: A Practical Manual for Professionals",
+    "takeaway": "From fear to embrace: a practical route for professionals to learn and apply AI."
+  },
+  "improve-the-power-of-proposals-and": {
+    "title": "Improve the power of proposals and flip commercial marketing briefs",
+    "takeaway": "Learn pitching from ad people: see the attack-and-defense logic and the psychology behind every presentation."
+  },
+  "turn-ai-into-your-second-brain": {
+    "title": "Turn AI into your second brain: you’re not briefing, you’re designing for impact!",
+    "takeaway": "Presenting is designing influence: be clear about what to hand to AI and what to do yourself."
+  },
+  "chen-zongxians-business-methodology-a-comprehensive": {
+    "title": "Chen Zongxian’s business methodology: a comprehensive strategy from data decision-making to team management",
+    "takeaway": "From data-driven decisions and team management to performance reviews: a management method managers can actually use."
+  },
+  "building-workplace-writing-skills-starts-with": {
+    "title": "Building workplace writing skills starts with taking notes",
+    "takeaway": "Workplace writing starts with note-taking: practice summarizing the essence of meetings and talks."
+  },
+  "master-five-key-strategies-to-create": {
+    "title": "Master five key strategies to create your own successful resume",
+    "takeaway": "Five strategies to make your resume stand out among many applicants."
+  },
+  "effective-time-management-eat-the-frog": {
+    "title": "Effective time management: Eat the frog first",
+    "takeaway": "Handle the hardest and most important task first each day, and the rest gets easier."
+  },
+  "workplace-revolution-build-an-impeccable-resume": {
+    "title": "Workplace Revolution: Build an Impeccable Resume with ChatGPT",
+    "takeaway": "Use ChatGPT to clarify your goals and highlight achievements and keywords to sharpen your resume."
+  },
+  "recommended-preface-to-mckinsey-thinking-techniques": {
+    "title": "Recommended preface to \"McKinsey Thinking Techniques Now Learned and Used\": From briefings, logical expressions to writing, apply them immediately",
+    "takeaway": "McKinsey's thinking techniques apply right away to presentations, logical expression and writing."
+  },
+  "embracing-the-ai-era-facing-future": {
+    "title": "Embracing the AI ​​era: facing future opportunities and challenges with an open mind",
+    "takeaway": "Meet the opportunities and challenges of AI with an open mind instead of stopping at anxiety."
+  },
+  "make-good-use-of-ai-tools": {
+    "title": "Make good use of AI tools to master adults’ learning methods",
+    "takeaway": "People in mid-career can use AI tools too, keeping up with the times through adult ways of learning."
+  },
+  "use-chatgpt-skillfully-to-provide-suggestions": {
+    "title": "Use ChatGPT skillfully to provide suggestions for changing work paths",
+    "takeaway": "Before changing careers, let ChatGPT help you take stock of your skills, research industries and plan your path."
+  },
+  "compound-interest-thinking-make-small-changes": {
+    "title": "\"Compound Interest Thinking: Make small changes become big changes, and use compound interest to improve the long-term effects of life profits\" Recommended Preface: Wake up every day a little smart...",
+    "takeaway": "Apply compound-interest thinking to learning and habits so you wake up a little smarter each day."
+  },
+  "go-linkedin-and-build-your-personal": {
+    "title": "Go LinkedIn and build your personal brand",
+    "takeaway": "Build professional connections on LinkedIn so opportunities come looking for you."
+  },
+  "recommended-preface-to-simon-learning-method": {
+    "title": "Recommended Preface to \"Simon Learning Method\": Learn to grow old, live to grow old",
+    "takeaway": "Break knowledge into chunks and master a new field in six months."
+  },
+  "workplace-improvement-techniques-in-the-intelligent": {
+    "title": "Workplace Improvement Techniques in the Intelligent Era",
+    "takeaway": "Combine AI tools with critical thinking to build workplace influence on social media."
+  },
+  "network-management-method-in-the-era": {
+    "title": "Network management method in the era of action: sublimate \"what I want to do\" into \"what we want to do\"",
+    "takeaway": "Turn \"what I want to do\" into \"what we want to do,\" and your network grows naturally."
+  },
+  "use-ai-copywriting-to-market-yourself": {
+    "title": "Use AI copywriting to market yourself: Online resume health clinic",
+    "takeaway": "Use AI copywriting to check your resume and market yourself to interviewers."
+  },
+  "writing-skills-that-every-office-worker": {
+    "title": "\"Writing skills\" that every office worker should possess",
+    "takeaway": "Office workers can't avoid writing: from official documents and reports to email, write clearly."
+  },
+  "master-the-golden-circle-rule-and": {
+    "title": "Master the \"Golden Circle Rule\" and create an eye-catching presentation with marketing thinking",
+    "takeaway": "Start from Why with the Golden Circle to build eye-catching presentations with a marketing mindset."
+  },
+  "write-about-workplace-competitiveness-cleverly-use": {
+    "title": "Write about workplace competitiveness: cleverly use the golden triangle rule to help you handle business emails and proposal planning",
+    "takeaway": "Use the golden triangle rule to write business emails and proposals that show your competitiveness at work."
+  },
+  "have-you-ever-thought-about-turning": {
+    "title": "Have you ever thought about turning your hobby into a job?",
+    "takeaway": "To turn a hobby into a job, put enjoyment first, then spend a lifetime doing one thing well."
+  },
+  "vistas-little-voice-have-you-started": {
+    "title": "\"Vista's Little Voice\": Have you started writing your \"done list\"?",
+    "takeaway": "Each week, pick one item from your done list to reflect on, and see your growth through numbers and observations."
+  },
+  "vistas-little-voice-how-to-write-2": {
+    "title": "\"Vista's Little Voice\": How to write a heart-warming resume",
+    "takeaway": "To write a resume and personal statement that win people over, first think about what the reader wants to see."
+  },
+  "the-little-voice-of-vista-how-9": {
+    "title": "\"The Little Voice of Vista\": How to Prepare to Work from Home",
+    "takeaway": "To stay productive working from home, set up your environment, routine and tools first."
+  },
+  "the-little-voice-of-vista-how-8": {
+    "title": "\"The Little Voice of Vista\": How to Achieve Your Goals",
+    "takeaway": "Use the SMART criteria to set goals that are specific, measurable and time-bound."
+  },
+  "vistas-little-voice-how-to-find": {
+    "title": "\"The Little Voice of Vista\": How to find your own keywords",
+    "takeaway": "Find the keywords that represent you so others remember your expertise."
+  },
+  "vistas-little-voice-how-to-turn": {
+    "title": "\"Vista's Little Voice\": How to Turn Weaknesses into Strengths",
+    "takeaway": "Face your weaknesses honestly and turn them into strengths, so interview questions about flaws hold no fear."
+  },
+  "the-little-voice-of-vista-how-7": {
+    "title": "\"Vista's Little Voice\": How to design an engaging presentation feat. Qin Zhenjia, co-founder of \"Content Hacker\" website",
+    "takeaway": "Designing an eye-catching presentation starts with content strategy, then layout and visuals."
+  },
+  "the-little-voice-of-vista-how": {
+    "title": "\"The Little Voice of Vista\": How to Manage Time Well",
+    "takeaway": "Identify high-value tasks and save your prime time and focus for what matters most."
+  },
+  "the-little-voice-of-vista-another": {
+    "title": "\"The Little Voice of Vista\": Another way to set new goals for the New Year",
+    "takeaway": "Use a PYR review of last year's calendar to find what to do more and less of next year."
+  },
+  "one-hit-will-hit-reading-experience": {
+    "title": "\"One hit will hit!\" Reading experience of \"Presentation Strategy Book for Professionals\": Designing an effective presentation starts with formulating a content strategy",
+    "takeaway": "Plan your content strategy first so your presentation changes minds and moves the audience to act."
+  },
+  "reading-experience-of-if-you-want": {
+    "title": "Reading experience of \"If you want to be busy, be busy meaningfully\": Leave the best time to yourself and create a heart-pounding feeling",
+    "takeaway": "Save your best hours for the most important things; if you are busy, be busy with what matters."
+  },
+  "recommended-preface-to-atomic-time-dont": {
+    "title": "Recommended Preface to \"Atomic Time\": Don't seek to do well, but seek to do it for a long time",
+    "takeaway": "Use your after-work hours to invest in yourself; aim to keep going rather than to be perfect."
+  },
+  "reading-experience-of-lazy-mans-illustrated": {
+    "title": "Reading experience of \"Lazy Man's Illustrated Presentation Technique: Turning complex knowledge into illustrated lazy packs that can be understood instantly\": Think from others' perspective, simpli...",
+    "takeaway": "Put yourself in the reader's place and simplify, turning complex knowledge into diagrams anyone can grasp at a glance."
+  },
+  "vista-cocoon-diary-its-not-the": {
+    "title": "\"Vista Cocoon Diary\": It's not the work that tires you out, it's the working method",
+    "takeaway": "What wears you out is often not the workload but the wrong way of working."
+  },
+  "vista-cocoon-diary-overcome-procrastination": {
+    "title": "Vesta Cocoon Diaries: How to Get Rid of Procrastination",
+    "takeaway": "Procrastination is normal, so don't panic: face its causes, then shake it off step by step with concrete methods."
+  },
+  "vista-cocoon-diary-the-talents-the": {
+    "title": "\"Vista Cocoon Diary\": The talents the future awaits",
+    "takeaway": "McKinsey's four categories of future skills are a checklist for extending your career."
+  },
+  "vesta-cocoon-diary-how-to-manage": {
+    "title": "Vesta Cocoon Diary: How to Manage Time",
+    "takeaway": "You can't manage time, only yourself: find the root of your procrastination, then treat it."
+  },
+  "vista-cocoon-diary-career-path": {
+    "title": "\"Vista Cocoon Diary\": career path",
+    "takeaway": "Looking back on a cross-field career path: when choosing work, listen to your inner voice."
+  },
+  "handbook-work-method-from-japan-lecture": {
+    "title": "\"Handbook work method from Japan\" Lecture and Sharing Session: Skillfully use the Jiugong Grid to find the joy of playfulness and efficiency in life",
+    "takeaway": "Manage work and life with a nine-grid planner, balancing efficiency and enjoyment."
+  },
+  "are-you-writing-notes-or-are": {
+    "title": "Are you writing notes, or are the notes writing about you?",
+    "takeaway": "Notes are for using, not for writing; don't let your notes tie you down."
+  },
+  "i-read-dont-do-list-the": {
+    "title": "I read \"Don't Do List: The Least Inspiring Philosophy Book in History\": Implement subtraction thinking and insist on being yourself",
+    "takeaway": "Make a not-to-do list, drop needless pursuits, and save your energy for what you want to do."
+  },
+  "i-watched-coach-myself-from-the": {
+    "title": "I watched \"Coach Myself\": From the court to the workplace, Zhang Sihan teaches you to be your own coach",
+    "takeaway": "From the court to the office: learn to coach yourself and lead both yourself and your team."
+  },
+  "i-read-future-resume-design-your": {
+    "title": "I read \"Future Resume: Design Your Future Business Blueprint in 100 Years of Life\": Improve your market value",
+    "takeaway": "In the 100-year life, use management by objectives to design your future resume and market value."
+  },
+  "i-watched-if-im-not-melancholy": {
+    "title": "I watched \"If I'm Not Melancholy, It's Not Work\": All roads lead to me",
+    "takeaway": "Compare the work philosophies of two top Japanese professionals to find the work attitude that suits you."
+  },
+  "learn-presentation-skills-from-softbank-chairman": {
+    "title": "Learn presentation skills from SoftBank Chairman Masayoshi Son: clever combination of graphics and text information, effective communication of value proposition",
+    "takeaway": "Learn from Masayoshi Son to pair images and text to convey your value proposition and hold attention."
+  },
+  "i-read-creating-learning-technologies-for": {
+    "title": "I read \"Creating Learning Technologies for People Over 40 Who Are Still \"Indispensable Talents for the Company\"\": Only those who know how to think about themselves and construct a development strat...",
+    "takeaway": "Staying indispensable past 40 comes from thinking for yourself and learning with the end in mind."
+  },
+  "what-time-investment-method-to-increase": {
+    "title": "What \"Time Investment Method to Increase Annual Income 10 Times\" taught me: To create meaningful time, please prioritize doing things that are interesting and profitable.",
+    "takeaway": "Treat time as an investment: value what you don't do and quantify the results."
+  },
+  "are-you-a-potential-rookie-or": {
+    "title": "Are you a potential rookie, or are you ready to compete?",
+    "takeaway": "When job hunting, decide whether you are a high-potential rookie or a ready contributor, and show your value accordingly."
+  },
+  "being-willing-to-answer-is-a": {
+    "title": "Being willing to answer is a sign of affection, but not helping you is a duty: please learn to \"ask the right questions\" first",
+    "takeaway": "When others answer you, it's a favor: learn to ask the right question before asking for help."
+  },
+  "how-do-i-develop-confidence-dont": {
+    "title": "How do I develop confidence? Don’t just imagine, take action",
+    "takeaway": "Confidence isn't something you think up; it builds bit by bit through real action."
+  },
+  "recommended-preface-to-a-complete-collection": {
+    "title": "Recommended Preface to \"A Complete Collection of Habits for Creating an Ideal Life\": Self-growth starts with establishing good habits",
+    "takeaway": "Personal growth starts with good habits; change one at a time to break free from procrastination."
+  },
+  "recommended-preface-to-why-top-notch-executives": {
+    "title": "Recommended preface to \"Why top-notch executives use cross-page weekly calendars\": Learn the work habits and thinking patterns of excellent executives",
+    "takeaway": "Learn from top executives' two-page weekly planners to see your whole week and its priorities."
+  },
+  "i-use-modular-presentations-to-solve": {
+    "title": "\"I use modular presentations to solve 99.9% of work problems\" Recommended sequence: If you want to design a good presentation, please start from the perspective of the target audience.",
+    "takeaway": "Start from your target audience and solve work problems with modular presentations."
+  },
+  "reading-experience-of-the-law-of": {
+    "title": "Reading experience of \"The Law of Output Practiced by Smart People: Use 1% of Input to Achieve 99.9% Output, Completely Reversing Work and Life\": The important thing is not perfection, but completion.",
+    "takeaway": "What matters is finishing, not perfection; let output drive your work and learning."
+  },
+  "youll-understand-at-a-glance-from": {
+    "title": "\"You'll understand at a glance! From NG to OK! Recommended preface for \"Presentation and Data Presentation Techniques to Dominate the Workplace\": Start with the end in mind and give priority to the...",
+    "takeaway": "Clarify the purpose and conclusion before making slides and documents, and go from NG to OK."
+  },
+  "key-expression-techniques-that-are-easy": {
+    "title": "\"Key expressions that are easy to understand at once: not only understand in seconds, but also have the power of explanation to make people act spontaneously\" Recommended preface: master the princi...",
+    "takeaway": "Plain words get people moving: practice making your key point understood at first hearing."
+  },
+  "i-read-zangxingliu-briefing-thinking-technique": {
+    "title": "I read \"Zangxingliu Briefing Thinking Technique: Find the logic of persuasion and let your value be seen!\" 》: Let your inspiration fly and don’t stick to traditional presentation methods.",
+    "takeaway": "A presentation exists to build consensus: find the persuasion logic first, then think about design."
+  },
+  "how-to-do-time-management-well": {
+    "title": "How to do \"time management\" well?",
+    "takeaway": "The basics of time management start with clarifying goals and setting priorities."
+  },
+  "how-to-ask-the-right-questions": {
+    "title": "How to ask the right questions and seek help from others?",
+    "takeaway": "Do your homework and state your question clearly before asking for help, and people will be willing to help."
+  },
+  "how-to-get-rid-of-bad": {
+    "title": "How to get rid of bad habits?",
+    "takeaway": "Understand the cue, behavior and reward loop of habits before you can shake off bad ones."
+  },
+  "how-to-balance-interests-and-majors": {
+    "title": "How to balance interests and majors?",
+    "takeaway": "New graduates should take stock of their resources, strengths and weaknesses before choosing to develop an interest or a specialty."
+  },
+  "please-stop-socializing-ineffectively-and-leave": {
+    "title": "Please stop socializing ineffectively and leave time for truly important friends.",
+    "takeaway": "Stop ineffective socializing and save your time for the connections that really matter."
+  },
+  "input-review-and-output-three-steps": {
+    "title": "Input, review and output: three steps to help you think about key topics",
+    "takeaway": "Use three steps, input, review and output, to find the issues that really matter at work."
+  },
+  "professionalism-has-a-price-stop-giving": {
+    "title": "Professionalism has a price, stop giving free advice casually",
+    "takeaway": "Expertise has a price: learn to decline free consulting, and respect other people's expertise too."
+  },
+  "how-to-take-lecture-notes-please": {
+    "title": "How to take lecture notes: Please start recording from the unknown and interesting parts first",
+    "takeaway": "In lecture notes, record what's new and interesting first, so reviewing them later is worthwhile."
+  },
+  "how-to-refuse-unreasonable-requests": {
+    "title": "How to refuse unreasonable requests?",
+    "takeaway": "Learning to refuse unreasonable requests is how you take back control of your work and life."
+  },
+  "how-do-you-learn-to-pick": {
+    "title": "How do you learn to pick jobs to do?",
+    "takeaway": "Let go of perfectionism, keep a list of work you won't take, and learn to choose your work."
+  },
+  "recommended-preface-to-deliberate-self-study-that": {
+    "title": "Recommended preface to \"Deliberate self-study that turns reading into a \"high-return investment\"\": build a solid dream and keep in mind the principle of \"input, extraction, and re-output\"",
+    "takeaway": "Remember input, retrieval and output again to make self-study a high-return investment."
+  },
+  "upgrade-your-life-operating-system-master": {
+    "title": "Upgrade your life operating system: master the principle of \"grasp the big and let go of the small\", and do everything important carefully",
+    "takeaway": "Focus on the big things, let the small ones go, and keep your time for what truly matters."
+  },
+  "i-read-winning-in-the-ai": {
+    "title": "I read \"Winning in the AI ​​Era: Secrets of Marketing Yourself\": Creating a Unique and Key Value Proposition",
+    "takeaway": "Plan your career like marketing a product: find your unique and critical value proposition."
+  },
+  "be-prepared-in-advance-to-make": {
+    "title": "Be prepared in advance to make your elevator presentation more engaging",
+    "takeaway": "Prepare an elevator pitch in advance so people remember you after just one minute."
+  },
+  "done-recommended-sequence-get-everything-done": {
+    "title": "\"Done!\" 》Recommended sequence: \"Get everything done\", \"Get\" happiness",
+    "takeaway": "Use Getting Things Done to clear your head and save your attention for what truly matters."
+  },
+  "recommended-preface-to-mckinseys-precision-questioning": {
+    "title": "Recommended Preface to \"McKinsey's Precision Questioning Technique\": Do you like to ask questions?",
+    "takeaway": "Learn McKinsey's precision questioning: ask the right question to find the answer."
+  },
+  "the-best-year-5-steps-to": {
+    "title": "\"The Best Year: 5 Steps to 100% Achieve Your Goals, Make Plans No More Empty Words\" Recommended Preface: Develop feasible goals and design your own future",
+    "takeaway": "Five steps to set achievable goals so your annual plan is more than empty words."
+  },
+  "i-read-techniques-for-dismantling-problems": {
+    "title": "I read \"Techniques for Dismantling Problems: 30 Thinking Charts to Make Difficult Things in Work, Study, and Life Simple\": A must-have workplace survival technique for modern people",
+    "takeaway": "Break problems down with thinking diagrams to make hard work problems simple."
+  },
+  "i-read-can-do-work-study-say": {
+    "title": "I read \"CAN DO Work Study: Say Yes first when encountering challenges, and turn today's bad encounters into tomorrow's good stories\": I come, I see, I conquer",
+    "takeaway": "Say yes to challenges first, and run your job like your own business."
+  },
+  "i-watched-you-can-be-more": {
+    "title": "I watched \"You Can Be More Than an Office Worker\": Action Guide for Slash Youth to Start the Era of Resumption of Business",
+    "takeaway": "Slash careers and side jobs aren't busywork but a plan of action for building diverse income."
+  },
+  "make-good-use-of-language-content": {
+    "title": "Make good use of language content, program structure and flow atmosphere, and you can successfully lead meetings",
+    "takeaway": "From language and content to process and flow, learn to facilitate an effective meeting."
+  },
+  "the-dna-we-all-need-systematic": {
+    "title": "The DNA we all need: systematic thinking that reduces complexity to simplicity",
+    "takeaway": "Systematic thinking that simplifies complexity makes presentations and communication more persuasive."
+  },
+  "stop-saying-take-your-time": {
+    "title": "Stop saying \"Take your time!\"",
+    "takeaway": "\"Take your time\" may carry a hidden push; notice the burden your words place on others."
+  },
+  "recommended-sequence-of-deep-work-deep-work-self-improvement": {
+    "title": "Recommended sequence for \"Deep Work\": Self-improvement and cheer for every day",
+    "takeaway": "Cut out shallow work and use the power of deep work to improve yourself every day."
+  },
+  "the-train-is-flying-fast-learning": {
+    "title": "The train is flying fast: learning process design and cross-department communication from games",
+    "takeaway": "Learn process design from a game and see where cross-department communication gets stuck."
+  },
+  "there-is-no-one-in-our": {
+    "title": "\"There is no one in our office!\" The Great Liberation of Management, How Free Work Teams Can Create Higher Performance\": Make good use of cloud services to trust the management team",
+    "takeaway": "Remote teams can still perform at a high level with cloud tools and trust-based management."
+  },
+  "techniques-for-getting-on-stage-master": {
+    "title": "\"Techniques for Getting on Stage\": Master the details and show confidence",
+    "takeaway": "Confidence on stage comes from mastering the details: learn the basics of presenting and public speaking."
+  },
+  "first-ask-why-the-first": {
+    "title": "\"First ask, why?\" 》: The first step to becoming a leader",
+    "takeaway": "The first step to becoming a leader is explaining why."
+  },
+  "yt-Qze1SJeZZSA": {
+    "title": "Two Offers, Which One? Break Them Into Three Columns, Then Negotiate Pay With Evidence",
+    "takeaway": "Don't compare two offers on monthly salary alone: break them into three columns, then negotiate pay with evidence."
+  },
+  "yt-l8TDP1Sudhk": {
+    "title": "How to Write Your Year-End Self-Evaluation: The Line Your Manager Can Read Out Loud",
+    "takeaway": "Write your self-evaluation as sentences your manager can read out in the review meeting."
+  },
+  "yt-mzse-pZbokk": {
+    "title": "Write Your Year-End Self-Evaluation This Way So Your Manager Can Speak Up for You",
+    "takeaway": "Four moves in 40 seconds that turn your year-end self-evaluation into evidence your manager can use."
+  },
+  "yt-wbxBRtS-L_E": {
+    "title": "Still Competing With AI for Your Job? Learn to Manage AI Colleagues to Earn a Raise and Promotion",
+    "takeaway": "Don't compete with AI for work: learning to manage AI colleagues is what earns you a raise and promotion."
+  },
+  "yt-mG004ojWOz0": {
+    "title": "Don't Go It Alone in the AI Era: Build Your Personal Board of Directors",
+    "takeaway": "Careers are no longer linear: form a personal board of directors for yourself, AI included."
+  },
+  "yt-szaeiWRSGeI": {
+    "title": "AI-Powered Note-Taking: Build Your Second Brain",
+    "takeaway": "Use AI to upgrade scattered notes into a second brain that helps you think."
+  },
+  "yt-dhpxQufp1q4": {
+    "title": "Stop Asking Which AI Tool That Is",
+    "takeaway": "Decide what you want to get done before choosing an AI tool, instead of being led by features."
+  },
+  "yt-SJkGqKV8i0Q": {
+    "title": "Embracing an AI Era Full of Opportunities and Challenges",
+    "takeaway": "Instead of worrying about being replaced by AI, work out the unique value you can offer."
+  },
+  "yt-iCnp8I4WRPc": {
+    "title": "Have You Ever Thought About Turning Your Hobby Into Your Job?",
+    "takeaway": "Starting from Audrey Tang's fun-first approach, consider whether to turn a hobby into your job."
+  },
+  "yt-HzWH9EOc49w": {
+    "title": "How to Write an Appealing Personal Bio",
+    "takeaway": "Learn to write a bio in one minute: say clearly who you are, what you do and why you're credible."
+  },
+  "yt-R2JbqMwphfE": {
+    "title": "Vista's Little Voice EP.46: How to Write a Resume That Wins People Over",
+    "takeaway": "Having managed and interviewed people, Vista shares practical advice on writing resumes and cover letters."
+  },
+  "yt-pDky6KGd-y4": {
+    "title": "Vista's Little Voice EP.142: How to Make a Graceful Switch to Freelancing, feat. Chiu Yu-ling, Author of \"Work 3 Hours a Day: A Free Life Without a Day Job\"",
+    "takeaway": "Before leaving a nine-to-six job for freelancing, understand the reality behind the freedom."
+  },
+  "yt-TD6ltdwhsVE": {
+    "title": "Vista's Little Voice EP.134: Setting Out as a Digital Nomad, feat. Karol, Author of \"Digital Nomad: A Guide to Escaping the Office\"",
+    "takeaway": "Digital nomadism is more than a dream: how to balance work, life and travel."
+  },
+  "yt-lJ0akMulZIc": {
+    "title": "Vista's Little Voice EP.109: Building a Diverse Career in Changing Times, feat. Dr. Hsin-Yi Huang, Founder of the Le Shih Select Platform",
+    "takeaway": "From a multinational to founding a platform: how a PhD built a diverse career in changing times."
+  },
+  "yt-fEeaQqJ3awg": {
+    "title": "Vista's Little Voice EP.54: Starting a Rich Slash Life, feat. Wu Ching-yi, Founder of Smile Swing",
+    "takeaway": "A marketer and dance teacher on building a slash career beyond the day job."
+  },
+  "yt-dPi38eZxbU0": {
+    "title": "Vista's Little Voice EP.74: Leading Staff to Do the Right Things, feat. Chen Zheng-ting, CEO of Chuangshi Think Tank International",
+    "takeaway": "As a first-time manager, learn to lead people to do the right things; your words and actions shape your team."
+  },
+  "yt-2nx8cjD3aes": {
+    "title": "Vista's Little Voice EP.163: From Busy-but-Stuck Projects to Doubled Efficiency, feat. Chao-Chung Yang, Author of \"Do Twice the Work on One Page\"",
+    "takeaway": "Always busy on projects with little to show? Use a one-page chart to hit targets from proposal to execution."
+  },
+  "yt-quNSuWuCFtM": {
+    "title": "Vista's Little Voice EP.158: Workplace Pests Attacking? Master-Level Comebacks to Knock Them Out Gracefully, feat. Chu Tzu-hui, Marketing Director of Happiness Cultural",
+    "takeaway": "When a difficult coworker or boss comes at you, defuse it gracefully with high-EQ replies."
+  },
+  "yt-ofVuQRCbE8A": {
+    "title": "Vista's Little Voice EP.160: A Revolution in Manager Conversations: From Commands to Inspiration, Coaching Skills That Engage Your Team, feat. Coach Hou An-lu",
+    "takeaway": "Shift manager conversations from commands to listening, questions and guidance, and your team will feel the difference."
+  },
+  "yt-WCakTIbHO44": {
+    "title": "Vista's Little Voice EP.154: Building an Orderly Life with Notion, feat. Hung-Hsiang Liu, Author of \"The Complete Notion Management Guide\"",
+    "takeaway": "Use Notion for tasks, budgeting and notes to bring order to a hectic routine."
+  },
+  "yt-rT49qFigoSQ": {
+    "title": "Vista's Little Voice EP.153: Unlocking the Secrets of a Productive Life, feat. Zhao Yin-cheng, Author of \"Illustrated Work Methods for a Productive Life\"",
+    "takeaway": "GTD, bullet journaling, PDCA and 30 productivity methods explained in one go."
+  },
+  "yt-QNRNWI27leg": {
+    "title": "Vista's Little Voice EP.151: Data Speaks: Using AI Data Analysis Tools to Work More Efficiently, feat. Mardy Hsieh, Management Consultant at Pinshuo Innovation",
+    "takeaway": "Let data speak: use AI data analysis tools to work more efficiently."
+  },
+  "yt-vTOUYMPjt14": {
+    "title": "Vista's Little Voice EP.148: How to Strengthen Your Communication and Expression, feat. Tzu-Hui Chu, Marketing Director at Happiness Cultural",
+    "takeaway": "Write it down before you speak, and train the clear expression that lets you answer on the spot."
+  },
+  "yt-DEEctV1EGt0": {
+    "title": "Vista's Little Voice EP.140: Using the Zettelkasten Method to Compound Your Knowledge, feat. Chu Chi, Author of \"Notes for Compounding Knowledge\"",
+    "takeaway": "Use the Zettelkasten method to compound your knowledge and turn it into work output."
+  },
+  "yt-qpxg2v4gNJQ": {
+    "title": "Vista's Little Voice EP.139: Building a High-Output Knowledge Management System With the Zettelkasten Method, feat. Waki, Instructor of the Online Course \"Zettelkasten Notes in Practice\"",
+    "takeaway": "Waki shows how to build a high-output knowledge management system with Zettelkasten notes."
+  },
+  "yt-_Wvcdz_8OQA": {
+    "title": "Vista's Little Voice EP.136: Learning McKinsey's Pyramid Principle from a Top Teacher, feat. Li Guo, Author of \"The Illustrated McKinsey Pyramid Principle in Practice\"",
+    "takeaway": "Learn the Pyramid Principle so your thinking, writing and reports all lead with the conclusion."
+  },
+  "yt-rZNMilxBtkc": {
+    "title": "Vista's Little Voice EP.135: Build Superhuman Notes With Xdite to Level Up Your Learning, Problem-Solving, Creation and Skills, feat. Xdite Cheng, Author of \"Building Superhuman Notes\"",
+    "takeaway": "Learn precise summaries and one-click retrieval from Xdite so your notes actually get used."
+  },
+  "yt-ZiPYD-t3et4": {
+    "title": "Vista's Little Voice EP.133: Training Sensitivity to Understand Others' Underlying Views and Needs, feat. Lai Ting-ting, Author of \"Sensitivity Leadership\"",
+    "takeaway": "Train 12 kinds of sensitivity to understand others' views and needs and lead people more smoothly."
+  },
+  "yt-MZlL2bExTyE": {
+    "title": "Vista's Little Voice EP.130: How to Build an Effective Second Brain, feat. Kai-Chun Chang, Editor of \"Building a Second Brain\"",
+    "takeaway": "Let a digital second brain handle remembering and organizing so your mind can focus on thinking."
+  },
+  "yt-yOww9WZLsFo": {
+    "title": "Vista's Little Voice EP.129: How to Manage Your Time Effectively, feat. Hsiao Yi, Author of \"Five-Color Time Management\"",
+    "takeaway": "Use the five-color time management method to allocate every minute the way you allocate assets."
+  },
+  "yt-wFTcyX3xwmU": {
+    "title": "Vista's Little Voice EP.128: Building Breakthrough Thinking With Data, feat. Liu Yi-you, Author of \"The Skill of Winning Odds\"",
+    "takeaway": "Use data thinking to think, express and solve problems instead of relying on intuition alone."
+  },
+  "yt-X39oeAk96nA": {
+    "title": "Vista's Little Voice EP.125: The Work Presentation Course Every Professional Needs, feat. Yi-Ching Lin, Author of \"Four Tables for Every Work Presentation\"",
+    "takeaway": "Four tables cover every work presentation, so your results are seen and collaboration goes smoothly."
+  },
+  "yt-751GWOGN39k": {
+    "title": "Vista's Little Voice EP.122: How to Survive and Thrive at Work, feat. Kuo Chia-chi, Author of \"Try to Become a Manager at Least Once\"",
+    "takeaway": "From Silicon Valley engineer to founder: surviving at work and becoming a manager at least once."
+  },
+  "yt-ioskcqO0xGQ": {
+    "title": "Vista's Little Voice EP.117: Upgrading Your Thinking Process: Lessons From TSMC, feat. Peng Chien-wen, CEO of Pinshuo Innovation Management Consulting",
+    "takeaway": "A consultant from a leading chipmaker shows how to upgrade your thinking process and see the business as a whole."
+  },
+  "yt-WL05A30WAFk": {
+    "title": "Vista's Little Voice EP.115: Using the Nine-Grid to Solve Problems and Express Yourself Efficiently, feat. Visual Thinking Coach Yi-Lin Chiu",
+    "takeaway": "Think systematically with a 3×3 grid to solve problems and express yourself efficiently."
+  },
+  "yt-23bWIx8Vwx4": {
+    "title": "Vista's Little Voice EP.113: Presentation Techniques That Get Your Manager to Say Yes Right Away, feat. Corporate Presentation Trainer Lin Chih-jung",
+    "takeaway": "Slides should be easy to convey, understand and decide on, so your manager says yes right away."
+  },
+  "yt-s0r6vik8b3w": {
+    "title": "Vista's Little Voice EP.111: Creating a Better Self-Directed Life, feat. Waki, Founder of \"Reading Outpost\"",
+    "takeaway": "Working without a day job: Waki shares his plan for a self-directed life with multiple incomes."
+  },
+  "yt-rZTnJ2ZlqlA": {
+    "title": "Vista's Little Voice EP.104: Making the Most of the Six-Block Golden Ratio Time Allocation Method, feat. Note Queen Ada, Yin-Cheng Chao and Yung-Hsi Chang",
+    "takeaway": "Visualize your time as six blocks so you cover both serious work and small joys."
+  },
+  "yt-w2Di51h-7jg": {
+    "title": "Vista's Little Voice EP.102: How to Be Self-Disciplined and Build a Good Life, feat. Kris, Author of \"Turning the Self-Discipline Flywheel\"",
+    "takeaway": "Write your own basic law of life so self-discipline becomes a tool that serves your goals."
+  },
+  "yt-WC8zt_eELhU": {
+    "title": "Vista's Little Voice EP.98: How to Manage Your Time Well, feat. Lin Yi-chen, Author of \"Teacher Yi-chen's Efficient Time Management Class\"",
+    "takeaway": "Time management is not just about planning but about daily practice."
+  },
+  "yt-Npcehedu1GY": {
+    "title": "Vista's Little Voice EP.97: Why We Need OKRs, feat. Yi-Chun Wang, Author of \"Do You Really Understand OKRs? Learning from Intel to Build the Strongest Team\"",
+    "takeaway": "Learn OKRs from Intel's example and avoid the common misunderstandings of copying them wholesale."
+  },
+  "yt-mEIUtOtRjYI": {
+    "title": "Vista's Little Voice EP.93: From Quiet Quitting to Monetizing Your Passion on the Path of Self-Improvement, feat. International Passion Test Facilitator Hu Mi",
+    "takeaway": "From quiet quitting to rediscovering passion, using layered questions to uncover your mission."
+  },
+  "yt-IUbyE_yQZd8": {
+    "title": "Vista's Little Voice EP.91: Excel and Document Skills Every Office Worker Needs, feat. Pai Hui-lan, Founder of \"Work Life Studio\"",
+    "takeaway": "Excel and document skills every office worker should learn, explained in plain words so you don't give up halfway."
+  },
+  "yt-ZR2QVBuJIzM": {
+    "title": "Vista's Little Voice EP.87: Making Smart Use of the Bulletproof Note-Taking Method, feat. Esor, Founder of the PlayPC Blog",
+    "takeaway": "Bulletproof notes start with one useful note, reviewing as you go to push your plans forward."
+  },
+  "yt-2W6_4yDb5e0": {
+    "title": "Vista's Little Voice EP.85: Changing Your Life Starts With Organizing Your Thoughts, feat. Hu Ya-ju, Co-Recommender of \"The Thought-Organizing Method That Will Change Your Life\"",
+    "takeaway": "Sort out your thinking before acting so your energy isn't spent in the wrong direction."
+  },
+  "yt-MBf_cYNz7Po": {
+    "title": "Vista's Little Voice EP.80: How to Improve Your Expressiveness, feat. Lin Yi-jou, Author of \"Your Expression Defines Who You Are\"",
+    "takeaway": "Recover the power of speaking through voice and expression training to communicate better."
+  },
+  "yt-QWS6xCj5rSM": {
+    "title": "Vista's Little Voice EP.67: How to Give Business Presentations at Work, feat. Hao-Hsien Pao, Author of \"Fully Illustrated! Avoid 99% of Presentation Pitfalls\"",
+    "takeaway": "A seasoned professional's quick guide to business presentations that avoids the common pitfalls."
+  },
+  "yt-9_quMfmBZsY": {
+    "title": "Vista's Little Voice EP.66: How to Communicate Effectively, feat. Chang Wang-hsing, Author of \"Communicating With the Flow\"",
+    "takeaway": "Good communication isn't about piling on expertise but opening a door for your listener."
+  },
+  "yt-M_Dw9f2oA7Y": {
+    "title": "Vista's Little Voice EP.65: Making Good Use of the Power of Notes, feat. Chang Chun-hung, Public-Sector IT Manager",
+    "takeaway": "A public-sector IT manager shares how he uses notes to connect learning and work."
+  },
+  "yt-2ltPYFGrk3c": {
+    "title": "Vista's Little Voice EP.26: How to Take Good Lecture Notes Fast",
+    "takeaway": "In talks and meetings, capture what's new or unclear to you first to take notes quickly."
+  },
+  "yt-wOHIxTa3CN4": {
+    "title": "Vista's Little Voice EP.35: How to Choose a Digital Note-Taking App",
+    "takeaway": "With so many digital note apps around, pick the one that fits your needs."
+  },
+  "yt-dBoGasPFy0g": {
+    "title": "Vista's Little Voice EP.52: Have You Started Writing a \"Done List\"?",
+    "takeaway": "Write a done list every day to shift your attention to what you achieved and turn around negative thinking."
+  },
+  "yt-8mF0ckQIXBY": {
+    "title": "Vista's Little Voice EP.34: How to Get Ready to Work from Home",
+    "takeaway": "What to prepare for working from home so you keep both your efficiency and your daily rhythm."
+  },
+  "yt-CVVAIMiXQUI": {
+    "title": "Vista's Little Voice EP.33: How to Achieve Your Goals",
+    "takeaway": "Why to set goals for the new year and three ways to reach them; even falling short brings growth."
+  },
+  "yt-hnZ30LCA-5c": {
+    "title": "Vista's Little Voice EP.31: How to Turn Weaknesses Into Strengths",
+    "takeaway": "Rather than endlessly fixing weaknesses, build on strengths and turn weaknesses into strengths."
+  },
+  "yt-rl68IaeTz0U": {
+    "title": "Vista's Little Voice EP.28: How to Design Engaging Presentations, feat. Chen-Chia Chin, Co-founder of Content Hacker",
+    "takeaway": "Practical tips for designing eye-catching slides, useful for students and professionals alike."
+  },
+  "yt-Clb7DLI4-rs": {
+    "title": "Vista's Little Voice EP.10: How to Manage Your Time Well",
+    "takeaway": "Can't finish your to-do list? Save your time and energy for what is valuable."
+  },
+  "yt-VVHn3ZGsMVA": {
+    "title": "Vista's Little Voice EP.3: A Different Way to Set New Year Goals",
+    "takeaway": "Replace New Year's resolutions with a PYR annual review and keep the positive top 20%."
+  },
+  "yt-EHf8ztPZ5MI": {
+    "title": "'18.09.14 [Finance Wake-Up Call] \"Content Hacker\" Founder Vista Cheng on \"You Can Be More Than an Office Worker\"",
+    "takeaway": "On the book \"You Can Be More Than an Office Worker,\" a view of work that goes beyond a single job."
+  },
+  "yt--8KjMQSFUV8": {
+    "title": "EP94 | Vista Cheng's Cross-Field Learning: A Varied Career From Electronic Engineering to Digital Marketing | Workplace Ice Cream",
+    "takeaway": "From electronic engineering to digital marketing: cross-disciplinary learning and a varied career."
+  },
+  "yt-VSUDj20YeIc": {
+    "title": "EP204 | Building a Personal Brand Without Coding: Vista Cheng on the AI Tools That Help You Stand Out at Work",
+    "takeaway": "Even without coding skills, you can use AI tools to build a personal brand and stand out at work."
+  },
+  "yt-R-gHyc9mRo8": {
+    "title": "EP163 | Personal Branding Expert Vista Cheng on AI and Job Hunting: Self-Marketing Strategies for the AI Era | Workplace Ice Cream",
+    "takeaway": "How to write a resume and market yourself in the AI era, also useful for mid-career job changers."
+  },
+  "yt-NcLjuCauplw": {
+    "title": "EP98 | Vista Cheng's AI Writing Method: Using ChatGPT and Smart Tools to Boost Productivity | Workplace Ice Cream",
+    "takeaway": "The key to boosting productivity with ChatGPT is asking good questions and exercising judgment."
+  },
+  "yt-tVZFuw2mFMA": {
+    "title": "[Signature Black: Unfiltered Career Conversations] Keep Learning to Keep Up: Get Comfortable With ChatGPT and Make AI Your Best Teammate | Writing Coach Vista Cheng x Shannon",
+    "takeaway": "Use ChatGPT as a writing coach, and think about the value AI can't replace."
+  },
+  "yt-a6qErpuchTQ": {
+    "title": "Questioning Life, Finding Yourself EP46 | AI Is a Helper, Not a Rival / A One-Minute ChatGPT Wow / Interview with Vista",
+    "takeaway": "AI is a helper, not a rival; learn to apply it and it can support your work."
+  },
+  "yt-wdprtEZxVis": {
+    "title": "Reader Interview: Vista on \"ChatGPT Questioning Class: Be an AI-Savvy, Efficient Worker\" and \"Slow Reading, Instant Understanding: Good Digital Copywriting\"",
+    "takeaway": "Don't treat ChatGPT as a search engine; ask and delegate to it like a colleague."
+  },
+  "yt-gWaW27ulYH4": {
+    "title": "Cheng Lide's Late-Night Book Club: Prolific Bestselling Author and Instructor Vista Cheng on His New Book \"ChatGPT Prompting Class: Become an Efficient Worker Who Gets AI\"",
+    "takeaway": "Drawing on \"ChatGPT Prompting Class\": how to communicate and collaborate with AI effectively."
+  },
+  "yt-RjppfpcUEIY": {
+    "title": "2024-02-07 Han Sheng Broadcasting Network \"FB News\" with Host Chi-Ming Lee: The ChatGPT Prompting Course, Become an Efficient AI-Savvy Worker, Interview with Vista Cheng (Tiger Culture)",
+    "takeaway": "Learn to converse with and delegate to ChatGPT, and assemble your own virtual AI team."
+  },
+  "yt-pSY2Sed5S6k": {
+    "title": "How Do You Turn an Interest Into a Business? The Writing Professional's Slash Career, ft. Writing Coach Vista | Polly's Slash Path #49",
+    "takeaway": "From engineer to journalist to independent trainer: how an interest grew into a slash career."
+  },
+  "yt-PTDOvBXqcr8": {
+    "title": "S3EP5. Solo Company Is Fun (ft. Slash Worker Vista Cheng)",
+    "takeaway": "A solo company has a lower barrier than you think; a slash worker shares the experience of holding multiple roles."
+  },
+  "yt-pOvQZHnk6O8": {
+    "title": "Copywriting Is Your Superpower | Professional Book News | HR iTalking Episode 274",
+    "takeaway": "Nearly every job involves writing, so writing and expression are your workplace edge."
+  },
+  "yt-nfMNR67JGx4": {
+    "title": "How to Build a Personal Brand | Online Career Talk [Full Version]",
+    "takeaway": "Why office workers need a personal brand too, and how to build one with AI."
+  },
+  "yt--MKVWbIOOdY": {
+    "title": "Market Yourself With AI Copywriting! Online Résumé Checkup | Online Talk [Full Version]",
+    "takeaway": "Use AI to polish your résumé and autobiography, with real cases showing common pitfalls to avoid."
+  },
+  "yt-vaN4whcHs_Q": {
+    "title": "[Big Name Talks Live! A ChatGPT Writing Course for Business Professionals] Vista Cheng",
+    "takeaway": "A ChatGPT writing course for business professionals, balancing content quality and efficiency."
+  },
+  "yt-lRZ742IBhAI": {
+    "title": "Making AI Work for You: Turn ChatGPT Into Your Best Teammate | Online Talk [Full Version]",
+    "takeaway": "Use chain-of-thought and question frameworks to apply ChatGPT across different work scenarios."
+  },
+  "pod-techpilot-2020-slashie": {
+    "title": "From Traditional Media to Online Entrepreneurship: Building Multiple Skills for a Slash Life! / Interview With Content Marketing Author Vista Cheng",
+    "takeaway": "From traditional media to an online business: building multiple skills for a slash career."
+  },
+  "lab-delegate": {
+    "title": "AI Delegation Map",
+    "takeaway": "Sort your tasks into four quadrants and, in five minutes, get a list of what to hand to AI and what to keep."
+  },
+  "lab-handoff": {
+    "title": "Should You Hand This Off?",
+    "takeaway": "Use eight signals to decide whether to do a task yourself or delegate it, and get a delegation brief along the way."
+  },
+  "lab-grounding": {
+    "title": "Idea Grounder",
+    "takeaway": "Seven steps to turn an idea in your head into a plan with clear goals that you can carry out."
+  },
+  "lab-future-press": {
+    "title": "Future Press Release Generator",
+    "takeaway": "Borrow Amazon's working-backwards method: write the future press release first to surface the project vision and first step."
+  },
+  "lab-ideal-self": {
+    "title": "Ten Ideal Selves",
+    "takeaway": "Write ten versions of your ideal self and use two yardsticks, excitement and belief, to find your career north star."
+  },
+  "lab-mandala": {
+    "title": "Goal-Breakdown Mandala Grid",
+    "takeaway": "Spread a big annual goal across eight areas and 64 tasks to find the one to do first."
+  },
+  "lab-output-note": {
+    "title": "Output Note Maker",
+    "takeaway": "Distill a book into short lines after reading, and connect each one to a concrete work action."
+  },
+  "lab-recipe": {
+    "title": "Signature Skill Recipe Card",
+    "takeaway": "Write the work method you keep re-explaining on one card, plus a version AI can follow."
+  },
+  "lab-good-question": {
+    "title": "Better Question Maker",
+    "takeaway": "Rework your questions in three steps: add your situation, give judging criteria and plan follow-up questions."
+  },
+  "lab-prompt-skeleton": {
+    "title": "Prompt Skeleton Builder",
+    "takeaway": "Fill in role, task, context and format so the announcements and emails AI writes are actually usable."
+  },
+  "lab-blindspot": {
+    "title": "Blind Spot Checker",
+    "takeaway": "Before delegating to AI, fill in audience, format, bottom lines and constraints so you revise ten times less."
+  },
+  "lab-persona": {
+    "title": "AI Persona Generator",
+    "takeaway": "Create several AI persona settings in ten minutes so ChatGPT and Claude each play their own role."
+  },
+  "slides-claude-code-anytype": {
+    "title": "Claude Code × Anytype: Building a Second Brain for Work",
+    "takeaway": "Upgrade your note-taking app into a workplace knowledge system that answers questions and takes action."
+  },
+  "slides-progress-copilot": {
+    "title": "Build Your \"Project Progress Copilot\" | Raise a Work Brain That Keeps Up With You Using Claude Code",
+    "takeaway": "When running several projects at once, use Claude Code to raise a work brain that remembers where each one stands."
+  },
+  "slides-vibe-coding-idea-alignment": {
+    "title": "Can AI Build Your Idea? A Mindset for Professionals Teaching Themselves Vibe Coding",
+    "takeaway": "Before teaching yourself vibe coding after work, judge whether AI can actually build your idea."
+  },
+  "slides-creative-method-talk": {
+    "title": "Creativity Has a Method: Running the Five Creative Steps with AI",
+    "takeaway": "Even office workers who think they lack creativity can run all five creative steps with AI."
+  },
+  "course-biz-writing": {
+    "title": "\"Vista's Workplace Writing\" Course Highlights Deck",
+    "takeaway": "66 slides on workplace writing: reports, business emails and proposals."
+  },
+  "course-etstar-ai-writing": {
+    "title": "AI Copywriting Course: Essential AI Writing Strategy for Professionals (ETtoday)",
+    "takeaway": "Nineteen units on writing workplace copy with ChatGPT and mastering an AI writing strategy."
+  },
+  "nl-no166": {
+    "title": "Vista Newsletter No.166: Done Is Not the Same as Done Well",
+    "takeaway": "Ask three questions before starting, report halfway and attach a summary on delivery, with three templates."
+  },
+  "nl-no165": {
+    "title": "Vista Newsletter No.165: A Taiwan AI Learning Map for Office Workers, Students and Creators",
+    "takeaway": "A ten-station free AI learning route: where to start and how to apply it at work."
+  },
+  "nl-no156": {
+    "title": "Vista Newsletter No.156: Four Hurdles for Office Workers, From Applications and Interviews to Salary Negotiation and Promotion",
+    "takeaway": "Use one experience inventory four times to get through résumés, interviews, salary negotiation and promotion."
+  },
+  "nl-no154": {
+    "title": "Vista Newsletter No.154: How Should You Actually Write Your Year-End Self-Evaluation?",
+    "takeaway": "Five principles for self-evaluations, how to write about missed targets, and booking 15 minutes with your manager before the review."
+  },
+  "nl-no148": {
+    "title": "Vista Newsletter No.148: When AI Can't Make What You Want, It's Usually Because the Request Wasn't Clear",
+    "takeaway": "Use a five-part brief to hand the picture in your head to AI and avoid three common sticking points."
+  },
+  "nl-no135": {
+    "title": "Vista Newsletter No.135: Knowledge Management in the AI Era",
+    "takeaway": "Knowledge management is shifting from collecting to retrieving, with the four things I actually do every day."
+  },
+  "nl-no133": {
+    "title": "Vista Newsletter No.133: When Answers Become Cheap, Judgment Is Your Only Compounding Asset",
+    "takeaway": "Train judgment through attention, micro-decisions and rehearsal, with a 90-minute weekly practice."
+  },
+  "nl-no130": {
+    "title": "Vista Newsletter No.130: The Costliest Way for a Company to Adopt AI Is Buying It and Having No One Use It",
+    "takeaway": "Managers leading AI adoption should track the usage rate; includes four check questions."
+  },
+  "nl-no120": {
+    "title": "Vista Newsletter No.120: No Time, Nothing to Show, Afraid of Exposure: Can Office Workers Still Build a Personal Brand?",
+    "takeaway": "Three steps to a personal brand for office workers: narrow down, do side projects in public, and let AI amplify."
+  },
+  "nl-no117": {
+    "title": "Vista Newsletter No.117: I Built an AI Persona Generator to Turn ChatGPT into a Team of Expert Assistants",
+    "takeaway": "Four steps to train ChatGPT into several expert assistants, so one person works like a team."
+  },
+  "nl-no103": {
+    "title": "Vista Newsletter No.103: Learning Career-Ladder Thinking From Honnold's Extreme Climbing",
+    "takeaway": "What extreme climbing teaches about talent, risk management and focus, building a career-ladder mindset."
+  },
+  "nl-no96": {
+    "title": "Vista Newsletter No.96: Stop Asking Me Which AI Tools I Use!",
+    "takeaway": "Rather than chasing new tools, build an AI operating system in three layers: mindset, method and tools."
+  },
+  "nl-no94": {
+    "title": "Vista Newsletter No.94: AI Notes Are Not Just Fast, They Are a Secret Weapon for Long-Term Advantage",
+    "takeaway": "Combine the Zettelkasten, Feynman and PARA methods to build a second brain with AI notes."
+  },
+  "nl-no91": {
+    "title": "Vista Newsletter No.91: Opening New Side Business Possibilities With AI",
+    "takeaway": "A three-month path for office workers to start a side business with AI, including pricing and finding clients."
+  },
+  "nl-no89": {
+    "title": "Vista Newsletter No.89: Make AI Your Best Teammate",
+    "takeaway": "The superpowers office workers should build in the AI wave, so AI becomes your best teammate at work."
+  },
+  "nl-no88": {
+    "title": "Vista Newsletter No.88: The Alchemy of AI Meeting Notes",
+    "takeaway": "Set up an AI-assisted meeting-notes process so you capture the key points of every meeting."
+  },
+  "nl-no86": {
+    "title": "Vista Newsletter No.86: Transform Your Daily Work With Generative AI",
+    "takeaway": "Bring generative AI into your daily work and make it your best teammate on the job."
+  },
+  "nl-no82": {
+    "title": "Vista Newsletter No.82: An Action Guide to Learning and Applying AI",
+    "takeaway": "A practical handbook for professionals, from your first conversation with AI to designing AI workflows."
+  },
+  "nl-no81": {
+    "title": "Vista Newsletter No.81: Use AI Tools to Build Your Career Competitiveness",
+    "takeaway": "Five tips for writing resumes with AI and a four-week job search plan, including mock interviews."
+  },
+  "nl-no67": {
+    "title": "Vista Newsletter No.67: How Do You \"AI-ify\" Yourself?",
+    "takeaway": "It's not just about learning AI tools; your thinking has to transform too."
+  },
+  "nl-no63": {
+    "title": "Vista Newsletter No.63: Harness the Power of AI to Open Up Endless Career Possibilities",
+    "takeaway": "Understand how AI affects the labor market and learn to use AI to break down work problems."
+  },
+  "nl-no56": {
+    "title": "Vista Newsletter No.56: A New Experience in Time Management",
+    "takeaway": "Flip through an eight-page mini book to try the FAST rules for efficient work."
+  },
+  "nl-no18": {
+    "title": "Vista Newsletter No.18: Draw on Your Experience to Create Your Own Slash Career",
+    "takeaway": "Take stock of your work experience to find a starting point for a slash career."
+  },
+  "nl-no15": {
+    "title": "Vista Newsletter No.15: Use Single-Tasking to Focus on What Matters",
+    "takeaway": "Multitasking isn't impressive; protect your attention with single-tasking."
+  },
+  "nl-no11": {
+    "title": "Vista Newsletter No.11: Building Your Network Starts with Helping Others",
+    "takeaway": "Professional networking starts with helping others: give first, then receive."
+  },
+  "pack-annual-review": {
+    "title": "Year-End Review Self-Evaluation and Meeting Toolkit",
+    "takeaway": "Turn a year of results into a self-evaluation your manager can speak to, and know how to argue for your rating in the review meeting."
+  },
+  "pack-interview": {
+    "title": "Job Interview Prep Pack",
+    "takeaway": "Break down the job opening, turn real experience into interview stories that hold up to follow-up questions, then practice each question with AI."
+  },
+  "pack-resume": {
+    "title": "Resume and Technical Interview Pack",
+    "takeaway": "Turn real experience into a resume that stands up to follow-up questions, tailored to each job, with interview practice for engineers."
+  },
+  "pack-offer": {
+    "title": "Salary Negotiation and Offer Evaluation Toolkit",
+    "takeaway": "Convert every offer into total annual after-tax compensation, then negotiate and decide with evidence."
+  },
+  "pack-year-review-goals": {
+    "title": "Annual Review and Next-Year Goals Pack",
+    "takeaway": "Review work and life together, separate facts from feelings, and set next-year goals you can track."
+  },
+  "pack-manager-annual-plan": {
+    "title": "Manager's Annual Plan Pack",
+    "takeaway": "Turn directives from above into a one-page department annual plan, split it across the team and review it each quarter."
+  }
+}

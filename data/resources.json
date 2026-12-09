@@ -1,0 +1,5771 @@
+[
+  {
+    "id": "how-i-design-slides-with-claude",
+    "kind": "article",
+    "title": "三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了",
+    "url": "https://www.vista.tw/blog/how-i-design-slides-with-claude",
+    "date": "2026-12-09",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用 AI 做簡報要先立設計系統與檢查指標，每一頁才改得動也驗得了",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "annual-review-new-year-plan",
+    "kind": "article",
+    "title": "上班族的年度回顧怎麼寫？別再只寫感想和願望清單：把工作與生活一起覆盤，訂出追得了的新年計畫",
+    "url": "https://www.vista.tw/blog/annual-review-new-year-plan",
+    "date": "2026-12-08",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用 AAR、KPT 與 OKR 把工作和生活一起覆盤，寫出追得了的新年目標",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "done-is-not-done-well",
+    "kind": "article",
+    "title": "做完了，不等於做好了：上班族、學生與接案者都用得上的三個工作習慣",
+    "url": "https://www.vista.tw/blog/done-is-not-done-well",
+    "date": "2026-12-08",
+    "creator": "vista",
+    "stations": [
+      "managing-up",
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "開工先問清楚、做到一半主動回報、交件附摘要，讓成果被主管認可",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-year-end-marketing-review",
+    "kind": "article",
+    "title": "年終檢討報告，AI 幫大忙",
+    "url": "https://www.vista.tw/blog/ai-year-end-marketing-review",
+    "date": "2026-12-07",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "讓 AI 交叉比對全年報表並壓力測試企畫，年終檢討與預算提案更有底氣",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "outcome-thinking-ryu-rang-do-review",
+    "kind": "article",
+    "title": "做完了，不等於做好了：讀柳朗道的《成果思維》，談 AI 時代最值錢的工作習慣",
+    "url": "https://www.vista.tw/blog/outcome-thinking-ryu-rang-do-review",
+    "date": "2026-12-06",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "managing-up"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "忙碌不再是價值證明，先問清楚對方要什麼，再用成果說話",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "stepping-stones-dont-look-like-destinations",
+    "kind": "article",
+    "title": "墊腳石，長得不像終點",
+    "url": "https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations",
+    "date": "2026-12-02",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "目標夠遠大時別硬拆里程碑，留意那些看似繞路的墊腳石",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "easy-discipline-jia-jiang-review",
+    "kind": "article",
+    "title": "推石頭的人不一定在受罰：讀蔣甲的《輕鬆自律》，談我對自律的看法",
+    "url": "https://www.vista.tw/blog/easy-discipline-jia-jiang-review",
+    "date": "2026-12-01",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "撐得久靠的不是意志力，而是樂趣、系統與單一行動目標",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-intel-translation-competitiveness",
+    "kind": "article",
+    "title": "AI 情報轉譯，擴大競爭力",
+    "url": "https://www.vista.tw/blog/ai-intel-translation-competitiveness",
+    "date": "2026-11-30",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "先定義情報用途再教 AI 轉譯，讓產業資訊真正變成內部行動",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "good-judgment-book-review",
+    "kind": "article",
+    "title": "看人準不準，跟閱歷的關係沒有你想的大：讀《識人之明：如何選對人，做出準確的判斷與用人決策》有感",
+    "url": "https://www.vista.tw/blog/good-judgment-book-review",
+    "date": "2026-11-27",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "識人不靠閱歷靠框架，用性格五面向與只問過去的問題降低看走眼",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "presentation-17-wins-1-loss-book-review",
+    "kind": "article",
+    "title": "我比較想知道輸掉的那一場：讀《17勝1敗！高勝率簡報強化術》有感",
+    "url": "https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review",
+    "date": "2026-11-27",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "提案是一場談判，先摸清立場與利害關係，勝負在開口前就決定大半",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "why-greatness-cannot-be-planned-review",
+    "kind": "article",
+    "title": "目標訂得愈準，離偉大愈遠？讀《為什麼偉大不能被計畫》",
+    "url": "https://www.vista.tw/blog/why-greatness-cannot-be-planned-review",
+    "date": "2026-11-19",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "目標訂得太準反而綁手綁腳，用探索與新奇累積下一步的可能",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "turn-repeated-work-into-tools",
+    "kind": "article",
+    "title": "同一件事做到第五次，就該把它變成工具",
+    "url": "https://www.vista.tw/blog/turn-repeated-work-into-tools",
+    "date": "2026-11-16",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "同一件事做到第五次就整理成流程，重複交代 AI 的就寫成工具",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "offer-three-columns-salary-negotiation",
+    "kind": "article",
+    "title": "兩份 offer 怎麼選？先拆成三欄，再帶依據談薪",
+    "url": "https://www.vista.tw/blog/offer-three-columns-salary-negotiation",
+    "date": "2026-11-15",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "switcher"
+    ],
+    "takeaway": "把年薪拆層、offer 分成保障預期與說不準三欄，再帶依據開口談薪",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "eighty-thousand-hours-career-book-review",
+    "kind": "article",
+    "title": "八萬小時，別只拿來換薪水：讀《八萬小時職涯複利》",
+    "url": "https://www.vista.tw/blog/eighty-thousand-hours-career-book-review",
+    "date": "2026-11-09",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "switcher"
+    ],
+    "takeaway": "八萬小時的工作人生，靠好奇心、技能、導師與人脈累積職涯複利",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "compute-age-book-review",
+    "kind": "article",
+    "title": "我讀《算力時代》：拿工業革命當鏡子，看清自己站在哪一邊",
+    "url": "https://www.vista.tw/blog/compute-age-book-review",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "拿工業革命當鏡子，看懂 AI 大分流裡自己該站在哪一邊",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "career-four-gates-resume-interview-salary-promotion",
+    "kind": "article",
+    "title": "上班族的四道關卡，從投履歷、面試、談薪到升遷",
+    "url": "https://www.vista.tw/blog/career-four-gates-resume-interview-salary-promotion",
+    "date": "2026-11-06",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "career",
+      "promotion"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "一張經歷素材表打通履歷、面試、談薪與升遷，把做過的事變成證據",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ogsm-2-book-review",
+    "kind": "article",
+    "title": "《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷",
+    "url": "https://www.vista.tw/blog/ogsm-2-book-review",
+    "date": "2026-11-04",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用 OGSM 對齊公司目標與個人工作，年終自評就是回頭交卷",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-agent-networking-management",
+    "kind": "article",
+    "title": "人脈管理，善用AI Agent",
+    "url": "https://www.vista.tw/blog/ai-agent-networking-management",
+    "date": "2026-11-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "借用 AI Agent 記錄交談與提醒聯絡，讓人脈維護不再斷線",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "year-end-self-evaluation-how-to-write",
+    "kind": "article",
+    "title": "你的年終績效自評，到底該怎麼寫",
+    "url": "https://www.vista.tw/blog/year-end-self-evaluation-how-to-write",
+    "date": "2026-11-01",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "自評要寫成主管在校準會議上替你說得清楚的證據",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-era-project-manager-skills",
+    "kind": "article",
+    "title": "AI 時代的專案經理該何去何從？從日本 JSOL 一場「利益」定義之爭，看懂 PM 的五個新基本功",
+    "url": "https://www.vista.tw/blog/ai-era-project-manager-skills",
+    "date": "2026-10-28",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "AI 接手進度追蹤後，PM 的價值在翻譯業務語言與定義問題",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "anthropic-s1-ai-era",
+    "kind": "article",
+    "title": "Anthropic 上市申報書 S-1 白話解讀：三百多頁文件裡，上班族該看懂的 AI 時代七件事",
+    "url": "https://www.vista.tw/blog/anthropic-s1-ai-era",
+    "date": "2026-10-28",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "從 Anthropic 上市申報書看懂 AI 產業的邏輯與對工作的影響",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "bcg-ai-front-runners-redesign-work",
+    "kind": "article",
+    "title": "老闆與主管必讀的 BCG 新研究：AI 跑在前面的公司，改變的是工作方式",
+    "url": "https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work",
+    "date": "2026-10-25",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "culture"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "AI 領先企業改的是工作方式，決策權、知識沉澱與評估標準都要跟著變",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "energy-compounding-book-review",
+    "kind": "article",
+    "title": "我讀《能量複利》：電商人最會算複利，卻最晚算到自己",
+    "url": "https://www.vista.tw/blog/energy-compounding-book-review",
+    "date": "2026-10-16",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "把精力當成會複利的資本來管理，先算清楚自己每天的能量帳",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "mckinsey-ceo-for-all-seasons-book-review",
+    "kind": "article",
+    "title": "你現在處在哪個季節？讀麥肯錫《頂尖CEO的蛻變修煉》",
+    "url": "https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review",
+    "date": "2026-10-13",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "manager",
+      "midcareer"
+    ],
+    "takeaway": "領導者先看清自己處在任期的哪個季節，再決定該做什麼",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "second-answer-ai-creativity-gen-z",
+    "kind": "article",
+    "title": "以 AI 驅動創意，打造 Z 世代有感創新的職場解題藍圖",
+    "url": "https://www.vista.tw/blog/second-answer-ai-creativity-gen-z",
+    "date": "2026-10-09",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "culture"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "AI 讓標準答案貶值，用第二答案思維做出 Z 世代有感的創新",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "colleague-communication-secrets-book-review",
+    "kind": "article",
+    "title": "一個「但是」毀掉整段好話：《會溝通的同事有祕密》讀書心得，學會職場沒人教的隱形課程",
+    "url": "https://www.vista.tw/blog/colleague-communication-secrets-book-review",
+    "date": "2026-10-07",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "職場沒人教的語言規則，從少說一個「但是」開始學",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "startup-of-you-book-review",
+    "kind": "article",
+    "title": "先想好退路，才敢往前衝：《人生是永遠的測試版》讀書心得，用 ABZ 計畫把職涯當新創經營",
+    "url": "https://www.vista.tw/blog/startup-of-you-book-review",
+    "date": "2026-10-07",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "把職涯當新創經營，用 ABZ 計畫備好退路才敢往前衝",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "work-reorganized-book-review",
+    "kind": "article",
+    "title": "《工作大重組》讀書心得：當 AI 開始接手你的工作，你還剩下什麼價值？",
+    "url": "https://www.vista.tw/blog/work-reorganized-book-review",
+    "date": "2026-09-24",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "AI 接手部分工作後，盤點自己還能留下的價值與該補的能力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "manager-work-method-book-review",
+    "kind": "article",
+    "title": "《主管的最強工作術》讀書心得：當 AI 會給答案了，主管為什麼還得自己定義問題",
+    "url": "https://www.vista.tw/blog/manager-work-method-book-review",
+    "date": "2026-09-20",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "efficiency"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "AI 給得出答案，主管的工作是先把問題定義清楚",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "emotionally-charged-book-review",
+    "kind": "article",
+    "title": "《情緒過勞》讀書心得：帶人比做事累，主管的情緒勞動要怎麼修復",
+    "url": "https://www.vista.tw/blog/emotionally-charged-book-review",
+    "date": "2026-09-04",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "culture"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "帶人比做事累，看懂主管的情緒勞動並找到修復方法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "precise-expression-3-minute-note-taking",
+    "kind": "article",
+    "title": "說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術",
+    "url": "https://www.vista.tw/blog/precise-expression-3-minute-note-taking",
+    "date": "2026-08-26",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "說不清楚多半是想不清楚，用 3 分鐘筆記先整理再開口",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "taste-judgment-ai-era-workplace",
+    "kind": "article",
+    "title": "品味 × 判斷力：AI 時代職場人士拒絕淪為機器代工的兩把武器",
+    "url": "https://www.vista.tw/blog/taste-judgment-ai-era-workplace",
+    "date": "2026-08-24",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "promotion"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "AI 把及格線墊高，品味與判斷力是不被機器取代的兩把武器",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "judgment-is-the-real-compounding-asset",
+    "kind": "article",
+    "title": "當答案變得不值錢，判斷力就是你唯一的複利資產",
+    "url": "https://www.vista.tw/blog/judgment-is-the-real-compounding-asset",
+    "date": "2026-08-13",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "答案變便宜之後，練好判斷力與心智預演才是長期的複利",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "mental-rehearsal-uncertain-times",
+    "kind": "article",
+    "title": "讀《做對大腦練習，表現就升級》：世界愈不確定，愈要先在腦中跑過一次",
+    "url": "https://www.vista.tw/blog/mental-rehearsal-uncertain-times",
+    "date": "2026-08-10",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "世界愈不確定，愈要先在腦中預演一次，把表現穩住",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "superagency-direction-over-answers",
+    "kind": "article",
+    "title": "AI 讓答案變便宜之後，真正稀缺的是方向感：讀《超級代理效應》",
+    "url": "https://www.vista.tw/blog/superagency-direction-over-answers",
+    "date": "2026-08-09",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "AI 讓答案變便宜，真正稀缺的是知道要往哪裡走的方向感",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "workplace-iceberg-stop-inner-drain",
+    "kind": "article",
+    "title": "最累的不是做事，是沒做完的事在腦中重播：讀《透視職場冰山》，看懂職場內耗的四種求生姿態",
+    "url": "https://www.vista.tw/blog/workplace-iceberg-stop-inner-drain",
+    "date": "2026-08-04",
+    "creator": "vista",
+    "stations": [
+      "culture"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "看懂職場內耗的四種求生姿態，別讓沒做完的事在腦中重播",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "office-worker-personal-brand",
+    "kind": "article",
+    "title": "上班族沒空、沒料、怕曝光，還能經營個人品牌嗎？你手上有三張創作者買不到的牌",
+    "url": "https://www.vista.tw/blog/office-worker-personal-brand",
+    "date": "2026-07-30",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "上班族經營個人品牌不必辭職，先把解決過的問題存成看得見的作品",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "team-motivation-four-keys",
+    "kind": "article",
+    "title": "為什麼你對團隊這麼好，他們還是沒動力？AI 時代主管帶人帶心的四個關鍵",
+    "url": "https://www.vista.tw/blog/team-motivation-four-keys",
+    "date": "2026-07-30",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "對團隊好不等於帶得動人，掌握 AI 時代主管帶人帶心的四個關鍵",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-for-export-teams",
+    "kind": "article",
+    "title": "外銷團隊怎麼用 AI？把工作量減半的 5 個情境",
+    "url": "https://www.vista.tw/blog/ai-for-export-teams",
+    "date": "2026-07-29",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "外銷業務用 AI 做客戶研究與開發，把重複的工作量砍半",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "infographic-not-just-charts",
+    "kind": "article",
+    "title": "圖很美，卻沒人看懂重點：資訊圖表的三萬年演化，與內容工作者的三道檢查題",
+    "url": "https://www.vista.tw/blog/infographic-not-just-charts",
+    "date": "2026-07-26",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "做圖表前先過三道檢查題，讓讀者一眼看懂重點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "50plus-take-back-pricing-power",
+    "kind": "article",
+    "title": "寫給履歷被已讀不回的 50＋ 朋友：拒絕你的 AI，正是你翻身的最大槓桿",
+    "url": "https://www.vista.tw/blog/50plus-take-back-pricing-power",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "履歷被已讀不回的 50＋ 工作者，用 AI 把經驗變成自己的定價權",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reverse-division-of-labor",
+    "kind": "article",
+    "title": "讀《逆分工》：AI 時代的生產力革命，當一個人開始擁有一支 AI 軍團",
+    "url": "https://www.vista.tw/blog/reverse-division-of-labor",
+    "date": "2026-07-13",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "一個人帶著 AI 軍團工作的時代，梳子型人才與流體智力更吃香",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "personal-brand-tag",
+    "kind": "article",
+    "title": "讓價值被看見：在 AI 時代，打造一張有深度的個人品牌標籤",
+    "url": "https://www.vista.tw/blog/personal-brand-tag",
+    "date": "2026-07-08",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "個人品牌是別人貼在你身上的標籤，AI 時代更要讓它有深度",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "primal-intelligence",
+    "kind": "article",
+    "title": "AI 愈強，你愈該練回這四種本能：《原始智慧》讀後感",
+    "url": "https://www.vista.tw/blog/primal-intelligence",
+    "date": "2026-07-04",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "別急著像 AI 一樣思考，把直覺、想像、情緒與常識練回來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "personal-brand-tag-complete-guide",
+    "kind": "article",
+    "title": "在 AI 時代，如何用一個詞彙形容你：寫給年輕人的個人品牌標籤完整教學",
+    "url": "https://www.vista.tw/blog/personal-brand-tag-complete-guide",
+    "date": "2026-07-01",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "從找定位、養深度到做內容，一步步長出別人記得住的個人標籤",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "health-as-depreciating-asset",
+    "kind": "article",
+    "title": "把健康當成一筆會折舊的資產：陳小薇的「不再硬撐的智慧」，給三明治世代的健康風險管理課",
+    "url": "https://www.vista.tw/blog/health-as-depreciating-asset",
+    "date": "2026-06-30",
+    "creator": "vista",
+    "stations": [
+      "time",
+      "career"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "35 歲後把健康當成會折舊的資產，先盤點再每天少折舊一點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-marketing-workflow",
+    "kind": "article",
+    "title": "職場自救指南：AI 不會取代你，但擁有 AI 工作流的人會",
+    "url": "https://www.vista.tw/blog/ai-marketing-workflow",
+    "date": "2026-06-29",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "AI 不會直接取代你，擁有個人 AI 工作流的同行才會",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "output-note",
+    "kind": "article",
+    "title": "讀完就忘，不是你的記性差：把每一本書變成行動的輸出筆記",
+    "url": "https://www.vista.tw/blog/output-note",
+    "date": "2026-06-29",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "讀完就忘是只輸入不輸出，用輸出筆記把書變成行動",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-second-brain-career-upgrade",
+    "kind": "article",
+    "title": "聰明用 AI，職能大升級：別只用它寫文案，4 種讓 AI 接上第二大腦的高階用法",
+    "url": "https://www.vista.tw/blog/ai-second-brain-career-upgrade",
+    "date": "2026-06-22",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "讓 AI 接上筆記系統，做決策覆盤、找知識缺口、把半成品變成果",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "turn-your-skill-into-a-recipe-card",
+    "kind": "article",
+    "title": "你會、但每次都得重講的那件事，值得寫成一張卡：把拿手絕活變成 AI 的說明書",
+    "url": "https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card",
+    "date": "2026-06-18",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "把只存在腦中的拿手本事寫成一張卡，才交得出去給新人或 AI",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "top-performer-cant-be-manager",
+    "kind": "article",
+    "title": "業績最好的人，為什麼不能升主管？聽完陳宗賢，我替知識工作者補上三個沒人提醒的重點",
+    "url": "https://www.vista.tw/blog/top-performer-cant-be-manager",
+    "date": "2026-06-13",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "業績最好的人未必適合當主管，升遷前先建制度、分清領導與管理",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "discipline-to-freedom-liu-yiyou",
+    "kind": "article",
+    "title": "自律不是苦行，是自由的乘法：聽劉奕酉談《自律到自由的本事》",
+    "url": "https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou",
+    "date": "2026-06-12",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "自律不是苦行，從最低有效自律開始，換來更多自由",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "claude-read-your-notes-anytype-mcp-guide",
+    "kind": "article",
+    "title": "讓 Claude 讀懂你的筆記：寫給上班族的 Anytype × MCP 第二大腦入門指南",
+    "url": "https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide",
+    "date": "2026-06-05",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "零基礎把 Claude 串上筆記軟體，讓第二大腦回應你的工作提問",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-agent-era-decompose-your-workflow",
+    "kind": "article",
+    "title": "活用 AI 的起點不是挑工具，而是拆解工作流程：寫給 AI agent 與 vibe coding 元年的你",
+    "url": "https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow",
+    "date": "2026-05-22",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "活用 AI 的起點不是挑工具，而是先拆解自己的工作流程",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "hao-reading-book-review",
+    "kind": "article",
+    "title": "從讀書會主持人視角讀《郝會讀書》：把讀過的書，變成自己人生的一部分",
+    "url": "https://www.vista.tw/blog/hao-reading-book-review",
+    "date": "2026-04-29",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用四一讀書法把書的故事接上自己的故事，讀過的知識才留得下來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "precise-data-storytelling-monetize-reports",
+    "kind": "article",
+    "title": "精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力",
+    "url": "https://www.vista.tw/blog/precise-data-storytelling-monetize-reports",
+    "date": "2026-04-27",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "會拉數據不稀奇，能把報表說成商業故事的人才稀缺",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "stop-collecting-design-ai-workflow",
+    "kind": "article",
+    "title": "別再只收藏 AI 工具：四步驟設計工作流，搭上第二波 AI 紅利",
+    "url": "https://www.vista.tw/blog/stop-collecting-design-ai-workflow",
+    "date": "2026-04-26",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "別再收藏 AI 工具，用一張 A4 紙四個步驟設計自己的工作流",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "5c-framework-ai-era",
+    "kind": "article",
+    "title": "AI 做不到的五件事：LinkedIn CEO 親授 5C 框架，在 AI 時代成為不可取代的人",
+    "url": "https://www.vista.tw/blog/5c-framework-ai-era",
+    "date": "2026-04-24",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "好奇心、勇氣、創造力、同理心與溝通力，是 AI 取代不了的五件事",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "ai-agent-digital-twin-workflow",
+    "kind": "article",
+    "title": "善用 AI Agent 數位分身，從中高階主管升級為 Agent 總司令",
+    "url": "https://www.vista.tw/blog/ai-agent-digital-twin-workflow",
+    "date": "2026-04-20",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "中高階主管重構工作流，讓 AI Agent 數位分身替你分擔執行",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "debono-beautiful-mind-book-review",
+    "kind": "article",
+    "title": "讀完《狄波諾的水平思考式對話法》，我重新理解了什麼叫會聊天",
+    "url": "https://www.vista.tw/blog/debono-beautiful-mind-book-review",
+    "date": "2026-04-07",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "學會加法式同意與岔題的藝術，讓職場對話更有意思也更有收穫",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "presentation-technique-book-review",
+    "kind": "article",
+    "title": "簡報不只是技術，更是一場傳播的修煉：參加福哥《簡報的技術》新書發表會有感",
+    "url": "https://www.vista.tw/blog/presentation-technique-book-review",
+    "date": "2026-03-22",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "簡報是一場傳播的修煉，AI 時代上臺說服人的依然是你自己",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "focus-book-review",
+    "kind": "article",
+    "title": "專注力是你最珍貴的資產：《誰也偷不走你的專注力》讀書心得",
+    "url": "https://www.vista.tw/blog/focus-book-review",
+    "date": "2026-03-19",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "專注力不是被偷走而是被自己交出去，學會把它守回來",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "liberal-arts-ai-era-positioning",
+    "kind": "article",
+    "title": "文科生在 AI 時代如何立足？你的優勢比你想的更強大",
+    "url": "https://www.vista.tw/blog/liberal-arts-ai-era-positioning",
+    "date": "2026-03-16",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "switcher"
+    ],
+    "takeaway": "文科生的批判思維、模糊處理與說故事能力，正是 AI 時代的優勢",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "you-just-look-hardworking-book-review",
+    "kind": "article",
+    "title": "《你只是看起來很努力》讀書心得：AI 時代，別讓假努力吞噬你的能量",
+    "url": "https://www.vista.tw/blog/you-just-look-hardworking-book-review",
+    "date": "2026-03-16",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "辨識假努力、停止無謂焦慮，把力氣花在真正有產出的地方",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-professionals-leverage-ai-agents",
+    "kind": "article",
+    "title": "職場人士如何善用 AI Agent？從問 AI 到讓 AI 幫你做的關鍵轉變",
+    "url": "https://www.vista.tw/blog/how-professionals-leverage-ai-agents",
+    "date": "2026-03-15",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "從問 AI 到讓 AI 幫你做，職場人士優先導入 AI Agent 的三個場景",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "innovation-workshop-unlock-potential",
+    "kind": "article",
+    "title": "從卡關到突破——解鎖你的職場創新潛力",
+    "url": "https://www.vista.tw/blog/innovation-workshop-unlock-potential",
+    "date": "2026-03-02",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "工作卡關時用六步驟創新方程式，從定義問題一路走到落地執行",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "claude-code-for-knowledge-workers",
+    "kind": "article",
+    "title": "Claude Code 不只是工程師的工具：五個讓知識工作者驚豔的實戰用法",
+    "url": "https://www.vista.tw/blog/claude-code-for-knowledge-workers",
+    "date": "2026-02-15",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "Claude Code 不只給工程師，知識工作者也能用它做調查報告與整理筆記",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "three-minute-logic",
+    "kind": "article",
+    "title": "AI 時代最被低估的超能力：邏輯力——讀《三分鐘邏輯課》的 9 個實戰啟發",
+    "url": "https://www.vista.tw/blog/three-minute-logic",
+    "date": "2026-02-13",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "AI 時代拉開差距的是邏輯力，九個啟發練出清楚的思考與表達",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "find-your-sweet-spot",
+    "kind": "article",
+    "title": "《找到你的甜蜜點》讀後感：在人生的擊球區裡，找到屬於自己的最佳位置",
+    "url": "https://www.vista.tw/blog/find-your-sweet-spot",
+    "date": "2026-02-12",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "努力之外更要找對站位，在自己的擊球區發揮好奇心與領導力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "something-big-is-happening",
+    "kind": "article",
+    "title": "大事正在發生，而你準備好了嗎？——讀麥特・舒默〈Something Big Is Happening〉有感",
+    "url": "https://www.vista.tw/blog/something-big-is-happening",
+    "date": "2026-02-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "AI 變化比想像中快，十個建議幫你現在就開始調整工作方式",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "para-ai-era-information-management",
+    "kind": "article",
+    "title": "PARA 真的是 AI 時代的資訊管理關鍵嗎？",
+    "url": "https://www.vista.tw/blog/para-ai-era-information-management",
+    "date": "2026-02-10",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "PARA 不是萬靈丹，讓 AI 管秩序，人保留有意義的混沌",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-presentation-book-review",
+    "kind": "article",
+    "title": "當 AI 遇上簡報：一本讓你重新思考工作流程的實戰指南",
+    "url": "https://www.vista.tw/blog/ai-presentation-book-review",
+    "date": "2026-01-26",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把 AI 工具串成簡報工作流，從構思到設計都更快更有料",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "honnold-career-ladder",
+    "kind": "article",
+    "title": "霍諾德攀登臺北 101 的啟示：從極限運動家身上學會職涯的階梯思維",
+    "url": "https://www.vista.tw/blog/honnold-career-ladder",
+    "date": "2026-01-25",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "從霍諾德攀登臺北 101 學職涯階梯思維，天賦、風險與專注都要練",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pm-beautiful-sorrow-ai-era",
+    "kind": "article",
+    "title": "PM 的美麗與哀愁：AI 時代，產品經理會被取代還是被迫升級？",
+    "url": "https://www.vista.tw/blog/pm-beautiful-sorrow-ai-era",
+    "date": "2026-01-23",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "AI 重塑產品經理角色，從協調者轉型為建造者的三層能力升級",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "multipotentialite-value-creation-guide",
+    "kind": "article",
+    "title": "擁有多項興趣的你，如何把「什麼都想學」變成獨特優勢？",
+    "url": "https://www.vista.tw/blog/multipotentialite-value-creation-guide",
+    "date": "2026-01-20",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "興趣太多不是缺點，把跨領域組合成別人沒有的獨特優勢",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "precision-questioning-skills-ai-era",
+    "kind": "article",
+    "title": "當 AI 把答案變便宜，真正值錢的是你問得夠不夠精準",
+    "url": "https://www.vista.tw/blog/precision-questioning-skills-ai-era",
+    "date": "2026-01-20",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "答案變便宜後好問題更值錢，用提問在會議與談判中取得主導權",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "okr-digital-marketing-transformation",
+    "kind": "article",
+    "title": "精準行銷的致勝關鍵：用 OKR 驅動數位變革",
+    "url": "https://www.vista.tw/blog/okr-digital-marketing-transformation",
+    "date": "2026-01-19",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "OKR 不只是訂目標，而是驅動團隊變革的完整策略循環",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "build-your-unbeatable-system",
+    "kind": "article",
+    "title": "別再追逐工具了！在 AI 時代打造屬於你的「不敗系統」",
+    "url": "https://www.vista.tw/blog/build-your-unbeatable-system",
+    "date": "2026-01-17",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "別再追逐新工具，建立四層工作系統才能掌握自己的方向",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "senior-ai-awakening",
+    "kind": "article",
+    "title": "給中高年級的 AI 轉型課：你的經驗，是 AI 最欠缺的黃金資產",
+    "url": "https://www.vista.tw/blog/senior-ai-awakening",
+    "date": "2026-01-13",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "經驗、直覺與信任是 AI 欠缺的資產，中高齡者可以主動引領",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "i-read-the-yield-of-thinking",
+    "kind": "article",
+    "title": "我看《思維的良率》：強化四種思考力，養成商業思維",
+    "url": "https://www.vista.tw/blog/i-read-the-yield-of-thinking",
+    "date": "2025-11-14",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "借鏡半導體業的良率概念，強化四種思考力養成商業思維",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-where-do-first-class-people",
+    "kind": "article",
+    "title": "我看《一流的人讀書，都在哪裡畫線？：菁英閱讀的深思考技術》：不要在既有信念上畫線，而是要吸收未知",
+    "url": "https://www.vista.tw/blog/i-read-where-do-first-class-people",
+    "date": "2025-11-09",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "讀書別只在既有信念上畫線，要畫在讓你吸收未知的地方",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "test-tools-21-thinking-tools-to-effectively",
+    "kind": "article",
+    "title": "《考具：有效掌握企劃、發想的 21 個思考工具》推薦序：經得起時代淬煉的好書",
+    "url": "https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively",
+    "date": "2025-11-07",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "21 個思考工具，幫企劃與行銷工作者有效發想點子",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "build-your-private-board-of-directors",
+    "kind": "article",
+    "title": "建立你的私人董事會：讓成長不再孤單，也不再盲目",
+    "url": "https://www.vista.tw/blog/build-your-private-board-of-directors",
+    "date": "2025-11-02",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "找齊導師、教練、支持者、挑戰者與同儕，組一個私人董事會",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "dont-let-your-efforts-be-forgotten",
+    "kind": "article",
+    "title": "別讓你的努力被遺忘，巧用 AI 打造職涯的第二大腦",
+    "url": "https://www.vista.tw/blog/dont-let-your-efforts-be-forgotten",
+    "date": "2025-10-30",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把專案與學習存進 AI 第二大腦，考核與轉職時努力才不會被遺忘",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-mindset-to-win-in",
+    "kind": "article",
+    "title": "我看《心態致勝》：追求卓越，請內建成長型思維",
+    "url": "https://www.vista.tw/blog/i-read-mindset-to-win-in",
+    "date": "2025-10-26",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "內建成長型思維，把挫折當成追求卓越的練習",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "focus-20-high-density-work",
+    "kind": "article",
+    "title": "《聚焦 20% 高密度工作力：學會「挑工作做」，用最少時間得到最大成效》推薦序：告別完美主義，做一個高密度工作者",
+    "url": "https://www.vista.tw/blog/focus-20-high-density-work",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "學會挑工作做、告別完美主義，用最少時間得到最大成效",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "should-i-take-certification-only-with",
+    "kind": "article",
+    "title": "我該考認證嗎？有實力，才能在職場上通行無阻",
+    "url": "https://www.vista.tw/blog/should-i-take-certification-only-with",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "newbie",
+      "switcher"
+    ],
+    "takeaway": "證照不是職場通行證，先想清楚它能不能證明你的實力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slow-down-for-a-second-philosophy-1",
+    "kind": "article",
+    "title": "「慢一秒鐘」哲學：追求快慢有致的節奏",
+    "url": "https://www.vista.tw/blog/slow-down-for-a-second-philosophy-1",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "多工成為常態時刻意慢一秒，找回快慢有致的工作節奏",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "welcome-the-advent-of-the-part-time",
+    "kind": "article",
+    "title": "迎接「專業餘」時代的來臨：興趣與專業如何兼顧",
+    "url": "https://www.vista.tw/blog/welcome-the-advent-of-the-part-time",
+    "date": "2025-10-25",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "盤點興趣與專業，在專業餘時代兼顧兩者走出自己的路",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "facing-the-advent-of-the-era",
+    "kind": "article",
+    "title": "因應生成式人工智慧的時代來臨：職場人士的 AI 行動指南",
+    "url": "https://www.vista.tw/blog/facing-the-advent-of-the-era",
+    "date": "2025-10-24",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "生成式 AI 改變工作內容，職場人士該如何因應的行動指南",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-generative-ai-tools-to",
+    "kind": "article",
+    "title": "善用生成式 AI 工具，提升職場人士的創造力",
+    "url": "https://www.vista.tw/blog/make-good-use-of-generative-ai-tools-to",
+    "date": "2025-10-24",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用生成式 AI 工具激發點子，提升工作上的創造力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-key-thinking-power-learn",
+    "kind": "article",
+    "title": "我看《關鍵思考力》：學會乾淨思考，人生自然變得簡單",
+    "url": "https://www.vista.tw/blog/i-read-key-thinking-power-learn",
+    "date": "2025-10-14",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "思考不是想更多，先刪除雜訊才能專注想對的事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "rereading-the-pyramid-principle-with-ai-thinking",
+    "kind": "article",
+    "title": "用 AI 思維重讀《金字塔原理》：職場人士的智能時代思考指南",
+    "url": "https://www.vista.tw/blog/rereading-the-pyramid-principle-with-ai-thinking",
+    "date": "2025-09-15",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "用 AI 思維重讀金字塔原理，結論先行讓人與 AI 都聽得懂",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "the-power-of-not-telling-huang",
+    "kind": "article",
+    "title": "萬言萬當，不如一默：黃庭堅名句的意思、出處，與 AI 時代的啟示",
+    "url": "https://www.vista.tw/blog/the-power-of-not-telling-huang",
+    "date": "2025-07-20",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "人人都在發聲的時代，懂得何時沉默也是職場上的表達力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "not-sacrifice-but-fulfillment-to-every",
+    "kind": "article",
+    "title": "不是犧牲，而是成全：致每位用愛書寫人生的工作媽媽──讀丘美珍《工作媽媽學會的事》有感",
+    "url": "https://www.vista.tw/blog/not-sacrifice-but-fulfillment-to-every",
+    "date": "2025-07-11",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "culture"
+    ],
+    "roles": [
+      "midcareer",
+      "staff"
+    ],
+    "takeaway": "工作媽媽離開又重返職場的轉折，成功不必以犧牲來定義",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-ogstm-strategy-tools",
+    "kind": "article",
+    "title": "善用 OGSTM 策略工具，構建行動藍圖",
+    "url": "https://www.vista.tw/blog/make-good-use-of-ogstm-strategy-tools",
+    "date": "2025-06-08",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "用 OGSTM 把目標、策略、戰術與衡量串成可執行的行動藍圖",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-make-your-life-better",
+    "kind": "article",
+    "title": "如何讓自己命變好？三個圓的交集，才是人生真正的富足",
+    "url": "https://www.vista.tw/blog/how-to-make-your-life-better",
+    "date": "2025-05-27",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "找到喜歡、擅長與有錢拿的交集，靠的是長期佈局而非運氣",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "ai-action-guide-to-learning-and-application",
+    "kind": "article",
+    "title": "AI 學習與應用的行動指南：獻給職場人士的實戰手冊",
+    "url": "https://www.vista.tw/blog/ai-action-guide-to-learning-and-application",
+    "date": "2025-05-22",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "從恐懼到擁抱 AI，職場人士學習與應用 AI 的實戰路線",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "improve-the-power-of-proposals-and",
+    "kind": "article",
+    "title": "提升提案力，翻轉商業行銷簡報",
+    "url": "https://www.vista.tw/blog/improve-the-power-of-proposals-and",
+    "date": "2025-04-27",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "向廣告人學提案，看懂每次簡報背後的攻防邏輯與心理動線",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "turn-ai-into-your-second-brain",
+    "kind": "article",
+    "title": "把 AI 變成你的第二大腦：你不是在做簡報，你在設計影響力！",
+    "url": "https://www.vista.tw/blog/turn-ai-into-your-second-brain",
+    "date": "2025-03-31",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "簡報是在設計影響力，分清楚哪些交給 AI、哪些自己來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "chen-zongxians-business-methodology-a-comprehensive",
+    "kind": "article",
+    "title": "陳宗賢的經營方法論：從數據決策到團隊管理的全方位策略",
+    "url": "https://www.vista.tw/blog/chen-zongxians-business-methodology-a-comprehensive",
+    "date": "2025-03-05",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "從數據決策、團隊管理到績效評估，學一套主管用得上的經營方法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "building-workplace-writing-skills-starts-with",
+    "kind": "article",
+    "title": "打造職場寫作力，從做筆記開始",
+    "url": "https://www.vista.tw/blog/building-workplace-writing-skills-starts-with",
+    "date": "2025-01-26",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "職場寫作力從做筆記開始，練習把會議與講座精華簡要重現",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-five-key-strategies-to-create",
+    "kind": "article",
+    "title": "掌握五個關鍵策略，打造專屬你的成功履歷",
+    "url": "https://www.vista.tw/blog/master-five-key-strategies-to-create",
+    "date": "2024-05-30",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "五個策略讓你的履歷在大量求職者中脫穎而出",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "effective-time-management-eat-the-frog",
+    "kind": "article",
+    "title": "高效時間管理術：先吃掉那隻青蛙",
+    "url": "https://www.vista.tw/blog/effective-time-management-eat-the-frog",
+    "date": "2024-05-19",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "每天先處理最難也最重要的那件事，其餘的事自然好辦",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "workplace-revolution-build-an-impeccable-resume",
+    "kind": "article",
+    "title": "職場革命：運用ChatGPT打造無懈可擊的履歷",
+    "url": "https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume",
+    "date": "2024-02-15",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "ai"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "用 ChatGPT 釐清目標、凸顯成就與關鍵詞，優化自己的履歷",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-mckinsey-thinking-techniques",
+    "kind": "article",
+    "title": "《現學現用的麥肯錫思考技術》推薦序：從簡報、邏輯表達到寫作，立刻套用",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-mckinsey-thinking-techniques",
+    "date": "2024-02-06",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "麥肯錫思考技術從簡報、邏輯表達到寫作，都能立刻套用",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "embracing-the-ai-era-facing-future",
+    "kind": "article",
+    "title": "擁抱AI時代：以開放的心態，面對未來的機遇與挑戰",
+    "url": "https://www.vista.tw/blog/embracing-the-ai-era-facing-future",
+    "date": "2024-02-05",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "以開放心態面對 AI 帶來的機遇與挑戰，別只停在焦慮",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-ai-tools",
+    "kind": "article",
+    "title": "善用AI工具，掌握大人的學習方法",
+    "url": "https://www.vista.tw/blog/make-good-use-of-ai-tools",
+    "date": "2024-02-05",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "中壯年也能善用 AI 工具，用大人的學習方法跟上時代",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-chatgpt-skillfully-to-provide-suggestions",
+    "kind": "article",
+    "title": "巧用ChatGPT，為轉換工作跑道出謀劃策",
+    "url": "https://www.vista.tw/blog/use-chatgpt-skillfully-to-provide-suggestions",
+    "date": "2024-02-04",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "switcher"
+    ],
+    "takeaway": "轉換跑道前讓 ChatGPT 幫你盤點能力、研究產業與規劃路徑",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "compound-interest-thinking-make-small-changes",
+    "kind": "article",
+    "title": "《複利思維：讓小改變成為大轉變，用複利提高人生獲利的長期效應》推薦序：每天醒來比昨天更聰明一點",
+    "url": "https://www.vista.tw/blog/compound-interest-thinking-make-small-changes",
+    "date": "2023-09-02",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把複利思維用在學習與習慣上，每天醒來比昨天更聰明一點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "go-linkedin-and-build-your-personal",
+    "kind": "article",
+    "title": "前進LinkedIn，打造個人品牌",
+    "url": "https://www.vista.tw/blog/go-linkedin-and-build-your-personal",
+    "date": "2023-08-15",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "經營 LinkedIn 建立職場連結，讓機會主動找上你",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-simon-learning-method",
+    "kind": "article",
+    "title": "西蒙學習法是什麼？用「組塊」拆解知識，半年掌握一門學問",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-simon-learning-method",
+    "date": "2023-08-10",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "用組塊拆解知識，半年掌握一門新學問",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "workplace-improvement-techniques-in-the-intelligent",
+    "kind": "article",
+    "title": "智能時代的職場精進術",
+    "url": "https://www.vista.tw/blog/workplace-improvement-techniques-in-the-intelligent",
+    "date": "2023-08-09",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "善用 AI 工具搭配批判思考，在社群上經營職場影響力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "network-management-method-in-the-era",
+    "kind": "article",
+    "title": "行動時代的人脈經營法：將「我想做的事」，昇華成「我們想做的事」",
+    "url": "https://www.vista.tw/blog/network-management-method-in-the-era",
+    "date": "2023-07-01",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把我想做的事昇華成我們想做的事，人脈自然長出來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "use-ai-copywriting-to-market-yourself",
+    "kind": "article",
+    "title": "用AI文案力行銷自己：線上履歷健診",
+    "url": "https://www.vista.tw/blog/use-ai-copywriting-to-market-yourself",
+    "date": "2023-06-29",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "switcher"
+    ],
+    "takeaway": "用 AI 文案力健診履歷，把自己行銷給面試官",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "writing-skills-that-every-office-worker",
+    "kind": "article",
+    "title": "上班族都應該具備的「寫作力」",
+    "url": "https://www.vista.tw/blog/writing-skills-that-every-office-worker",
+    "date": "2022-09-26",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "上班族離不開寫作，從公文、報告到 Email 都要寫得清楚",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "master-the-golden-circle-rule-and",
+    "kind": "article",
+    "title": "掌握「黃金圈法則」，打造一份具有行銷思維的吸睛簡報",
+    "url": "https://www.vista.tw/blog/master-the-golden-circle-rule-and",
+    "date": "2022-09-13",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用黃金圈法則從 Why 出發，做出有行銷思維的吸睛簡報",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "write-about-workplace-competitiveness-cleverly-use",
+    "kind": "article",
+    "title": "寫出職場競爭力：巧妙運用黃金三角法則，幫你搞定商務郵件與提案企畫",
+    "url": "https://www.vista.tw/blog/write-about-workplace-competitiveness-cleverly-use",
+    "date": "2022-08-07",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "用黃金三角法則寫商務郵件與提案企畫，展現職場競爭力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "have-you-ever-thought-about-turning",
+    "kind": "article",
+    "title": "你想過把愛好當工作嗎？",
+    "url": "https://www.vista.tw/blog/have-you-ever-thought-about-turning",
+    "date": "2022-06-09",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "想把愛好當工作，先以樂趣為優先，再一輩子做好一件事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-have-you-started",
+    "kind": "article",
+    "title": "《Vista的小聲音》：你開始寫「辦到了清單」了嗎",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-have-you-started",
+    "date": "2022-02-21",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "每週從辦到了清單挑一件事反思，用數字與觀察看見自己的成長",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-how-to-write-2",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何寫出讓人心動的履歷",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-how-to-write-2",
+    "date": "2022-02-15",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "寫出讓人心動的履歷與自傳，先想清楚對方想看什麼",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-little-voice-of-vista-how-9",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何做好在家工作的準備",
+    "url": "https://www.vista.tw/blog/the-little-voice-of-vista-how-9",
+    "date": "2022-02-03",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "在家工作先安排好環境、作息與工具，才能維持效率",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-little-voice-of-vista-how-8",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何達成目標",
+    "url": "https://www.vista.tw/blog/the-little-voice-of-vista-how-8",
+    "date": "2022-02-02",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用 SMART 原則把目標訂得明確、可衡量、有時限",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-how-to-find",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何找到自己的關鍵字",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-how-to-find",
+    "date": "2022-02-01",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "找到代表自己的關鍵字，讓別人記住你的專業",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vistas-little-voice-how-to-turn",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何把弱點變強項",
+    "url": "https://www.vista.tw/blog/vistas-little-voice-how-to-turn",
+    "date": "2022-01-31",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "switcher"
+    ],
+    "takeaway": "坦然面對缺點並把它轉成強項，面試被問優缺點也不怕",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-little-voice-of-vista-how-7",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何設計引人入勝的簡報 feat. 「內容駭客」網站共同創辦人秦振家",
+    "url": "https://www.vista.tw/blog/the-little-voice-of-vista-how-7",
+    "date": "2022-01-28",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "設計吸睛簡報先抓內容策略，再談版面與視覺",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-little-voice-of-vista-how",
+    "kind": "article",
+    "title": "《Vista的小聲音》：如何做好時間管理",
+    "url": "https://www.vista.tw/blog/the-little-voice-of-vista-how",
+    "date": "2022-01-10",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "辨認高價值任務，把黃金時間與專注力留給最重要的事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-little-voice-of-vista-another",
+    "kind": "article",
+    "title": "《Vista的小聲音》：換種方式訂定新年新目標",
+    "url": "https://www.vista.tw/blog/the-little-voice-of-vista-another",
+    "date": "2022-01-03",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "改用 PYR 回顧去年的行事曆，找出明年該多做與少做的事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "one-hit-will-hit-reading-experience",
+    "kind": "article",
+    "title": "《一擊必中！給職場人的簡報策略書》閱讀心得：設計一份有效的簡報，從擬定內容策略開始",
+    "url": "https://www.vista.tw/blog/one-hit-will-hit-reading-experience",
+    "date": "2021-11-27",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "設計有效簡報先擬定內容策略，讓受眾改變想法並採取行動",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reading-experience-of-if-you-want",
+    "kind": "article",
+    "title": "《要忙，就忙得有意義》閱讀心得：把最好的時段留給自己，創造怦然心動的感受",
+    "url": "https://www.vista.tw/blog/reading-experience-of-if-you-want",
+    "date": "2021-11-19",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把最好的時段留給最重要的事，忙也要忙得有意義",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-atomic-time-dont",
+    "kind": "article",
+    "title": "《原子時間》推薦序：不求做得好，但求做得久",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-atomic-time-dont",
+    "date": "2021-11-04",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "善用下班後的時間經營自己，不求做得好但求做得久",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reading-experience-of-lazy-mans-illustrated",
+    "kind": "article",
+    "title": "《懶人圖解簡報術：把複雜知識變成一看就秒懂的圖解懶人包》閱讀心得：換位思考、化繁為簡，做出打動人心的好簡報",
+    "url": "https://www.vista.tw/blog/reading-experience-of-lazy-mans-illustrated",
+    "date": "2021-10-28",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "換位思考、化繁為簡，把複雜知識做成一看就懂的圖解",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-its-not-the",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：累死你的不是工作，是工作方法",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-its-not-the",
+    "date": "2021-08-25",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "累垮你的往往不是工作量，而是沒用對工作方法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-overcome-procrastination",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：如何擺脫拖延症",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-overcome-procrastination",
+    "date": "2021-08-12",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "拖延是常態不必慌，先正視原因再用具體方法一步步擺脫",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-the-talents-the",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：未來在等待的人才",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-the-talents-the",
+    "date": "2021-07-22",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "麥肯錫歸納的四大類未來技能，是延長職涯的能力清單",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vesta-cocoon-diary-how-to-manage",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：如何管理時間",
+    "url": "https://www.vista.tw/blog/vesta-cocoon-diary-how-to-manage",
+    "date": "2021-07-15",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "時間無法管理，能管的是自己，先找出拖延癥結再對症下藥",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "vista-cocoon-diary-career-path",
+    "kind": "article",
+    "title": "《維斯塔繭居日記》：career path",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-career-path",
+    "date": "2021-06-25",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "回顧跨界的職涯路徑，選工作時更要傾聽自己內心的聲音",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "handbook-work-method-from-japan-lecture",
+    "kind": "article",
+    "title": "「來自日本的手帳工作法」講座分享會：巧妙運用九宮格，找到玩味與效率人生的樂趣",
+    "url": "https://www.vista.tw/blog/handbook-work-method-from-japan-lecture",
+    "date": "2021-04-21",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用九宮格手帳管理工作與生活，兼顧效率與樂趣",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "are-you-writing-notes-or-are",
+    "kind": "article",
+    "title": "你在寫筆記，還是筆記在寫你？",
+    "url": "https://www.vista.tw/blog/are-you-writing-notes-or-are",
+    "date": "2021-04-17",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "筆記是為了用而不是為了寫，別讓筆記反過來綁住你",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-dont-do-list-the",
+    "kind": "article",
+    "title": "我看《不辦清單：史上最不勵志的爛泥哲學書 》：貫徹減法思維，堅持做好自己",
+    "url": "https://www.vista.tw/blog/i-read-dont-do-list-the",
+    "date": "2020-12-23",
+    "creator": "vista",
+    "stations": [
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "列一張不辦清單，放下不必要的追求，把力氣留給想做的事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watched-coach-myself-from-the",
+    "kind": "article",
+    "title": "我看《教練自己》：從球場到職場，張嗣漢教你做自己的教練",
+    "url": "https://www.vista.tw/blog/i-watched-coach-myself-from-the",
+    "date": "2020-05-22",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "culture"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "從球場到職場，學會當自己的教練帶領自己與團隊",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-future-resume-design-your",
+    "kind": "article",
+    "title": "我看《未來履歷書：人生100年時代，設計你的未來商業藍圖》：提升自己的市場價值",
+    "url": "https://www.vista.tw/blog/i-read-future-resume-design-your",
+    "date": "2020-05-20",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "人生百年時代，用目標管理設計自己的未來履歷與市場價值",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watched-if-im-not-melancholy",
+    "kind": "article",
+    "title": "我看《不憂鬱，哪算是工作》：條條大路通自己",
+    "url": "https://www.vista.tw/blog/i-watched-if-im-not-melancholy",
+    "date": "2020-05-08",
+    "creator": "vista",
+    "stations": [
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "對照兩位日本職場戰將的工作觀，找到適合自己的工作態度",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "learn-presentation-skills-from-softbank-chairman",
+    "kind": "article",
+    "title": "跟軟銀董事長孫正義學簡報技巧：圖文資訊巧妙搭配，價值主張有效傳達",
+    "url": "https://www.vista.tw/blog/learn-presentation-skills-from-softbank-chairman",
+    "date": "2020-05-07",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "學孫正義用圖文搭配傳達價值主張，讓簡報抓住注意力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-creating-learning-technologies-for",
+    "kind": "article",
+    "title": "我看《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》：唯有懂得自我思考，建構「以終為始」的發展策略方得以倖存",
+    "url": "https://www.vista.tw/blog/i-read-creating-learning-technologies-for",
+    "date": "2020-05-06",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "年過 40 仍不可或缺，靠的是自我思考與以終為始的學習策略",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "what-time-investment-method-to-increase",
+    "kind": "article",
+    "title": "《年收入增加10倍的時間投資法》教我的事：創造有意義的時間，請優先去做有興趣又能賺錢的事",
+    "url": "https://www.vista.tw/blog/what-time-investment-method-to-increase",
+    "date": "2020-04-26",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "把時間當成投資，重視不做的事並把結果量化",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "are-you-a-potential-rookie-or",
+    "kind": "article",
+    "title": "你是潛力新秀，還是即戰力？",
+    "url": "https://www.vista.tw/blog/are-you-a-potential-rookie-or",
+    "date": "2020-04-22",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "求職時想清楚自己是潛力新秀還是即戰力，用對方式展現價值",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "being-willing-to-answer-is-a",
+    "kind": "article",
+    "title": "願意回答是情分，不幫你才是本分：請先學會「問對問題」",
+    "url": "https://www.vista.tw/blog/being-willing-to-answer-is-a",
+    "date": "2020-04-22",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "別人願意回答是情分，先學會問對問題再開口求助",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-do-i-develop-confidence-dont",
+    "kind": "article",
+    "title": "我該如何培養自信？別只是想像，還要實際行動",
+    "url": "https://www.vista.tw/blog/how-do-i-develop-confidence-dont",
+    "date": "2020-04-22",
+    "creator": "vista",
+    "stations": [
+      "culture"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "自信不是想出來的，而是靠實際行動一點一滴累積",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-a-complete-collection",
+    "kind": "article",
+    "title": "《打造理想人生的習慣大全》推薦序：自我成長，從建立好習慣開始",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-a-complete-collection",
+    "date": "2020-04-18",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "自我成長從建立好習慣開始，一次改一個擺脫拖延",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-why-top-notch-executives",
+    "kind": "article",
+    "title": "《為什麼一流主管都用跨頁週間行事曆》推薦序：學習優秀主管的工作習慣及思維模式",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-why-top-notch-executives",
+    "date": "2020-04-18",
+    "creator": "vista",
+    "stations": [
+      "time",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "學一流主管用跨頁週間行事曆，看清整週工作與優先順序",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-use-modular-presentations-to-solve",
+    "kind": "article",
+    "title": "《我用模組化簡報，解決99.9%的工作難題》推薦序：想要設計好簡報，請從目標受眾的角度出發",
+    "url": "https://www.vista.tw/blog/i-use-modular-presentations-to-solve",
+    "date": "2020-02-22",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "從目標受眾的角度出發，用模組化簡報解決工作難題",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "reading-experience-of-the-law-of",
+    "kind": "article",
+    "title": "《聰明人都實踐的輸出力法則：用1%投入做到99.9%產出，徹底翻轉工作與人生》閱讀心得：重要的不是完美，而是完成",
+    "url": "https://www.vista.tw/blog/reading-experience-of-the-law-of",
+    "date": "2019-10-09",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "重要的不是完美而是完成，用輸出帶動工作與學習",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "youll-understand-at-a-glance-from",
+    "kind": "article",
+    "title": "《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》推薦序：請以終為始，優先思考簡報的目的與結論",
+    "url": "https://www.vista.tw/blog/youll-understand-at-a-glance-from",
+    "date": "2019-08-19",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "做簡報與資料先想清楚目的與結論，從 NG 改到 OK",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "key-expression-techniques-that-are-easy",
+    "kind": "article",
+    "title": "《一聽就懂的重點表達術：不只秒懂，還能讓人自發行動的說明力》推薦序：掌握淺顯易懂的原則，陪閱聽眾走過一段精神旅程",
+    "url": "https://www.vista.tw/blog/key-expression-techniques-that-are-easy",
+    "date": "2019-08-07",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "淺顯易懂才能讓人行動，練好一聽就懂的重點表達",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-zangxingliu-briefing-thinking-technique",
+    "kind": "article",
+    "title": "我看《忘形流簡報思考術：找到說服邏輯，讓你的價值被看見！》：放飛靈感，不拘泥於傳統的簡報心法",
+    "url": "https://www.vista.tw/blog/i-read-zangxingliu-briefing-thinking-technique",
+    "date": "2019-06-03",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "簡報是為了佈達共識，先找到說服邏輯再談設計",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-do-time-management-well",
+    "kind": "article",
+    "title": "如何做好「時間管理」？",
+    "url": "https://www.vista.tw/blog/how-to-do-time-management-well",
+    "date": "2019-05-27",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "時間管理的基本功，從釐清目標與排定優先順序做起",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-ask-the-right-questions",
+    "kind": "article",
+    "title": "如何問對問題，以及尋求他人的協助？",
+    "url": "https://www.vista.tw/blog/how-to-ask-the-right-questions",
+    "date": "2019-05-24",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "向人求助前先做功課、把問題說清楚，對方才願意幫你",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-get-rid-of-bad",
+    "kind": "article",
+    "title": "如何擺脫壞習慣？",
+    "url": "https://www.vista.tw/blog/how-to-get-rid-of-bad",
+    "date": "2019-05-23",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "看懂習慣的觸發、行為與回饋迴圈，才擺脫得了壞習慣",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-balance-interests-and-majors",
+    "kind": "article",
+    "title": "如何兼顧興趣與專業？",
+    "url": "https://www.vista.tw/blog/how-to-balance-interests-and-majors",
+    "date": "2019-05-22",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "社會新鮮人先盤點資源與優缺點，再決定培養興趣或專長",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "please-stop-socializing-ineffectively-and-leave",
+    "kind": "article",
+    "title": "請停止無效社交，把時間留給真正重要的朋友",
+    "url": "https://www.vista.tw/blog/please-stop-socializing-ineffectively-and-leave",
+    "date": "2019-05-20",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "停止無效社交，把時間留給真正重要的人脈",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "input-review-and-output-three-steps",
+    "kind": "article",
+    "title": "輸入、檢視與輸出：三個步驟幫助您思考關鍵課題",
+    "url": "https://www.vista.tw/blog/input-review-and-output-three-steps",
+    "date": "2019-05-18",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用輸入、檢視、輸出三步驟，找出工作上真正的關鍵課題",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "professionalism-has-a-price-stop-giving",
+    "kind": "article",
+    "title": "專業有價，別再隨便提供免費的建議",
+    "url": "https://www.vista.tw/blog/professionalism-has-a-price-stop-giving",
+    "date": "2019-05-16",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "career"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "專業有價，學會婉拒免費諮詢，也尊重別人的專業",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-take-lecture-notes-please",
+    "kind": "article",
+    "title": "如何做聽講筆記：請先從未知、有趣的部分著手紀錄",
+    "url": "https://www.vista.tw/blog/how-to-take-lecture-notes-please",
+    "date": "2019-05-15",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "聽講筆記先記未知與有趣的部分，事後回顧才有價值",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-to-refuse-unreasonable-requests",
+    "kind": "article",
+    "title": "如何拒絕不合理的要求？",
+    "url": "https://www.vista.tw/blog/how-to-refuse-unreasonable-requests",
+    "date": "2019-05-14",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "學會拒絕不合理的要求，才能拿回工作與人生的主控權",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "how-do-you-learn-to-pick",
+    "kind": "article",
+    "title": "如何學會挑工作做？",
+    "url": "https://www.vista.tw/blog/how-do-you-learn-to-pick",
+    "date": "2019-05-13",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "放下完美主義、建立不接工作清單，學會挑工作做",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-deliberate-self-study-that",
+    "kind": "article",
+    "title": "《讀書變成「高報酬投資」的刻意自學》推薦序：築夢踏實，謹記「輸入、提取、再輸出」原則",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-deliberate-self-study-that",
+    "date": "2019-05-12",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "謹記輸入、提取、再輸出，把自學變成高報酬的投資",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "upgrade-your-life-operating-system-master",
+    "kind": "article",
+    "title": "升級你的人生作業系統：掌握「抓大放小」的原則，認真做好每件要事",
+    "url": "https://www.vista.tw/blog/upgrade-your-life-operating-system-master",
+    "date": "2019-03-25",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "抓大放小，把時間留給真正重要的要事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-winning-in-the-ai",
+    "kind": "article",
+    "title": "我看《在AI時代勝出：行銷自己的祕密》：打造獨特且關鍵的價值主張",
+    "url": "https://www.vista.tw/blog/i-read-winning-in-the-ai",
+    "date": "2019-02-05",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "switcher"
+    ],
+    "takeaway": "像行銷商品一樣規劃職涯，找出自己獨特且關鍵的價值主張",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "be-prepared-in-advance-to-make",
+    "kind": "article",
+    "title": "預先做好準備，讓您的電梯簡報更迷人",
+    "url": "https://www.vista.tw/blog/be-prepared-in-advance-to-make",
+    "date": "2019-01-21",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "job-search"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "事先備好電梯簡報，短短一分鐘也能讓人記住你",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "done-recommended-sequence-get-everything-done",
+    "kind": "article",
+    "title": "《搞定！》推薦序：「搞定」所有事，「搞定」幸福",
+    "url": "https://www.vista.tw/blog/done-recommended-sequence-get-everything-done",
+    "date": "2018-12-29",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用搞定工作法清空腦袋，把注意力留給真正的要事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-preface-to-mckinseys-precision-questioning",
+    "kind": "article",
+    "title": "《麥肯錫精準提問術》推薦序：你喜歡發問嗎？",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-mckinseys-precision-questioning",
+    "date": "2018-12-28",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "學麥肯錫的精準提問，把問題問對才找得到答案",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-best-year-5-steps-to",
+    "kind": "article",
+    "title": "《最棒的一年：5個步驟，100%實現目標，讓計畫不再是空話》推薦序：擬定可行的目標，動手設計自己的未來",
+    "url": "https://www.vista.tw/blog/the-best-year-5-steps-to",
+    "date": "2018-11-30",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "五個步驟擬定可行目標，讓年度計畫不再是空話",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-techniques-for-dismantling-problems",
+    "kind": "article",
+    "title": "我看《拆解問題的技術：讓工作、學習、人生難事變簡單的30張思考圖表》：現代人必備的職場生存術",
+    "url": "https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems",
+    "date": "2018-07-23",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "用思考圖表拆解問題，讓工作上的難事變簡單",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-read-can-do-work-study-say",
+    "kind": "article",
+    "title": "我看《CAN DO工作學：遇到挑戰先說Yes，讓今天的壞遭遇變成明天的好故事》：我來，我見，我征服",
+    "url": "https://www.vista.tw/blog/i-read-can-do-work-study-say",
+    "date": "2018-07-15",
+    "creator": "vista",
+    "stations": [
+      "culture"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "遇到挑戰先說 Yes，把工作當成事業來經營",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "i-watched-you-can-be-more",
+    "kind": "article",
+    "title": "我看《你可以不只是上班族》：斜槓青年開啟複業時代的行動指南",
+    "url": "https://www.vista.tw/blog/i-watched-you-can-be-more",
+    "date": "2018-07-08",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "斜槓與複業不是窮忙，而是為自己開拓多元收入的行動方案",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "make-good-use-of-language-content",
+    "kind": "article",
+    "title": "善用語言內容、程序架構和心流氣氛，你也能成功引導會議",
+    "url": "https://www.vista.tw/blog/make-good-use-of-language-content",
+    "date": "2018-04-15",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "從語言內容、程序架構到心流氣氛，學會引導一場有效的會議",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-dna-we-all-need-systematic",
+    "kind": "article",
+    "title": "我們都需要的DNA：化繁為簡的系統化思維",
+    "url": "https://www.vista.tw/blog/the-dna-we-all-need-systematic",
+    "date": "2018-04-12",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "化繁為簡的系統化思維，讓簡報與溝通更有說服力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "stop-saying-take-your-time",
+    "kind": "article",
+    "title": "別再輕易說「你慢慢來！」",
+    "url": "https://www.vista.tw/blog/stop-saying-take-your-time",
+    "date": "2017-10-11",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "一句你慢慢來可能藏著催促的潛臺詞，留意話語帶給人的負擔",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "kind": "article",
+    "title": "《Deep Work 深度工作力》推薦序：自我精進，為每一個今天加油",
+    "url": "https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "date": "2017-07-25",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "杜絕淺薄工作，用深度工作力每天精進自己",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "the-train-is-flying-fast-learning",
+    "kind": "article",
+    "title": "火車快飛：從遊戲學習流程設計與跨部門溝通",
+    "url": "https://www.vista.tw/blog/the-train-is-flying-fast-learning",
+    "date": "2017-06-14",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "culture"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "從遊戲中學流程設計，看懂跨部門溝通卡在哪裡",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "there-is-no-one-in-our",
+    "kind": "article",
+    "title": "《我們辦公室沒有人！管理大解放，自由工作團隊如何創造更高績效》：善用雲端服務，以信任管理團隊",
+    "url": "https://www.vista.tw/blog/there-is-no-one-in-our",
+    "date": "2015-03-31",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "遠距團隊靠雲端工具與信任管理，一樣能創造高績效",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "techniques-for-getting-on-stage-master",
+    "kind": "article",
+    "title": "《上台的技術》：掌握細節，展現自信",
+    "url": "https://www.vista.tw/blog/techniques-for-getting-on-stage-master",
+    "date": "2015-03-29",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "上臺的自信來自掌握細節，學好簡報與演講的基本功",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "first-ask-why-the-first",
+    "kind": "article",
+    "title": "《先問，為什麼？》：成為領導人的第一步",
+    "url": "https://www.vista.tw/blog/first-ask-why-the-first",
+    "date": "2012-09-17",
+    "creator": "vista",
+    "stations": [
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "成為領導人的第一步，是先講清楚為什麼",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "yt-Qze1SJeZZSA",
+    "kind": "video",
+    "title": "兩份 offer 怎麼選？先拆成三欄，再帶依據談薪",
+    "url": "https://www.youtube.com/watch?v=Qze1SJeZZSA",
+    "date": "2026-11-13",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "手上兩份 offer 別只比月薪，拆成三欄算清楚，再帶依據開口談薪",
+    "featured": true,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-l8TDP1Sudhk",
+    "kind": "video",
+    "title": "年終績效自評怎麼寫？寫成主管念得出口的那一句",
+    "url": "https://www.youtube.com/watch?v=l8TDP1Sudhk",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "績效自評要寫成主管在考核會議上念得出口的句子",
+    "featured": true,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-mzse-pZbokk",
+    "kind": "video",
+    "title": "年終績效自評這樣寫，主管才能幫你說得出口",
+    "url": "https://www.youtube.com/watch?v=mzse-pZbokk",
+    "date": "2026-11-01",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "40 秒學會四個做法，讓年終自評成為主管手上的證據",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-wbxBRtS-L_E",
+    "kind": "video",
+    "title": "還在跟 AI 搶工作？學會帶 AI 同事，你才有被加薪與升職的資格",
+    "url": "https://www.youtube.com/watch?v=wbxBRtS-L_E",
+    "date": "2025-11-26",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "別跟 AI 搶工作，學會帶 AI 同事，才有加薪升職的本錢",
+    "featured": true,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-mG004ojWOz0",
+    "kind": "video",
+    "title": "AI 時代別單打獨鬥：打造你的私人董事會",
+    "url": "https://www.youtube.com/watch?v=mG004ojWOz0",
+    "date": "2025-11-23",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "midcareer",
+      "staff"
+    ],
+    "takeaway": "職涯不再筆直，為自己組一個含 AI 在內的私人董事會",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-szaeiWRSGeI",
+    "kind": "video",
+    "title": "AI 賦能筆記術：幫你打造第二大腦",
+    "url": "https://www.youtube.com/watch?v=szaeiWRSGeI",
+    "date": "2025-11-23",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "用 AI 把散落的筆記升級成會幫你思考的第二大腦",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-dhpxQufp1q4",
+    "kind": "video",
+    "title": "別再問那是什麼 AI 工具了？",
+    "url": "https://www.youtube.com/watch?v=dhpxQufp1q4",
+    "date": "2025-11-27",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "先想清楚要完成什麼，再挑 AI 工具，別被功能牽著走",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-SJkGqKV8i0Q",
+    "kind": "video",
+    "title": "擁抱充滿機遇與挑戰的AI時代",
+    "url": "https://www.youtube.com/watch?v=SJkGqKV8i0Q",
+    "date": "2024-05-28",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "與其擔心被 AI 取代，不如想清楚自己能提供的獨特價值",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-iCnp8I4WRPc",
+    "kind": "video",
+    "title": "你想過把愛好當工作嗎？",
+    "url": "https://www.youtube.com/watch?v=iCnp8I4WRPc",
+    "date": "2023-01-27",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "從唐鳳的樂趣優先談起，想想要不要把愛好變成工作",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-HzWH9EOc49w",
+    "kind": "video",
+    "title": "如何寫出吸引人的個人簡介",
+    "url": "https://www.youtube.com/watch?v=HzWH9EOc49w",
+    "date": "2022-05-21",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "一分鐘學會寫個人簡介：說清楚你是誰、做什麼、憑什麼",
+    "featured": false,
+    "paid": false,
+    "videoKind": "own",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-R2JbqMwphfE",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.46 如何寫出讓人心動的履歷",
+    "url": "https://www.youtube.com/watch?v=R2JbqMwphfE",
+    "date": "2022-02-15",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "當過主管也面試過人，Vista 分享寫履歷自傳的實用心得",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-pDky6KGd-y4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.142 如何華麗轉身當一個自由工作者 feat. 《不上班，每天工作3小時的自由生活》作者邱鈺玲",
+    "url": "https://www.youtube.com/watch?v=pDky6KGd-y4",
+    "date": "2024-01-23",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "從朝九晚六轉身當自由工作者，先看懂自由背後的真實面",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-TD6ltdwhsVE",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.134 如何踏上數位遊牧的征程 feat. 《數位游牧：第一本幫助你擺脫辦公室的夢想生活指南》作者凱若",
+    "url": "https://www.youtube.com/watch?v=TD6ltdwhsVE",
+    "date": "2023-09-27",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "culture"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "數位遊牧不只是夢想，聊工作、生活與旅行如何兼得",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-lJ0akMulZIc",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.109 如何在變動時代打造多元職涯 feat. 「樂溡選物」平臺創辦人黃馨儀博士",
+    "url": "https://www.youtube.com/watch?v=lJ0akMulZIc",
+    "date": "2023-01-13",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "從外商到創辦平臺，看博士學姊如何在變動時代走出多元職涯",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-fEeaQqJ3awg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.54 如何開展精彩的斜槓新人生 feat. Smile Swing創辦人吳靜怡",
+    "url": "https://www.youtube.com/watch?v=fEeaQqJ3awg",
+    "date": "2022-02-24",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "staff"
+    ],
+    "takeaway": "行銷人兼舞蹈老師，聊上班之外如何開展斜槓人生",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-dPi38eZxbU0",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.74 如何帶好員工做對事 feat. 創識智庫國際執行長陳政廷",
+    "url": "https://www.youtube.com/watch?v=dPi38eZxbU0",
+    "date": "2022-05-18",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "communication"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "第一次當主管，學會帶人做對事，言行都會影響部屬",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-2nx8cjD3aes",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.163 從專案窮忙到效率翻倍 feat. 《一頁紙做兩倍事，高效專案工作法》作者楊朝仲",
+    "url": "https://www.youtube.com/watch?v=2nx8cjD3aes",
+    "date": "2025-08-09",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "專案總是窮忙？用一頁式圖表從提案到執行精準達標",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-quNSuWuCFtM",
+    "kind": "video",
+    "title": "《Vista的小聲音》EP.158 職場討厭鬼來襲？神級回話術教你優雅KO！feat. 幸福文化行銷總監祝子慧",
+    "url": "https://www.youtube.com/watch?v=quNSuWuCFtM",
+    "date": "2025-03-25",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "遇到難搞同事或主管，用高 EQ 回話術優雅化解",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ofVuQRCbE8A",
+    "kind": "video",
+    "title": "《Vista的小聲音》EP.160 主管的對話革命：從命令到啟發，教練力讓團隊更有感！feat. 侯安璐教練",
+    "url": "https://www.youtube.com/watch?v=ofVuQRCbE8A",
+    "date": "2025-03-13",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "communication"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "主管對話從命令改成傾聽、提問與引導，團隊才會有感",
+    "featured": true,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-WCakTIbHO44",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.154 透過Notion打造有序的人生 feat. 《Notion全方位管理術》 作者劉弘祥",
+    "url": "https://www.youtube.com/watch?v=WCakTIbHO44",
+    "date": "2024-11-03",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "用 Notion 管任務、記帳與筆記，把忙亂日常整理有序",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-rT49qFigoSQ",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.153 解鎖高效人生的祕密 feat. 《高效人生工作法圖解》作者趙胤丞",
+    "url": "https://www.youtube.com/watch?v=rT49qFigoSQ",
+    "date": "2024-08-15",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "GTD、子彈筆記、PDCA 等 30 種生產力方法一次看懂",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-QNRNWI27leg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.151 數據會說話：如何利用AI數據分析工具提升工作效率？ feat. 「品碩創新」管理顧問謝文翊（Mardy）",
+    "url": "https://www.youtube.com/watch?v=QNRNWI27leg",
+    "date": "2024-06-06",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "讓數據說話，用 AI 數據分析工具提升工作效率",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-vTOUYMPjt14",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.148 如何加強溝通表達的能力 feat. 幸福文化行銷總監祝子慧",
+    "url": "https://www.youtube.com/watch?v=vTOUYMPjt14",
+    "date": "2024-03-10",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "先寫下來再開口，練出能秒回的清晰表達力",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-DEEctV1EGt0",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.140 如何運用卡片盒筆記法來創造知識複利 feat. 《知識複利筆記術》作者朱騏",
+    "url": "https://www.youtube.com/watch?v=DEEctV1EGt0",
+    "date": "2024-01-08",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用卡片盒筆記法累積知識複利，轉化成工作產出",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-qpxg2v4gNJQ",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.139 如何透過卡片盒筆記法，建構高效產出的知識管理系統 feat. 《卡片盒筆記實戰課》線上課程講師瓦基",
+    "url": "https://www.youtube.com/watch?v=qpxg2v4gNJQ",
+    "date": "2023-12-03",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "瓦基示範用卡片盒筆記建構高效產出的知識管理系統",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-_Wvcdz_8OQA",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.136 跟一流名師學麥肯錫金字塔原理 feat. 《實戰圖解麥肯錫金字塔原理》作者郭力",
+    "url": "https://www.youtube.com/watch?v=_Wvcdz_8OQA",
+    "date": "2023-10-28",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "學會金字塔原理，讓思考、寫作與報告都先講結論",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-rZNMilxBtkc",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.135 跟Xdite學打造超人筆記，讓你的學習、解題、創作與技能都提升 feat. 《打造超人筆記》作者Xdite鄭伊廷",
+    "url": "https://www.youtube.com/watch?v=rZNMilxBtkc",
+    "date": "2023-10-15",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "跟 Xdite 學精準摘要與一鍵查找，讓筆記真正派上用場",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ZiPYD-t3et4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.133 如何透過敏感度鍛鍊，看懂他人的底層觀點與需求 feat. 《敏感度領導：疏離世代工作者必備的決勝關鍵》作者賴婷婷",
+    "url": "https://www.youtube.com/watch?v=ZiPYD-t3et4",
+    "date": "2023-09-21",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "culture"
+    ],
+    "roles": [
+      "manager",
+      "staff"
+    ],
+    "takeaway": "鍛鍊 12 種敏感度，看懂他人的觀點與需求，帶人更順",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-MZlL2bExTyE",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.130 如何有效打造第二大腦 feat. 《第二大腦：創建專屬數據資料庫，提升個人發展，傳承數位遺產》編輯張凱鈞",
+    "url": "https://www.youtube.com/watch?v=MZlL2bExTyE",
+    "date": "2023-09-10",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用數位第二大腦幫忙記憶與管理，讓腦袋專心思考",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-yOww9WZLsFo",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.129 如何有效做好時間管理 feat. 《點時成金的五色時間管理》作者曉一",
+    "url": "https://www.youtube.com/watch?v=yOww9WZLsFo",
+    "date": "2023-08-27",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "用五色時間管理法像配置資產一樣分配每一分鐘",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-wFTcyX3xwmU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.128 如何用數據思維打造破局思考力 feat. 《高勝算的本事》作者劉奕酉",
+    "url": "https://www.youtube.com/watch?v=wFTcyX3xwmU",
+    "date": "2023-08-20",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用數據思維思考、表達與解決問題，不再只靠直覺",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-X39oeAk96nA",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.125 職場人士必學的工作簡報課 feat. 《四張表搞定所有工作簡報》作者林宜璟",
+    "url": "https://www.youtube.com/watch?v=X39oeAk96nA",
+    "date": "2023-08-13",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "四張表搞定工作簡報，讓成果被看見、合作更順利",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-751GWOGN39k",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.122 如何在職場順利求生 feat. 《至少努力當上主管一次吧》作者郭家齊",
+    "url": "https://www.youtube.com/watch?v=751GWOGN39k",
+    "date": "2023-08-08",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "culture"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "從矽谷工程師到創業者，談職場求生與至少當一次主管",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ioskcqO0xGQ",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.117 如何提升思維的製程：台積電教我的思維進階法 feat. 品碩創新管理顧問有限公司執行長彭建文",
+    "url": "https://www.youtube.com/watch?v=ioskcqO0xGQ",
+    "date": "2023-06-14",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "半導體大廠出身的顧問教你提升思維製程，培養商業全局觀",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-WL05A30WAFk",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.115 如何運用九宮格解決問題與高效表達 feat. 圖解力教練邱奕霖",
+    "url": "https://www.youtube.com/watch?v=WL05A30WAFk",
+    "date": "2023-05-31",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "efficiency"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "用 3×3 九宮格系統思考，解決問題也能高效表達",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-23bWIx8Vwx4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.113 讓主管立刻說Yes的簡報技巧 feat. 企業簡報培訓師林稚蓉",
+    "url": "https://www.youtube.com/watch?v=23bWIx8Vwx4",
+    "date": "2023-05-11",
+    "creator": "vista",
+    "stations": [
+      "managing-up",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "簡報要易傳達、易理解、易判斷，主管才會立刻說 Yes",
+    "featured": true,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-s0r6vik8b3w",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.111 如何開創更美好的自主人生 feat. 「閱讀前哨站」站長瓦基",
+    "url": "https://www.youtube.com/watch?v=s0r6vik8b3w",
+    "date": "2023-02-06",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "只工作不上班，瓦基分享打造多元收入的自主人生計畫",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-rZTnJ2ZlqlA",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.104 如何善用6區塊黃金比例時間分配法 feat. 筆記女王Ada、趙胤丞、張永錫",
+    "url": "https://www.youtube.com/watch?v=rZTnJ2ZlqlA",
+    "date": "2022-12-11",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "把時間分成六個區塊視覺化，正事與小確幸都顧到",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-w2Di51h-7jg",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.102 如何自律，經營美好的人生 feat. 《轉動自律飛輪：不費力完成最想做的事》作者Kris",
+    "url": "https://www.youtube.com/watch?v=w2Di51h-7jg",
+    "date": "2022-11-24",
+    "creator": "vista",
+    "stations": [
+      "time",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "寫下自己的人生基本法，讓自律變成服務目標的工具",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-WC8zt_eELhU",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.98 如何做好時間管理 feat. 《怡辰老師的高效時間管理課》作者林怡辰",
+    "url": "https://www.youtube.com/watch?v=WC8zt_eELhU",
+    "date": "2022-11-05",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "時間管理重點不只是計畫，更在於每天的實踐",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-Npcehedu1GY",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.97 為何我們需要OKR feat. 《你真的搞懂OKR了嗎？以Intel為師，打造最強作戰部隊》作者王怡淳",
+    "url": "https://www.youtube.com/watch?v=Npcehedu1GY",
+    "date": "2022-10-29",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "promotion"
+    ],
+    "roles": [
+      "manager",
+      "staff"
+    ],
+    "takeaway": "以 Intel 為師搞懂 OKR，避開照抄落地的常見誤解",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-mEIUtOtRjYI",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.93 如何從安靜離職到熱情變現，踏上自我精進之路 feat. 國際熱情測試執導師胡咪",
+    "url": "https://www.youtube.com/watch?v=mEIUtOtRjYI",
+    "date": "2022-10-04",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "從安靜離職走向找回熱情，用層層提問挖出自己的使命",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-IUbyE_yQZd8",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.91 上班族必學的Excel文書處理術 feat. 「工作生活家」主理人白慧蘭",
+    "url": "https://www.youtube.com/watch?v=IUbyE_yQZd8",
+    "date": "2022-09-24",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "上班族必學的 Excel 文書處理術，用人話學會不半途而廢",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-ZR2QVBuJIzM",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.87 巧妙運用防彈筆記法 feat. 「電腦玩物」網站站長Esor",
+    "url": "https://www.youtube.com/watch?v=ZR2QVBuJIzM",
+    "date": "2022-08-18",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "review"
+    ],
+    "roles": [
+      "staff"
+    ],
+    "takeaway": "防彈筆記法從一則有效筆記開始，邊做邊覆盤推進計畫",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-2W6_4yDb5e0",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.85 改變人生從整理想法開始 feat. 《改變你人生的想法整理術》共同推薦人胡雅茹",
+    "url": "https://www.youtube.com/watch?v=2W6_4yDb5e0",
+    "date": "2022-08-06",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "先整理想法再行動，精力才不會耗在錯的方向",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-MBf_cYNz7Po",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.80 如何提升表達力 feat. 《表達力決定你是誰》作者林依柔",
+    "url": "https://www.youtube.com/watch?v=MBf_cYNz7Po",
+    "date": "2022-07-17",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "用聲音表達訓練找回說話的力量，提升溝通表達力",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-QWS6xCj5rSM",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.67 如何做職場商業簡報 feat. 《全圖解！避開99%簡報地雷：職場商業簡報實戰懶人包》作者鮑浩賢",
+    "url": "https://www.youtube.com/watch?v=QWS6xCj5rSM",
+    "date": "2022-04-17",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "資深上班族的商業簡報懶人包，避開常見的簡報地雷",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-9_quMfmBZsY",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.66 如何有效溝通 feat.  《順勢溝通》作者張忘形",
+    "url": "https://www.youtube.com/watch?v=9_quMfmBZsY",
+    "date": "2022-04-14",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "溝通不必堆疊專業，而是替聽眾打開一道門",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-M_Dw9f2oA7Y",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.65 如何善用筆記的力量 feat.  公部門資訊主管張俊鴻",
+    "url": "https://www.youtube.com/watch?v=M_Dw9f2oA7Y",
+    "date": "2022-04-12",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "公部門資訊主管分享用筆記把學習和工作結合起來",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-2ltPYFGrk3c",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.26 如何快速做好聽講筆記",
+    "url": "https://www.youtube.com/watch?v=2ltPYFGrk3c",
+    "date": "2022-01-26",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "聽講與開會時先抓未知與不懂之處，快速做好筆記",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-wOHIxTa3CN4",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.35 如何挑選數位筆記軟體",
+    "url": "https://www.youtube.com/watch?v=wOHIxTa3CN4",
+    "date": "2022-02-04",
+    "creator": "vista",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "數位筆記軟體百花齊放，依需求挑出適合自己的那一款",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-dBoGasPFy0g",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.52 你開始寫「辦到了清單」了嗎",
+    "url": "https://www.youtube.com/watch?v=dBoGasPFy0g",
+    "date": "2022-02-22",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "culture"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "每天寫辦到了清單，把目光轉向做到的事，扭轉負面思考",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-8mF0ckQIXBY",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.34 如何做好在家工作的準備",
+    "url": "https://www.youtube.com/watch?v=8mF0ckQIXBY",
+    "date": "2022-02-03",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "在家工作要做哪些準備，才能保住效率與生活節奏",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-CVVAIMiXQUI",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.33 如何達成目標",
+    "url": "https://www.youtube.com/watch?v=CVVAIMiXQUI",
+    "date": "2022-02-02",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "新年設目標的理由與三個達成方法，沒達成也有成長",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-hnZ30LCA-5c",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.31 如何把弱點變強項",
+    "url": "https://www.youtube.com/watch?v=hnZ30LCA-5c",
+    "date": "2022-01-31",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "與其一直補短，不如揚長，把弱點轉成自己的強項",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-rl68IaeTz0U",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.28 如何設計引人入勝的簡報 feat. 「內容駭客」網站共同創辦人秦振家",
+    "url": "https://www.youtube.com/watch?v=rl68IaeTz0U",
+    "date": "2022-01-28",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "設計吸睛簡報的實務訣竅，學生與上班族都用得上",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-Clb7DLI4-rs",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.10 如何做好時間管理",
+    "url": "https://www.youtube.com/watch?v=Clb7DLI4-rs",
+    "date": "2022-01-10",
+    "creator": "vista",
+    "stations": [
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "待辦清單做不完？把時間精力留給有價值的事",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-VVHn3ZGsMVA",
+    "kind": "video",
+    "title": "《Vista的小聲音》 EP.3 換種方式訂定新年新目標",
+    "url": "https://www.youtube.com/watch?v=VVHn3ZGsMVA",
+    "date": "2022-01-03",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "用 PYR 年度回顧取代新年目標，保留正面的前 20%",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-EHf8ztPZ5MI",
+    "kind": "video",
+    "title": "'18.09.14【財經起床號】「內容駭客」創辦人鄭緯筌談《你可以不只是上班族》",
+    "url": "https://www.youtube.com/watch?v=EHf8ztPZ5MI",
+    "date": "2018-09-14",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "staff"
+    ],
+    "takeaway": "從《你可以不只是上班族》談走出單一職務的工作觀",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "九八新聞台"
+  },
+  {
+    "id": "yt--8KjMQSFUV8",
+    "kind": "video",
+    "title": "EP94｜鄭緯筌的跨領域學習心法：從電子工程到數位行銷的多變職涯｜職場冰淇淋",
+    "url": "https://www.youtube.com/watch?v=-8KjMQSFUV8",
+    "date": "2023-03-23",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "從電子工程到數位行銷，談跨領域學習與多變職涯",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt-VSUDj20YeIc",
+    "kind": "video",
+    "title": "EP204｜不會寫程式如何打造個人品牌？鄭緯筌分享哪款 AI 工具讓你職場脫穎而出！",
+    "url": "https://www.youtube.com/watch?v=VSUDj20YeIc",
+    "date": "2025-04-24",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "不會寫程式也能用 AI 工具建立個人品牌，在職場脫穎而出",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt-R-gHyc9mRo8",
+    "kind": "video",
+    "title": "EP163｜個人品牌專家鄭緯筌談AI與求職：AI時代的自我行銷策略",
+    "url": "https://www.youtube.com/watch?v=R-gHyc9mRo8",
+    "date": "2024-07-11",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "ai"
+    ],
+    "roles": [
+      "switcher",
+      "midcareer"
+    ],
+    "takeaway": "AI 時代怎麼寫履歷、做自我行銷，中年轉職也適用",
+    "featured": true,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt-NcLjuCauplw",
+    "kind": "video",
+    "title": "EP98｜鄭緯筌的AI寫作法：善用ChatGPT與智能工具，提高生產力｜職場冰淇淋",
+    "url": "https://www.youtube.com/watch?v=NcLjuCauplw",
+    "date": "2023-04-20",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "用 ChatGPT 提升生產力，關鍵在提問與判斷力",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "品碩創新・職場冰淇淋"
+  },
+  {
+    "id": "yt-tVZFuw2mFMA",
+    "kind": "video",
+    "title": "【Signature Black：原汁原味的職感對話】 學到老才能活到老，輕鬆掌握ChatGPT，讓AI成為你的神隊友｜寫作教練 鄭緯筌Vista X Shannon",
+    "url": "https://www.youtube.com/watch?v=tVZFuw2mFMA",
+    "date": "2023-09-08",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "讓 ChatGPT 當寫作教練，並思考不被 AI 取代的價值",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "台版米蘭達的職感Café"
+  },
+  {
+    "id": "yt-a6qErpuchTQ",
+    "kind": "video",
+    "title": "懷疑人生找自己 - EP46 | AI是幫手不是對手 / 1分鐘驚豔ChatGPT / 專訪 Vista 老師",
+    "url": "https://www.youtube.com/watch?v=a6qErpuchTQ",
+    "date": "2023-07-11",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "AI 是幫手不是對手，學會應用就能讓它協助你工作",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "思考人生做自己 - Carol"
+  },
+  {
+    "id": "yt-wdprtEZxVis",
+    "kind": "video",
+    "title": "閱讀人專訪《ChatGPT提問課，做個懂AI的高效工作者》《慢讀秒懂數位好文案》專訪 Vista",
+    "url": "https://www.youtube.com/watch?v=wdprtEZxVis",
+    "date": "2024-02-19",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "別把 ChatGPT 當搜尋引擎，當成同事來提問與交辦",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "閱讀人 鄭俊德"
+  },
+  {
+    "id": "yt-gWaW27ulYH4",
+    "kind": "video",
+    "title": "鄭立德的深夜讀書會：多產快手暢銷作家講師鄭緯筌（Vista）老師分享新書：《ChatGPT提問課，做個懂AI的高效工作者》",
+    "url": "https://www.youtube.com/watch?v=gWaW27ulYH4",
+    "date": "2024-02-17",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "從《ChatGPT 提問課》談如何和 AI 有效溝通與合作",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "Vista Cheng"
+  },
+  {
+    "id": "yt-RjppfpcUEIY",
+    "kind": "video",
+    "title": "2024-02-07漢聲廣播電台「fb新鮮事」節目、主持人：李基銘 ChatGPT提問課，做個懂AI的高效工作者、鄭緯筌（Vista Cheng） 專訪（虎吉文化）",
+    "url": "https://www.youtube.com/watch?v=RjppfpcUEIY",
+    "date": "2024-01-27",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "學會跟 ChatGPT 交談與交辦，配一支私人 AI 虛擬團隊",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "李基銘-主持人-節目採訪頻道"
+  },
+  {
+    "id": "yt-pSY2Sed5S6k",
+    "kind": "video",
+    "title": "要怎麼用興趣來創業？斜槓超展開的寫作職人路 ft 寫作教練Vista｜波莉的斜槓路#49",
+    "url": "https://www.youtube.com/watch?v=pSY2Sed5S6k",
+    "date": "2021-11-08",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "從工程師、媒體人到獨立講師，談興趣如何走成斜槓職涯",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "波莉的自主生活"
+  },
+  {
+    "id": "yt-PTDOvBXqcr8",
+    "kind": "video",
+    "title": "S3EP5.一人公司好好玩（ft. 斜槓工作者鄭緯筌Vista）",
+    "url": "https://www.youtube.com/watch?v=PTDOvBXqcr8",
+    "date": "2023-06-02",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "一人公司門檻比想像低，斜槓工作者分享多重身分經驗",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "半熟大人身心地圖"
+  },
+  {
+    "id": "yt-pOvQZHnk6O8",
+    "kind": "video",
+    "title": "文案力就是你的鈔能力｜職人書訊｜人資iTalking 第274集",
+    "url": "https://www.youtube.com/watch?v=pOvQZHnk6O8",
+    "date": "2022-11-16",
+    "creator": "vista",
+    "stations": [
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "幾乎每個工作都要寫，寫作與表達力就是職場競爭力",
+    "featured": false,
+    "paid": false,
+    "videoKind": "interview",
+    "channel": "人資小週末"
+  },
+  {
+    "id": "yt-nfMNR67JGx4",
+    "kind": "video",
+    "title": "如何打造個人品牌｜線上職涯講座【完整版】",
+    "url": "https://www.youtube.com/watch?v=nfMNR67JGx4",
+    "date": "2023-07-27",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "為什麼上班族也需要個人品牌，以及如何善用 AI 打造",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "1111人力銀行"
+  },
+  {
+    "id": "yt--MKVWbIOOdY",
+    "kind": "video",
+    "title": "用AI文案力行銷自己！線上履歷健診｜線上講座【完整版】",
+    "url": "https://www.youtube.com/watch?v=-MKVWbIOOdY",
+    "date": "2023-06-27",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "ai"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "用 AI 優化履歷自傳，透過個案看懂常見地雷與注意事項",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "1111人力銀行"
+  },
+  {
+    "id": "yt-vaN4whcHs_Q",
+    "kind": "video",
+    "title": "【大咖開講Live！給企業人士的ChatGPT寫作課】鄭緯筌",
+    "url": "https://www.youtube.com/watch?v=vaN4whcHs_Q",
+    "date": "2023-08-01",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "給企業人士的 ChatGPT 寫作課，兼顧內容品質與效率",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "ChatGPT應用社群"
+  },
+  {
+    "id": "yt-lRZ742IBhAI",
+    "kind": "video",
+    "title": "AI好好用：讓ChatGPT成為你的神隊友 | 線上講座【完整版】",
+    "url": "https://www.youtube.com/watch?v=lRZ742IBhAI",
+    "date": "2024-01-05",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用思維鏈與提問框架，把 ChatGPT 用在不同工作場景",
+    "featured": false,
+    "paid": false,
+    "videoKind": "talk",
+    "channel": "科技島 TechNice"
+  },
+  {
+    "id": "pod-techpilot-2020-slashie",
+    "kind": "video",
+    "title": "從傳統媒體走到網路創業，完備多重技能，挑戰你的斜槓人生！/專訪內容行銷作家鄭緯筌Vista",
+    "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%82%B3%E7%B5%B1%E5%AA%92%E9%AB%94%E8%B5%B0%E5%88%B0%E7%B6%B2%E8%B7%AF%E5%89%B5%E6%A5%AD-%E5%AE%8C%E5%82%99%E5%A4%9A%E9%87%8D%E6%8A%80%E8%83%BD-%E6%8C%91%E6%88%B0%E4%BD%A0%E7%9A%84%E6%96%9C%E6%A7%93%E4%BA%BA%E7%94%9F-%E5%B0%88%E8%A8%AA%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7%E4%BD%9C%E5%AE%B6%E9%84%AD%E7%B7%AF%E7%AD%8Cvista/id1485503209?i=1000475072710",
+    "date": "2020-05-19",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "從傳統媒體走到網路創業，談備齊多重技能的斜槓人生",
+    "featured": false,
+    "paid": false,
+    "videoKind": "podcast",
+    "channel": "科技領航家"
+  },
+  {
+    "id": "lab-delegate",
+    "kind": "tool",
+    "title": "AI 委派地圖",
+    "url": "https://lab.vista.tw/m/delegate/",
+    "date": "2026-08-17",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "把手上工作擺進四象限，五分鐘拿到該交給 AI 與該自己留的清單",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-handoff",
+    "kind": "tool",
+    "title": "這事該不該交出去",
+    "url": "https://lab.vista.tw/m/handoff/",
+    "date": "2026-09-27",
+    "creator": "vista",
+    "stations": [
+      "promotion",
+      "efficiency"
+    ],
+    "roles": [
+      "manager",
+      "staff"
+    ],
+    "takeaway": "用八個訊號判斷工作該自己做或交辦，順手產出一份交辦說明書",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "lab-grounding",
+    "kind": "tool",
+    "title": "想法落地器",
+    "url": "https://lab.vista.tw/m/grounding/",
+    "date": "2026-06-28",
+    "creator": "vista",
+    "stations": [
+      "managing-up",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "七個步驟把腦中的想法寫成目標清楚、可執行的企畫",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-future-press",
+    "kind": "tool",
+    "title": "未來新聞稿產生器",
+    "url": "https://lab.vista.tw/m/future-press/",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "managing-up",
+      "review"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "學亞馬遜逆向工作法，先寫未來新聞稿，逼出專案願景與第一步",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-ideal-self",
+    "kind": "tool",
+    "title": "十個理想的我",
+    "url": "https://lab.vista.tw/m/ideal-self/",
+    "date": "2026-06-27",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "review"
+    ],
+    "roles": [
+      "midcareer",
+      "switcher"
+    ],
+    "takeaway": "寫下十個理想的我，用心動與相信兩把尺找出職涯北極星",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-mandala",
+    "kind": "tool",
+    "title": "目標拆解九宮格",
+    "url": "https://lab.vista.tw/m/mandala/",
+    "date": "2026-08-20",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "把年度大目標攤成八個領域、六十四件事，找出最該先做的那件",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-output-note",
+    "kind": "tool",
+    "title": "輸出筆記器",
+    "url": "https://lab.vista.tw/m/output-note/",
+    "date": "2026-06-29",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "讀完書把精華濃縮成短句，每條接上一個具體的工作行動",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-recipe",
+    "kind": "tool",
+    "title": "拿手絕活食譜卡",
+    "url": "https://lab.vista.tw/m/recipe/",
+    "date": "2026-07-19",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "把每次都要重講的工作做法寫成一張卡，再附 AI 能照做的版本",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-good-question",
+    "kind": "tool",
+    "title": "好問題改造器",
+    "url": "https://lab.vista.tw/m/good-question/",
+    "date": "2026-07-02",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "三步改造你的提問：補處境、給判斷標準、設計追問清單",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-prompt-skeleton",
+    "kind": "tool",
+    "title": "提示詞骨架器",
+    "url": "https://lab.vista.tw/prompt-skeleton/",
+    "date": "2026-07-23",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "communication"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "補齊角色、任務、脈絡、格式，讓 AI 寫的公告與信件真的能用",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-blindspot",
+    "kind": "tool",
+    "title": "盲點巡查器",
+    "url": "https://lab.vista.tw/blindspot/",
+    "date": "2026-07-13",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "交辦 AI 前先補齊受眾、格式、底線與限制，少改十遍",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "lab-persona",
+    "kind": "tool",
+    "title": "AI 人格產生器",
+    "url": "https://lab.vista.tw/persona/",
+    "date": "2026-05-30",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "十分鐘做出多個 AI 分身設定，讓 ChatGPT 與 Claude 各司其職",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slides-claude-code-anytype",
+    "kind": "slides",
+    "title": "Claude Code × Anytype：打造職場第二大腦",
+    "url": "https://slides.vista.tw/claude-code-anytype/",
+    "date": "2026-06-26",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "把筆記軟體升級成會回答、會動手的職場知識系統",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slides-progress-copilot",
+    "kind": "slides",
+    "title": "打造你的「專案進度副駕」｜用 Claude Code 養一個跟得上你的工作大腦",
+    "url": "https://slides.vista.tw/progress-copilot/",
+    "date": "2026-06-27",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "同時跑多個案子時，用 Claude Code 養一個記得進度的工作大腦",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slides-vibe-coding-idea-alignment",
+    "kind": "slides",
+    "title": "你的點子，AI 做得出來嗎？職場人士自學 Vibe Coding 的心法",
+    "url": "https://slides.vista.tw/vibe-coding-idea-alignment/",
+    "date": "2026-09-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "下班自學 Vibe Coding 前，先判斷點子 AI 做不做得出來",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "slides-creative-method-talk",
+    "kind": "slides",
+    "title": "創意有方法：用 AI 跑完創意五步",
+    "url": "https://slides.vista.tw/creative-method-talk/",
+    "date": "2026-06-09",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "自認沒創意的上班族，也能用 AI 跑完創意五個步驟",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "course-biz-writing",
+    "kind": "course",
+    "title": "「Vista的職場寫作力」課程精華簡報",
+    "url": "https://course.vista.tw/courses/biz-writing",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "managing-up"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "66 頁職場寫作簡報，學會寫報告、商務郵件與提案企畫",
+    "featured": true,
+    "paid": true
+  },
+  {
+    "id": "course-etstar-ai-writing",
+    "kind": "course",
+    "title": "AI文案寫作課：職場人士的AI寫作策略必修課",
+    "url": "https://etstar.ettoday.net/courses/k3",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "十九個單元學會用 ChatGPT 寫職場文案，掌握 AI 寫作策略",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "nl-no166",
+    "kind": "article",
+    "title": "Vista電子報 No.166：做完了，不等於做好了",
+    "url": "https://iamvista.substack.com/p/vista-no166",
+    "date": "2026-12-08",
+    "creator": "vista",
+    "stations": [
+      "managing-up",
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "開工先問三個問題、中途回報、交件附摘要，附三份範本",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "nl-no165",
+    "kind": "article",
+    "title": "Vista電子報 No.165：給上班族、學生與創作者的臺灣 AI 學習地圖",
+    "url": "https://iamvista.substack.com/p/vista-no165-ai",
+    "date": "2026-12-07",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "十站免費 AI 學習路線，教你從哪裡開始學、怎麼用在工作上",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no156",
+    "kind": "article",
+    "title": "Vista電子報 No.156：上班族的四道關卡，從投履歷、面試、談薪到升遷",
+    "url": "https://iamvista.substack.com/p/vista-no156",
+    "date": "2026-11-06",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "career",
+      "promotion"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "一張經歷素材表用四次，打通履歷、面試、談薪與升遷",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "nl-no154",
+    "kind": "article",
+    "title": "Vista電子報 No.154：你的年終績效自評，到底該怎麼寫",
+    "url": "https://iamvista.substack.com/p/vista-no154",
+    "date": "2026-11-01",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "績效自評的五個原則，沒達標怎麼寫，面談前先約主管十五分鐘",
+    "featured": true,
+    "paid": false
+  },
+  {
+    "id": "nl-no148",
+    "kind": "article",
+    "title": "Vista電子報 No.148：AI 做不出你要的東西，多半是需求沒講清楚",
+    "url": "https://iamvista.substack.com/p/vista-no148ai",
+    "date": "2026-10-14",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "communication"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "用五段式說法把腦中畫面交給 AI，少走三個常見卡關",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no135",
+    "kind": "article",
+    "title": "Vista電子報 No.135：AI 時代的知識管理術",
+    "url": "https://iamvista.substack.com/p/vista-no135ai",
+    "date": "2026-08-16",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "知識管理的重點從收藏轉向調用，附每天實際做的四件事",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no133",
+    "kind": "article",
+    "title": "Vista電子報 No.133：當答案變得不值錢，判斷力就是你唯一的複利資產",
+    "url": "https://iamvista.substack.com/p/vista-no133",
+    "date": "2026-08-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "用注意力、微決策與預演練判斷力，附每週九十分鐘練習",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no130",
+    "kind": "article",
+    "title": "Vista電子報 No.130：企業導入 AI 最貴的死法，是買了沒人用",
+    "url": "https://iamvista.substack.com/p/vista-no130-ai",
+    "date": "2026-08-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "promotion"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "主管帶團隊導入 AI，目標該看採用率，附四個檢查問題",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no120",
+    "kind": "article",
+    "title": "Vista電子報 No.120：上班族沒空、沒料、怕曝光，還能打造個人品牌嗎？",
+    "url": "https://iamvista.substack.com/p/vista-no120",
+    "date": "2026-06-25",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "上班族經營個人品牌三步驟：先窄、公開做支線、讓 AI 當放大器",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no117",
+    "kind": "article",
+    "title": "Vista電子報 No.117：我做了一個 AI 人格產生器，幫你把 ChatGPT 變成多位專業助理",
+    "url": "https://iamvista.substack.com/p/vista-no117-ai-10-ai",
+    "date": "2026-05-31",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "四步驟把 ChatGPT 調教成多位專業助理，一個人活成一支團隊",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no103",
+    "kind": "article",
+    "title": "Vista電子報 No.103：從霍諾德的極限攀登，學會職涯的階梯思維",
+    "url": "https://iamvista.substack.com/p/vista-no103",
+    "date": "2026-01-25",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "promotion"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "從極限攀登看天賦、風險管理與專注力，建立職涯階梯思維",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no96",
+    "kind": "article",
+    "title": "Vista電子報 No.96：別再問我用什麼 AI 工具了！",
+    "url": "https://iamvista.substack.com/p/vista-no96-ai",
+    "date": "2025-11-25",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "與其追新工具，不如建立思維、方法、工具三層的 AI 作業系統",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no94",
+    "kind": "article",
+    "title": "Vista電子報 No.94：AI 筆記除了快，更是幫你建立長期優勢的祕密武器",
+    "url": "https://iamvista.substack.com/p/vista-no94ai",
+    "date": "2025-10-29",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "結合卡片盒、費曼與 PARA 方法，用 AI 筆記打造第二大腦",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no91",
+    "kind": "article",
+    "title": "Vista電子報 No.91：用 AI 開啟副業新可能",
+    "url": "https://iamvista.substack.com/p/vista-no91-ai",
+    "date": "2025-09-07",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "ai"
+    ],
+    "roles": [
+      "midcareer",
+      "staff"
+    ],
+    "takeaway": "上班族用 AI 開副業的三個月路徑，含定價與客戶開發",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no89",
+    "kind": "article",
+    "title": "Vista電子報 No.89：讓 AI 成為你的神隊友",
+    "url": "https://iamvista.substack.com/p/vista-no89-ai",
+    "date": "2025-08-22",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "上班族在 AI 浪潮中該練就的超能力，讓 AI 成為工作神隊友",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no88",
+    "kind": "article",
+    "title": "Vista電子報 No.88：AI 會議記錄煉金術",
+    "url": "https://iamvista.substack.com/p/vista-no88ai",
+    "date": "2025-07-30",
+    "creator": "vista",
+    "stations": [
+      "communication",
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "建立 AI 輔助的會議記錄流程，讓每次開會都抓得到重點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no86",
+    "kind": "article",
+    "title": "Vista電子報 No.86：用生成式AI革新你的工作日常",
+    "url": "https://iamvista.substack.com/p/vista-no86ai",
+    "date": "2025-07-02",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "把生成式 AI 接進每天的工作，打造你的職場神隊友",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no82",
+    "kind": "article",
+    "title": "Vista電子報 No.82：AI 學習與應用的行動指南",
+    "url": "https://iamvista.substack.com/p/vista-no82ai",
+    "date": "2025-05-26",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "從第一次對話到設計 AI 工作流，給職場人士的實戰手冊",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no81",
+    "kind": "article",
+    "title": "Vista電子報 No.81：善用 AI 工具，打造你的職涯競爭力",
+    "url": "https://iamvista.substack.com/p/vista-no81-ai",
+    "date": "2025-05-16",
+    "creator": "vista",
+    "stations": [
+      "job-search",
+      "ai"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "用 AI 寫履歷的五個訣竅與四週求職計畫，含模擬面試",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no67",
+    "kind": "article",
+    "title": "Vista電子報 No.67：如何將自己「AI化」?",
+    "url": "https://iamvista.substack.com/p/vista-no67ai",
+    "date": "2024-10-27",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "不只學 AI 工具，更要讓自己的思維跟著轉型",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no63",
+    "kind": "article",
+    "title": "Vista電子報 No.63：活用AI的力量，開啟職涯的無限可能",
+    "url": "https://iamvista.substack.com/p/vista-no63ai",
+    "date": "2024-07-21",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "看懂 AI 對勞動市場的影響，學會用 AI 拆解工作問題",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no56",
+    "kind": "article",
+    "title": "Vista電子報 No.56：打造時間管理的新體驗",
+    "url": "https://iamvista.substack.com/p/vista-no56",
+    "date": "2024-05-21",
+    "creator": "vista",
+    "stations": [
+      "time",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "翻開八頁小書，體驗 FAST 高效工作法則",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no18",
+    "kind": "article",
+    "title": "Vista電子報 No.18：活用經驗，開創自己的斜槓事業",
+    "url": "https://iamvista.substack.com/p/vista-no18",
+    "date": "2023-01-11",
+    "creator": "vista",
+    "stations": [
+      "career"
+    ],
+    "roles": [
+      "midcareer"
+    ],
+    "takeaway": "盤點工作經驗，找出開創斜槓事業的起點",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no15",
+    "kind": "article",
+    "title": "Vista電子報 No.15：善用「單核工作法」，專注做好重要的事",
+    "url": "https://iamvista.substack.com/p/vista-no15",
+    "date": "2022-12-21",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "一心多用不厲害，用單核工作法保護注意力",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "nl-no11",
+    "kind": "article",
+    "title": "Vista電子報 No.11：人脈經營，從利他開始做起",
+    "url": "https://iamvista.substack.com/p/vista-no11",
+    "date": "2022-11-23",
+    "creator": "vista",
+    "stations": [
+      "culture",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "職場人脈經營從利他開始，先給予再收穫",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "pack-annual-review",
+    "kind": "pack",
+    "title": "年終考核自評與面談包",
+    "url": "https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD",
+    "date": "2026-10-29",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "managing-up"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "盤點全年成果寫成主管說得出口的自評，面談時知道怎麼爭取考績",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "pack-interview",
+    "kind": "pack",
+    "title": "求職面試準備包",
+    "url": "https://go.vista.tw/product/xFAdQKt9OI8BWh6ARJUT",
+    "date": "2026-11-04",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "拆解職缺，把真實經歷寫成經得起追問的面試故事，再用 AI 一題一題練",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "pack-resume",
+    "kind": "pack",
+    "title": "履歷與技術面試包",
+    "url": "https://go.vista.tw/product/9yfg6tWnl6GbmaDx09NQ",
+    "date": "2026-11-04",
+    "creator": "vista",
+    "stations": [
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "newbie"
+    ],
+    "takeaway": "把真實經歷寫成答得出追問的履歷，依職缺客製，工程師另有面試陪練",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "pack-offer",
+    "kind": "pack",
+    "title": "談薪與 offer 評估包",
+    "url": "https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA",
+    "date": "2026-11-04",
+    "creator": "vista",
+    "stations": [
+      "career",
+      "job-search"
+    ],
+    "roles": [
+      "switcher",
+      "staff"
+    ],
+    "takeaway": "把每份 offer 換算成稅後年度總報酬，帶著依據談薪與做決定",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "pack-year-review-goals",
+    "kind": "pack",
+    "title": "年度回顧與明年目標包",
+    "url": "https://go.vista.tw/product/tNvcGCcbNrgp7j6N4SBs",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "工作與生活一起覆盤，分開事實與感受，訂出追得了的明年目標",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "pack-manager-annual-plan",
+    "kind": "pack",
+    "title": "主管年度計畫包",
+    "url": "https://go.vista.tw/product/tnPtQJs8eqnkRpDbKR5B",
+    "date": "2026-11-08",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "promotion",
+      "managing-up"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "把上級交辦寫成一頁部門年度計畫，拆給團隊、每季檢討",
+    "featured": false,
+    "paid": true
+  }
+]
