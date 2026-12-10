@@ -18,8 +18,8 @@
 | 站别 | 免费 | 付费 |
 |---|---|---|
 | [第 00 站｜看懂职场文化](../stations/00-culture.md) | 31 | 0 |
-| [第 01 站｜效率与工作方法](../stations/01-efficiency.md) | 82 | 0 |
-| [第 02 站｜时间与精力管理](../stations/02-time.md) | 39 | 1 |
+| [第 01 站｜效率与工作方法](../stations/01-efficiency.md) | 83 | 0 |
+| [第 02 站｜时间与精力管理](../stations/02-time.md) | 40 | 1 |
 | [第 03 站｜沟通、简报与职场写作](../stations/03-communication.md) | 59 | 2 |
 | [第 04 站｜向上管理与工作报告](../stations/04-managing-up.md) | 16 | 3 |
 | [第 05 站｜年终考核与目标设定](../stations/05-review.md) | 23 | 3 |

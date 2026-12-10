@@ -6,7 +6,7 @@
 
 **このステップで答えること**：何を先にやり、何をやらないかを決め、エネルギーとリズムを整えて、自律をがまんではなく習慣にする。
 
-無料リソース 40 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 41 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,11 +26,12 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（29）
+## 記事とニュースレター（30）
 
 - ⭐ [会社員の年次振り返りはどうやって書くの？ 自分の考えや欲しいものリストをただ書き留めるのではなく、自分の仕事と生活を一緒に見直し、達成可能な新年の抱負を立てましょう。](https://www.vista.tw/ja/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AAR、KPT、OKR で仕事と生活をまとめて振り返り、追いかけられる新年の目標を書く。
 - ⭐ [石を押す人が必ずしも罰せられるわけではありません: Jia Jiang の「Easy Self-Discipline」を読んで、自己規律についての私の見解を話してください](https://www.vista.tw/ja/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：続けられるかを決めるのは意志力ではなく、楽しさと仕組み、そしてひとつに絞った行動目標。
 - ⭐ [集中力はあなたの最も貴重な財産です：「あなたの集中力は誰にも盗めない」の読書体験談](https://www.vista.tw/ja/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：集中力は奪われるのではなく自分から差し出している。それを取り戻す方法を学ぶ。
+- [大学生よ、空回りの忙しさから抜け出そう：建国科技大学で話した四つの高効率習慣](https://www.vista.tw/ja/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：環境に決めさせる、2 分に縮める、一度に一つだけ、深い仕事に鍵をかける。冬休み 4 週間の練習と毎週 3 問の振り返り付き。
 - [「エネルギー複利」を読みました。電子商取引業者は複利の計算が最も得意ですが、計算するのは最後です。](https://www.vista.tw/ja/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：エネルギーを複利で増える資本として管理し、まず毎日のエネルギー収支を把握する。
 - [健康を減価償却資産として扱う：チェン・シャオウェイの「もうしがみつかないという知恵」はサンドイッチ世代に健康リスク管理の教訓を与える](https://www.vista.tw/ja/blog/health-as-depreciating-asset?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：35歳を過ぎたら健康を減価する資産とみなし、まず棚卸しをして、毎日少しずつ目減りを抑える。
 - [自己規律は禁欲ではなく、自由の増大です:「自由への自己規律」についてリウ・イーヨウの話を聞く](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：自律は苦行ではない。最小限の効果的な自律から始めて、より多くの自由を手に入れる。

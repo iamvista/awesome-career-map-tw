@@ -18,6 +18,24 @@
     "paid": false
   },
   {
+    "id": "college-students-busywork-four-habits",
+    "kind": "article",
+    "title": "大學生別再瞎忙：我在建國科大分享的四個高效習慣",
+    "url": "https://www.vista.tw/blog/college-students-busywork-four-habits",
+    "date": "2026-12-10",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "newbie"
+    ],
+    "takeaway": "讓環境替你決定、縮到兩分鐘、一次一件事、替深度工作上鎖，附寒假四週練習",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "annual-review-new-year-plan",
     "kind": "article",
     "title": "上班族的年度回顧怎麼寫？別再只寫感想和願望清單：把工作與生活一起覆盤，訂出追得了的新年計畫",

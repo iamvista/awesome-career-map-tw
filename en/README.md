@@ -14,7 +14,7 @@ Workplace experience scattered across blogs, newsletters, courses and interview 
 The map starts from the workplace articles, courses, interviews and career toolkits of Vista Cheng (鄭緯筌). Other workplace trainers, career coaches and HR professionals are welcome to [join the map](JOIN.md) or [recommend a career resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 214 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
+10 stations | 215 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
 <!-- END:stats -->
 
 ---
@@ -60,8 +60,8 @@ The map starts from the workplace articles, courses, interviews and career toolk
 
 <!-- BEGIN:stations -->
 - **[Station 00 · Reading Workplace Culture](stations/00-culture.md)** (32 items): The unspoken rules of the workplace, how colleagues get along and where energy drains away: understand the environment first, then decide where to put your effort.
-- **[Station 01 · Productivity and Ways of Working](stations/01-efficiency.md)** (87 items + 2 paid): Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
-- **[Station 02 · Managing Time and Energy](stations/02-time.md)** (40 items + 1 paid): Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
+- **[Station 01 · Productivity and Ways of Working](stations/01-efficiency.md)** (88 items + 2 paid): Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
+- **[Station 02 · Managing Time and Energy](stations/02-time.md)** (41 items + 1 paid): Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
 - **[Station 03 · Communication, Presentations and Workplace Writing](stations/03-communication.md)** (62 items + 2 paid): Meetings, presentations, emails and reports: say and write your ideas clearly so others understand at once and can decide at a glance.
 - **[Station 04 · Managing Up and Reporting Your Work](stations/04-managing-up.md)** (16 items + 3 paid): Ask what your manager really wants, report back midway without being asked, and attach a summary when you deliver, so your effort is seen and understood.
 - **[Station 05 · Performance Reviews and Goal Setting](stations/05-review.md)** (23 items + 3 paid): Self-assessments, review meetings, KPIs and OKRs, and the annual retrospective: turn a year of results into evidence, then set goals you can actually reach.

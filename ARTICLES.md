@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 214 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
+共 215 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
 
-## 2026（94）
+## 2026（95）
 
 | 文章 | 站別 |
 |---|---|
+| [大學生別再瞎忙：我在建國科大分享的四個高效習慣](https://www.vista.tw/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | [三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了](https://www.vista.tw/blog/how-i-design-slides-with-claude?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [03](stations/03-communication.md)、[09](stations/09-ai.md) |
 | ⭐ [上班族的年度回顧怎麼寫？別再只寫感想和願望清單：把工作與生活一起覆盤，訂出追得了的新年計畫](https://www.vista.tw/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [05](stations/05-review.md)、[02](stations/02-time.md) |
 | ⭐ [做完了，不等於做好了：上班族、學生與接案者都用得上的三個工作習慣](https://www.vista.tw/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [04](stations/04-managing-up.md)、[01](stations/01-efficiency.md) |

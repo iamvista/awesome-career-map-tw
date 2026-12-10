@@ -29,10 +29,10 @@
 - ⭐ [Vista电子报 No.166：做完了，不等于做好了](https://iamvista.substack.com/p/vista-no166)（2026）：开工先问三个问题、中途回报、交件附摘要，附三份范本
 - ⭐ [专注力是你最珍贵的资产：《谁也偷不走你的专注力》读书心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：专注力不是被偷走而是被自己交出去，学会把它守回来
 - ⭐ [超越工具：建立持久的时间管理习惯（线上迷你课）](https://share.minicoursegenerator.com/-638741370857962175)（课程）：五章十九课，从自我认知、优先顺序到日常习惯，练出撑得住的时间管理
+- [大学生别再瞎忙：我在建国科大分享的四个高效习惯](https://www.vista.tw/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：让环境替你决定、缩到两分钟、一次一件事、替深度工作上锁，附寒假四周练习
 - [别再瞎忙：高效工作者都在练的十个习惯](https://deck.researcher.tw/decks/high-performer-habits/)（简报，2026）：从专注、优先序、时间区块到每周覆盘，十个习惯附十二个当场能做的演练
 - [Vista电子报 No.135：AI 时代的知识管理术](https://iamvista.substack.com/p/vista-no135ai)（2026）：知识管理的重点从收藏转向调用，附每天实际做的四件事
 - [盲点巡查器](https://lab.vista.tw/blindspot/)（工具，2026）：交办 AI 前先补齐受众、格式、底线与限制，少改十遍
-- [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：读完就忘是只输入不输出，用输出笔记把书变成行动
 
 看这一站的全部资源：[第 01 站｜效率与工作方法](../stations/01-efficiency.md)
 

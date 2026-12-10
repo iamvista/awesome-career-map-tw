@@ -6,7 +6,7 @@
 
 **このステップで答えること**：繰り返す作業を手順にし、情報を探せる仕組みに整理して、同じ時間でよりよい成果を出す。
 
-無料リソース 87 件。ほかにキャリア手冊と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 88 件。ほかにキャリア手冊と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（50）
+## 記事とニュースレター（51）
 
 - ⭐ [やったからといって、うまくいったとは限らない：会社員、学生、事件受信者が実践できる3つの仕事習慣](https://www.vista.tw/ja/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：着手前に確認し、途中で自分から報告し、納品時に要約を添える。成果を上司に認めてもらうための習慣。
 - ⭐ [Vista ニュースレター No.166：終わったことは、うまくできたことではない](https://iamvista.substack.com/p/vista-no166)（2026）：着手前に3つの質問、途中で報告、納品時に要約。3つのテンプレート付き。
@@ -34,6 +34,7 @@
 - ⭐ [『上司の最強の仕事術』読書感想文：AIが答えをくれるのに、なぜ上司は自分で問題を定義しなければならないのか？](https://www.vista.tw/ja/blog/manager-work-method-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：答えは AI が出せる。上司の仕事は、まず問題をはっきり定義すること。
 - ⭐ [AI を最大限に活用するための出発点は、ツールを選択することではなく、ワークフローを解体することです: AI エージェントとバイブ コーディングの初年度のあなたのために書かれました](https://www.vista.tw/ja/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI 活用の出発点はツール選びではなく、自分の仕事の流れを分解すること。
 - ⭐ [集中力はあなたの最も貴重な財産です：「あなたの集中力は誰にも盗めない」の読書体験談](https://www.vista.tw/ja/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：集中力は奪われるのではなく自分から差し出している。それを取り戻す方法を学ぶ。
+- [大学生よ、空回りの忙しさから抜け出そう：建国科技大学で話した四つの高効率習慣](https://www.vista.tw/ja/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：環境に決めさせる、2 分に縮める、一度に一つだけ、深い仕事に鍵をかける。冬休み 4 週間の練習と毎週 3 問の振り返り付き。
 - [完了したからといって、それがうまく完了したわけではありません: Liu Langdao の「結果思考」を読んで、AI 時代の最も価値のある仕事の習慣について話しましょう](https://www.vista.tw/ja/blog/outcome-thinking-ryu-rang-do-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：忙しさはもう価値の証明にならない。まず相手が何を求めているかを確かめ、成果で語る。
 - [競争力を拡大するAIインテリジェンス翻訳](https://www.vista.tw/ja/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：情報の用途を先に定義してから AI に翻訳させ、業界情報を社内の行動に変える。
 - [Vista ニュースレター No.135：AI 時代の知識管理術](https://iamvista.substack.com/p/vista-no135ai)（2026）：知識管理の重点は集めることから引き出すことへ。毎日実際にやっている四つのことも紹介。
