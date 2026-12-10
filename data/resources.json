@@ -5150,6 +5150,25 @@
     "paid": false
   },
   {
+    "id": "slides-high-performer-habits",
+    "kind": "slides",
+    "title": "別再瞎忙：高效工作者都在練的十個習慣",
+    "url": "https://deck.researcher.tw/decks/high-performer-habits/",
+    "date": "2026-11-18",
+    "creator": "vista",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "從專注、優先序、時間區塊到每週覆盤，十個習慣附十二個當場能做的演練",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "course-biz-writing",
     "kind": "course",
     "title": "「Vista的職場寫作力」課程精華簡報",

@@ -14,10 +14,10 @@
 - ⭐ [推石頭的人不一定在受罰：讀蔣甲的《輕鬆自律》，談我對自律的看法](https://www.vista.tw/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：撐得久靠的不是意志力，而是樂趣、系統與單一行動目標
 - ⭐ [專注力是你最珍貴的資產：《誰也偷不走你的專注力》讀書心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：專注力不是被偷走而是被自己交出去，學會把它守回來
 - ⭐ [超越工具：建立持久的時間管理習慣（線上迷你課）](https://share.minicoursegenerator.com/-638741370857962175)（課程）：五章十九課，從自我認知、優先順序到日常習慣，練出撐得住的時間管理
+- [別再瞎忙：高效工作者都在練的十個習慣](https://deck.researcher.tw/decks/high-performer-habits/)（簡報，2026）：從專注、優先序、時間區塊到每週覆盤，十個習慣附十二個當場能做的演練
 - [我讀《能量複利》：電商人最會算複利，卻最晚算到自己](https://www.vista.tw/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：把精力當成會複利的資本來管理，先算清楚自己每天的能量帳
 - [目標拆解九宮格](https://lab.vista.tw/m/mandala/)（工具，2026）：把年度大目標攤成八個領域、六十四件事，找出最該先做的那件
 - [自律不是苦行，是自由的乘法：聽劉奕酉談《自律到自由的本事》](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：自律不是苦行，從最低有效自律開始，換來更多自由
-- [工作太忙怎麼改善？用 AI 找出可以刪除的重複流程](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：用 AI 盤點工作步驟，找出可以刪掉的重複流程
 
 看這一站的全部資源：[第 02 站｜時間與精力管理](../stations/02-time.md)
 

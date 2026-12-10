@@ -31,10 +31,10 @@ Turn repeated tasks into processes and organize information into a system you ca
 - ⭐ [Vista Newsletter No.166: Done Is Not the Same as Done Well](https://iamvista.substack.com/p/vista-no166) (2026): Ask three questions before starting, report halfway and attach a summary on delivery, with three templates.
 - ⭐ [Concentration is your most precious asset: Reading experience of "No one can steal your concentration"](https://www.vista.tw/en/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Your focus isn't stolen, you hand it over; learn to take it back.
 - ⭐ [Beyond Tools: Building Time Management Habits That Last (Online Mini Course)](https://share.minicoursegenerator.com/-638741370857962175) (Course): Five chapters, 19 lessons, from self-awareness and priorities to daily habits that keep your time management on track
+- [Stop Spinning Your Wheels: Ten Habits High Performers Practice](https://deck.researcher.tw/decks/high-performer-habits/) (Slides, 2026): Ten habits from focus, priorities and time blocking to a weekly review, with twelve exercises you can do on the spot.
 - [Vista Newsletter No.135: Knowledge Management in the AI Era](https://iamvista.substack.com/p/vista-no135ai) (2026): Knowledge management is shifting from collecting to retrieving, with the four things I actually do every day.
 - [Blind Spot Checker](https://lab.vista.tw/blindspot/) (Tool, 2026): Before delegating to AI, fill in audience, format, bottom lines and constraints so you revise ten times less.
 - [Forgetting after reading is not because of your poor memory: turn every book into an "output note" for action](https://www.vista.tw/en/blog/output-note?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): You forget books because you only take in and never put out; output notes turn reading into action.
-- [Output Note Maker](https://lab.vista.tw/m/output-note/) (Tool, 2026): Distill a book into short lines after reading, and connect each one to a concrete work action.
 
 Everything at this station: [Station 01 · Productivity and Ways of Working](../stations/01-efficiency.md)
 

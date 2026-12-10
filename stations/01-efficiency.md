@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：把重複的事變成流程、把資訊整理成找得到的系統，同樣的時間做出更好的成果。
 
-共 86 項免費資源，另有 2 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 87 項免費資源，另有 2 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -104,8 +104,9 @@
 - [《Vista的小聲音》 EP.34 如何做好在家工作的準備](https://www.youtube.com/watch?v=8mF0ckQIXBY)（Podcast・Vista Cheng，2022）：在家工作要做哪些準備，才能保住效率與生活節奏
 - [《Vista的小聲音》 EP.26 如何快速做好聽講筆記](https://www.youtube.com/watch?v=2ltPYFGrk3c)（Podcast・Vista Cheng，2022）：聽講與開會時先抓未知與不懂之處，快速做好筆記
 
-## 簡報（3）
+## 簡報（4）
 
+- [別再瞎忙：高效工作者都在練的十個習慣](https://deck.researcher.tw/decks/high-performer-habits/)（簡報，2026）：從專注、優先序、時間區塊到每週覆盤，十個習慣附十二個當場能做的演練
 - [打造你的「專案進度副駕」｜用 Claude Code 養一個跟得上你的工作大腦](https://slides.vista.tw/progress-copilot/)（簡報，2026）：同時跑多個案子時，用 Claude Code 養一個記得進度的工作大腦
 - [Claude Code × Anytype：打造職場第二大腦](https://slides.vista.tw/claude-code-anytype/)（簡報，2026）：把筆記軟體升級成會回答、會動手的職場知識系統
 - [創意有方法：用 AI 跑完創意五步](https://slides.vista.tw/creative-method-talk/)（簡報，2026）：自認沒創意的上班族，也能用 AI 跑完創意五個步驟

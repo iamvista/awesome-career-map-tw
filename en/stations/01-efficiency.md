@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 
-86 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+87 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -106,8 +106,9 @@ The maintainer's suggested order. Skip around as you need.
 - [Vista's Little Voice EP.34: How to Get Ready to Work from Home](https://www.youtube.com/watch?v=8mF0ckQIXBY) (Podcast · Vista Cheng, 2022): What to prepare for working from home so you keep both your efficiency and your daily rhythm.
 - [Vista's Little Voice EP.26: How to Take Good Lecture Notes Fast](https://www.youtube.com/watch?v=2ltPYFGrk3c) (Podcast · Vista Cheng, 2022): In talks and meetings, capture what's new or unclear to you first to take notes quickly.
 
-## Slides (3)
+## Slides (4)
 
+- [Stop Spinning Your Wheels: Ten Habits High Performers Practice](https://deck.researcher.tw/decks/high-performer-habits/) (Slides, 2026): Ten habits from focus, priorities and time blocking to a weekly review, with twelve exercises you can do on the spot.
 - [Build Your "Project Progress Copilot" | Raise a Work Brain That Keeps Up With You Using Claude Code](https://slides.vista.tw/progress-copilot/) (Slides, 2026): When running several projects at once, use Claude Code to raise a work brain that remembers where each one stands.
 - [Claude Code × Anytype: Building a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/) (Slides, 2026): Upgrade your note-taking app into a workplace knowledge system that answers questions and takes action.
 - [Creativity Has a Method: Running the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/) (Slides, 2026): Even office workers who think they lack creativity can run all five creative steps with AI.

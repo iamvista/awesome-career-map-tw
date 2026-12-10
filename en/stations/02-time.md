@@ -6,7 +6,7 @@
 
 **What this station answers**: Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
 
-39 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+40 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -68,6 +68,10 @@ The maintainer's suggested order. Skip around as you need.
 - [Vista's Little Voice EP.33: How to Achieve Your Goals](https://www.youtube.com/watch?v=CVVAIMiXQUI) (Podcast · Vista Cheng, 2022): Why to set goals for the new year and three ways to reach them; even falling short brings growth.
 - [Vista's Little Voice EP.10: How to Manage Your Time Well](https://www.youtube.com/watch?v=Clb7DLI4-rs) (Podcast · Vista Cheng, 2022): Can't finish your to-do list? Save your time and energy for what is valuable.
 - [Vista's Little Voice EP.3: A Different Way to Set New Year Goals](https://www.youtube.com/watch?v=VVHn3ZGsMVA) (Podcast · Vista Cheng, 2022): Replace New Year's resolutions with a PYR annual review and keep the positive top 20%.
+
+## Slides (1)
+
+- [Stop Spinning Your Wheels: Ten Habits High Performers Practice](https://deck.researcher.tw/decks/high-performer-habits/) (Slides, 2026): Ten habits from focus, priorities and time blocking to a weekly review, with twelve exercises you can do on the spot.
 
 ## Free tools, guides and courses (2)
 

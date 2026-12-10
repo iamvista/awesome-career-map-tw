@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：決定先做什麼、不做什麼，顧好精力與節奏，讓自律變成習慣而不是苦撐。
 
-共 39 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 40 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -66,6 +66,10 @@
 - [《Vista的小聲音》 EP.33 如何達成目標](https://www.youtube.com/watch?v=CVVAIMiXQUI)（Podcast・Vista Cheng，2022）：新年設目標的理由與三個達成方法，沒達成也有成長
 - [《Vista的小聲音》 EP.10 如何做好時間管理](https://www.youtube.com/watch?v=Clb7DLI4-rs)（Podcast・Vista Cheng，2022）：待辦清單做不完？把時間精力留給有價值的事
 - [《Vista的小聲音》 EP.3 換種方式訂定新年新目標](https://www.youtube.com/watch?v=VVHn3ZGsMVA)（Podcast・Vista Cheng，2022）：用 PYR 年度回顧取代新年目標，保留正面的前 20%
+
+## 簡報（1）
+
+- [別再瞎忙：高效工作者都在練的十個習慣](https://deck.researcher.tw/decks/high-performer-habits/)（簡報，2026）：從專注、優先序、時間區塊到每週覆盤，十個習慣附十二個當場能做的演練
 
 ## 免費工具、手冊與課程（2）
 
