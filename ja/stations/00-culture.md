@@ -6,7 +6,7 @@
 
 **このステップで答えること**：誰も口にしない職場のルール、同僚との付き合い方、消耗の正体。まず環境を読み解いてから、どこに力を注ぐかを決める。
 
-無料リソース 31 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 32 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,13 +26,14 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（24）
+## 記事とニュースレター（25）
 
 - ⭐ [「でも」は良い文章全体を台無しにする：「コミュニケーションの上手な同僚には秘密がある」からの私の読書体験、職場では誰も教えてくれない目に見えない教訓を学ぶ](https://www.vista.tw/ja/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：誰も教えてくれない職場の言葉のルールは、「でも」を一つ減らすところから学ぶ。
 - ⭐ [最も疲れるのは、何かをすることではなく、やりかけのことを頭の中で繰り返すことです。「職場の氷山に関する展望」を読んで、職場の内部摩擦による 4 つの生存姿勢を理解してください。](https://www.vista.tw/ja/blog/workplace-iceberg-stop-inner-drain?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：職場の消耗を生む4つの生存姿勢を知り、終わっていない仕事を頭の中で再生し続けない。
 - [BCG の新しい調査、上司と監督者必読: AI で時代の先を行く企業は働き方を変えています。](https://www.vista.tw/ja/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI の先行企業が変えているのは働き方そのもの。意思決定の権限、知識の蓄積、評価基準もあわせて変える必要がある。
 - [AI を使用して創造性を高め、Z 世代向けの革新的な職場の問題解決の青写真を作成します。](https://www.vista.tw/ja/blog/second-answer-ai-creativity-gen-z?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI で標準的な答えの価値は下がる。「二番目の答え」の発想で、Z 世代に響くイノベーションを生み出す。
 - [『感情的な過労』の読書体験談：仕事をするよりも人を率いるほうが疲れる。上司の感情労働を修復する方法](https://www.vista.tw/ja/blog/emotionally-charged-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：人を率いるのは作業より疲れる。管理職の感情労働を理解し、回復の方法を見つける。
+- [部門をまたぐ協力はなぜ止まるのか？AI で情報の断絶と責任の空白を見つける](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：部門間で情報が途切れる箇所と、誰も担当していない空白を AI で見つける
 - [『You Just Look Hard』の読書体験記：AI時代、偽りの努力にエネルギーを飲み込まれないように](https://www.vista.tw/ja/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：見せかけの努力を見抜き、無駄な不安をやめて、本当に成果が出るところに力を使う。
 - [「勝つためのマインドセット」を読みました: 卓越性の追求には、成長マインドセットを組み込んでください](https://www.vista.tw/ja/blog/i-read-mindset-to-win-in?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：成長マインドセットを身につけ、挫折を卓越を目指す練習ととらえる。
 - [「語らない」ことの力：黄庭堅の永遠の沈黙がAI時代にインスピレーションをもたらす](https://www.vista.tw/ja/blog/the-power-of-not-telling-huang?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：誰もが発信する時代には、いつ黙るかを心得ることも職場での表現力になる。

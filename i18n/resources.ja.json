@@ -1242,5 +1242,53 @@
   "builder-mini-course-ai-work": {
     "title": "未来を見据えた AI 仕事術（オンラインミニ講座）",
     "takeaway": "7章18レッスン。AI を日々の仕事の流れに組み込み、AI 時代のキャリア競争力を高める"
+  },
+  "arron-ai-work-efficiency-guide": {
+    "title": "AI 仕事効率化完全ガイド：職場で使える 23 の実践法とプロンプト",
+    "takeaway": "会議、仕事の割り振り、日々の業務フローを AI で改善する 23 の実践法とプロンプト"
+  },
+  "arron-ai-meeting-action-plan": {
+    "title": "会議で結論が出ない？AI で議論を担当者と次の一手に変える",
+    "takeaway": "会議の終わりに AI で決定事項、担当者、期限を整理し、結論の出る会議にする"
+  },
+  "arron-ai-task-clarification": {
+    "title": "仕事の指示がうまく伝わらない？AI であいまいな依頼を実行できるチェックリストに",
+    "takeaway": "あいまいな依頼を、目標、基準、期限がはっきりしたチェックリストに AI で分解する"
+  },
+  "arron-ai-remove-repetitive-workflow": {
+    "title": "忙しすぎる仕事を改善するには？AI で削れる重複プロセスを見つける",
+    "takeaway": "AI で作業手順を棚卸しし、削れる重複プロセスを見つける"
+  },
+  "arron-ai-cross-functional": {
+    "title": "部門をまたぐ協力はなぜ止まるのか？AI で情報の断絶と責任の空白を見つける",
+    "takeaway": "部門間で情報が途切れる箇所と、誰も担当していない空白を AI で見つける"
+  },
+  "arron-ai-task-dispatcher": {
+    "title": "AI タスク振り分けステーション",
+    "takeaway": "目の前の仕事に合う AI ツールとプロンプトを選ぶ"
+  },
+  "arron-ai-rethinking": {
+    "title": "考え直しガイドツール",
+    "takeaway": "思考の惰性を破り、問題を定義し直して別の解決策を探す"
+  },
+  "arron-cause-explorer": {
+    "title": "根本原因探査ツール",
+    "takeaway": "仕事の問題を一歩ずつ分解し、最優先で取り組むべき原因を見つける"
+  },
+  "arron-cross-industry-inspiration": {
+    "title": "異業種インスピレーションブリッジ",
+    "takeaway": "他業界のやり方を借りて、仕事や発想の行き詰まりを抜け出す"
+  },
+  "arron-innovation-judge": {
+    "title": "イノベーション審判所",
+    "takeaway": "アイデア案を評価し、前提とリスクを明らかにする"
+  },
+  "arron-book-inspiration-machine": {
+    "title": "靈感製造機",
+    "takeaway": "発明家による、体系的にアイデアを生み出す方法"
+  },
+  "arron-hahow-creativity": {
+    "title": "創新先生のクレイジー創造力：創造的思考と発想プロセス",
+    "takeaway": "創造的思考と一連の発想プロセスを学ぶオンライン講座"
   }
 }

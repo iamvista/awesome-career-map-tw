@@ -12,5 +12,15 @@
       { "name": "電子報", "url": "https://iamvista.substack.com/", "desc": "每週一人公司、寫作與 AI 實戰分享" },
       { "name": "Podcast《Vista的小聲音》", "url": "https://podcasts.apple.com/tw/podcast/vista%E7%9A%84%E5%B0%8F%E8%81%B2%E9%9F%B3/id1552853832", "desc": "訪談與分享，也可在 Spotify 收聽" }
     ]
+  },
+  {
+    "slug": "arron-chen",
+    "name": "創新先生 陳建銘",
+    "intro": "發明家、企業創新講師、《靈感製造機》作者，擁有 27 年創新實踐、20 多項國內外專利及 250 多場授課經驗。協助職場人士運用創新思維與 AI，解決問題、改善工作流程。",
+    "sites": [
+      { "name": "AI 創新應用學院", "url": "https://ai.innovators.tw/", "desc": "用 AI 與創新思維解決工作問題的文章與免費工具" },
+      { "name": "Next Idea 下一個點子", "url": "https://nextidea.tw/", "desc": "創新思維與發想方法" },
+      { "name": "《第二答案》電子報", "url": "https://arronchen.substack.com/", "desc": "每週分享創新思維、重新思考與職場案例" }
+    ]
   }
 ]

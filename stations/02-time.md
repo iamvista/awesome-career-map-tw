@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：決定先做什麼、不做什麼，顧好精力與節奏，讓自律變成習慣而不是苦撐。
 
-共 38 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 39 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（28）
+## 文章與電子報（29）
 
 - ⭐ [上班族的年度回顧怎麼寫？別再只寫感想和願望清單：把工作與生活一起覆盤，訂出追得了的新年計畫](https://www.vista.tw/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：用 AAR、KPT 與 OKR 把工作和生活一起覆盤，寫出追得了的新年目標
 - ⭐ [推石頭的人不一定在受罰：讀蔣甲的《輕鬆自律》，談我對自律的看法](https://www.vista.tw/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：撐得久靠的不是意志力，而是樂趣、系統與單一行動目標
@@ -32,6 +32,7 @@
 - [我讀《能量複利》：電商人最會算複利，卻最晚算到自己](https://www.vista.tw/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：把精力當成會複利的資本來管理，先算清楚自己每天的能量帳
 - [把健康當成一筆會折舊的資產：陳小薇的「不再硬撐的智慧」，給三明治世代的健康風險管理課](https://www.vista.tw/blog/health-as-depreciating-asset?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：35 歲後把健康當成會折舊的資產，先盤點再每天少折舊一點
 - [自律不是苦行，是自由的乘法：聽劉奕酉談《自律到自由的本事》](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：自律不是苦行，從最低有效自律開始，換來更多自由
+- [工作太忙怎麼改善？用 AI 找出可以刪除的重複流程](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：用 AI 盤點工作步驟，找出可以刪掉的重複流程
 - [《聚焦 20% 高密度工作力：學會「挑工作做」，用最少時間得到最大成效》推薦序：告別完美主義，做一個高密度工作者](https://www.vista.tw/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2025）：學會挑工作做、告別完美主義，用最少時間得到最大成效
 - [「慢一秒鐘」哲學：追求快慢有致的節奏](https://www.vista.tw/blog/slow-down-for-a-second-philosophy-1?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2025）：多工成為常態時刻意慢一秒，找回快慢有致的工作節奏
 - [Vista電子報 No.56：打造時間管理的新體驗](https://iamvista.substack.com/p/vista-no56)（2024）：翻開八頁小書，體驗 FAST 高效工作法則

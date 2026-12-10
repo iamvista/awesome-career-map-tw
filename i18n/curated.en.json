@@ -225,6 +225,15 @@
         "A weekly newsletter on solo companies, writing and AI in practice",
         "Interviews and conversations; also available on Spotify"
       ]
+    },
+    "arron-chen": {
+      "name": "Arron Chen (Mr. Innovation)",
+      "intro": "Inventor, corporate innovation trainer and author of The Inspiration Machine, with 27 years of hands-on innovation, more than 20 patents in Taiwan and abroad, and over 250 training sessions. He helps working professionals use innovative thinking and AI to solve problems and improve workflows.",
+      "sites": [
+        "Articles and free tools on using AI and innovative thinking to solve work problems",
+        "Innovative thinking and idea-generation methods",
+        "A weekly newsletter on innovative thinking, rethinking and workplace cases"
+      ]
     }
   }
 }

@@ -6,7 +6,7 @@
 
 **What this station answers**: Meetings, presentations, emails and reports: say and write your ideas clearly so others understand at once and can decide at a glance.
 
-59 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+62 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (40)
+## Articles and newsletters (43)
 
 - ⭐ [I would rather know about the game I lost: read "17 wins and 1 loss!" Thoughts on "High Win Rate Brief Strengthening Technique"](https://www.vista.tw/en/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): A pitch is a negotiation: map positions and stakes first, and most of the outcome is decided before you speak.
 - ⭐ [A "but" ruins an entire good sentence: My reading experience from "Colleagues who are good at communicating have secrets" and learn the invisible lessons that no one teaches in the workplace](https://www.vista.tw/en/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Learn the unspoken language rules of the workplace, starting with one fewer "but."
@@ -35,6 +35,9 @@ The maintainer's suggested order. Skip around as you need.
 - [Vista Newsletter No.148: When AI Can't Make What You Want, It's Usually Because the Request Wasn't Clear](https://iamvista.substack.com/p/vista-no148ai) (2026): Use a five-part brief to hand the picture in your head to AI and avoid three common sticking points.
 - [Not being able to explain yourself clearly is rarely an eloquence problem: the 3-minute note-taking method from "Learn Precise Expression in 5 Days"](https://www.vista.tw/en/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Unclear speech usually comes from unclear thinking: organize with a 3-minute note before you speak.
 - [The picture is beautiful, but no one understands the point: the 30,000-year evolution of infographics and three check questions for content workers](https://www.vista.tw/en/blog/infographic-not-just-charts?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Run three check questions before making a chart so readers get the point at a glance.
+- [Meetings That Never Reach a Conclusion? Use AI to Turn Discussion into Owners and Next Steps](https://ai.innovators.tw/articles/ai-meeting-action-plan/) (2026): Before the meeting ends, use AI to pull out decisions, owners and deadlines so it actually concludes
+- [Can't Explain Assignments Clearly? Use AI to Turn Vague Tasks into an Actionable Checklist](https://ai.innovators.tw/articles/ai-task-clarification-checklist/) (2026): Use AI to break a vague assignment into a checklist with clear goals, standards and deadlines
+- [Why Does Cross-Department Work Keep Stalling? Use AI to Find Information Gaps and Ownership Blanks](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/) (2026): Use AI to spot where information breaks down and where nobody owns the work across departments
 - [Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI era](https://www.vista.tw/en/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Pulling data is common; people who can turn reports into business stories are rare.
 - [After reading "Di Bono's Horizontal Thinking Dialogue Method", I re-understood what it means to be able to chat.](https://www.vista.tw/en/blog/debono-beautiful-mind-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Learn additive agreement and the art of digression to make workplace conversations more interesting and productive.
 - [Presentation is not only a technology, but also a practice of communication: what it feels like to participate in the release of Fu Ge's new book "Technology of Presentation"](https://www.vista.tw/en/blog/presentation-technique-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Presenting is a discipline of communication, and in the AI era it is still you on stage who persuades.

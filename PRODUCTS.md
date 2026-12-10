@@ -15,9 +15,16 @@
 | [談薪與 offer 評估包](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA?utm_source=github&utm_medium=career-map&utm_campaign=zh)（職場手冊，2026） | Vista Cheng（鄭緯筌） | [08](stations/08-career.md)、[07](stations/07-job-search.md) | 把每份 offer 換算成稅後年度總報酬，帶著依據談薪與做決定 |
 | [年終考核自評與面談包](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD?utm_source=github&utm_medium=career-map&utm_campaign=zh)（職場手冊，2026） | Vista Cheng（鄭緯筌） | [05](stations/05-review.md)、[04](stations/04-managing-up.md) | 盤點全年成果寫成主管說得出口的自評，面談時知道怎麼爭取考績 |
 
-## 課程（2）
+## 書（1）
+
+| 名稱 | 作者 | 站別 | 一句話 |
+|---|---|---|---|
+| [靈感製造機](https://www.books.com.tw/products/0010822478)（書） | 創新先生 陳建銘 | [01](stations/01-efficiency.md) | 發明家整理的創意發想方法，學會有系統地產生點子 |
+
+## 課程（3）
 
 | 名稱 | 作者 | 站別 | 一句話 |
 |---|---|---|---|
 | [「Vista的職場寫作力」課程精華簡報](https://course.vista.tw/courses/biz-writing)（課程） | Vista Cheng（鄭緯筌） | [03](stations/03-communication.md)、[04](stations/04-managing-up.md) | 66 頁職場寫作簡報，學會寫報告、商務郵件與提案企畫 |
 | [AI文案寫作課：職場人士的AI寫作策略必修課](https://etstar.ettoday.net/courses/k3)（課程） | Vista Cheng（鄭緯筌） | [09](stations/09-ai.md)、[03](stations/03-communication.md) | 十九個單元學會用 ChatGPT 寫職場文案，掌握 AI 寫作策略 |
+| [創新先生瘋狂創造力：創造力思維與發想流程](https://hahow.in/cr/idea-0706)（課程） | 創新先生 陳建銘 | [01](stations/01-efficiency.md) | 線上課程，學創造力思維與一套完整的發想流程 |

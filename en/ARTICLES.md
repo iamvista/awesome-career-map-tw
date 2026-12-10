@@ -4,9 +4,9 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-209 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
+214 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
 
-## 2026 (90)
+## 2026 (94)
 
 | Article | Station |
 |---|---|
@@ -73,6 +73,10 @@
 | [Self-discipline is not asceticism, it is the multiplication of freedom: Listen to Liu Yiyou talk about "Self-Discipline to Freedom"](https://www.vista.tw/en/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=en) | [02](stations/02-time.md) |
 | [Let Claude read your notes: Anytype × MCP Second Brain Getting Started Guide for Office Workers](https://www.vista.tw/en/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=en) | [01](stations/01-efficiency.md), [09](stations/09-ai.md) |
 | [Vista Newsletter No.117: I Built an AI Persona Generator to Turn ChatGPT into a Team of Expert Assistants](https://iamvista.substack.com/p/vista-no117-ai-10-ai) | [09](stations/09-ai.md), [01](stations/01-efficiency.md) |
+| [Meetings That Never Reach a Conclusion? Use AI to Turn Discussion into Owners and Next Steps](https://ai.innovators.tw/articles/ai-meeting-action-plan/) | [03](stations/03-communication.md), [01](stations/01-efficiency.md) |
+| [Can't Explain Assignments Clearly? Use AI to Turn Vague Tasks into an Actionable Checklist](https://ai.innovators.tw/articles/ai-task-clarification-checklist/) | [03](stations/03-communication.md), [06](stations/06-promotion.md) |
+| [Why Does Cross-Department Work Keep Stalling? Use AI to Find Information Gaps and Ownership Blanks](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/) | [03](stations/03-communication.md), [00](stations/00-culture.md) |
+| [Too Busy at Work? Use AI to Find Repetitive Steps You Can Delete](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) | [01](stations/01-efficiency.md), [02](stations/02-time.md) |
 | ⭐ [The starting point for making full use of AI is not to pick tools, but to dismantle the workflow: Written for you in the first year of AI agent and vibe coding](https://www.vista.tw/en/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [01](stations/01-efficiency.md) |
 | [Read "Hao Hui Reading" from the perspective of the book club host: Turn the books you have read into a part of your life](https://www.vista.tw/en/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) | [01](stations/01-efficiency.md), [08](stations/08-career.md) |
 | [Accurate data narrative: Make reports sell for money, the most scarce business translation power in the AI era](https://www.vista.tw/en/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=en) | [03](stations/03-communication.md), [04](stations/04-managing-up.md) |
@@ -274,3 +278,9 @@
 | Article | Station |
 |---|---|
 | ["First ask, why?" 》: The first step to becoming a leader](https://www.vista.tw/en/blog/first-ask-why-the-first?utm_source=github&utm_medium=career-map&utm_campaign=en) | [06](stations/06-promotion.md) |
+
+## Year unknown (1)
+
+| Article | Station |
+|---|---|
+| [The Complete Guide to AI Work Efficiency: 23 Workplace Methods and Prompts](https://ai.innovators.tw/ai-work-efficiency-guide/) | [01](stations/01-efficiency.md), [09](stations/09-ai.md) |

@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：從做好自己的事到帶人做事：升遷前要補的能力、新手主管的帶人方法與教練式對話。
 
-共 29 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 30 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（20）
+## 文章與電子報（21）
 
 - ⭐ [上班族的四道關卡，從投履歷、面試、談薪到升遷](https://www.vista.tw/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：一張經歷素材表打通履歷、面試、談薪與升遷，把做過的事變成證據
 - ⭐ [Vista電子報 No.156：上班族的四道關卡，從投履歷、面試、談薪到升遷](https://iamvista.substack.com/p/vista-no156)（2026）：一張經歷素材表用四次，打通履歷、面試、談薪與升遷
@@ -39,6 +39,7 @@
 - [品味 × 判斷力：AI 時代職場人士拒絕淪為機器代工的兩把武器](https://www.vista.tw/blog/taste-judgment-ai-era-workplace?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 把及格線墊高，品味與判斷力是不被機器取代的兩把武器
 - [Vista電子報 No.130：企業導入 AI 最貴的死法，是買了沒人用](https://iamvista.substack.com/p/vista-no130-ai)（2026）：主管帶團隊導入 AI，目標該看採用率，附四個檢查問題
 - [Vista電子報 No.120：上班族沒空、沒料、怕曝光，還能打造個人品牌嗎？](https://iamvista.substack.com/p/vista-no120)（2026）：上班族經營個人品牌三步驟：先窄、公開做支線、讓 AI 當放大器
+- [工作交辦總是說不清楚？用 AI 把模糊任務變成可執行清單](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：用 AI 把模糊的交辦拆成目標、標準與期限都清楚的清單
 - [善用 AI Agent 數位分身，從中高階主管升級為 Agent 總司令](https://www.vista.tw/blog/ai-agent-digital-twin-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：中高階主管重構工作流，讓 AI Agent 數位分身替你分擔執行
 - [Vista電子報 No.103：從霍諾德的極限攀登，學會職涯的階梯思維](https://iamvista.substack.com/p/vista-no103)（2026）：從極限攀登看天賦、風險管理與專注力，建立職涯階梯思維
 - [陳宗賢的經營方法論：從數據決策到團隊管理的全方位策略](https://www.vista.tw/blog/chen-zongxians-business-methodology-a-comprehensive?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2025）：從數據決策、團隊管理到績效評估，學一套主管用得上的經營方法

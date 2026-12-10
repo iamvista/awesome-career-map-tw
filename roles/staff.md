@@ -17,7 +17,7 @@
 - [我讀《能量複利》：電商人最會算複利，卻最晚算到自己](https://www.vista.tw/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：把精力當成會複利的資本來管理，先算清楚自己每天的能量帳
 - [目標拆解九宮格](https://lab.vista.tw/m/mandala/)（工具，2026）：把年度大目標攤成八個領域、六十四件事，找出最該先做的那件
 - [自律不是苦行，是自由的乘法：聽劉奕酉談《自律到自由的本事》](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：自律不是苦行，從最低有效自律開始，換來更多自由
-- [《聚焦 20% 高密度工作力：學會「挑工作做」，用最少時間得到最大成效》推薦序：告別完美主義，做一個高密度工作者](https://www.vista.tw/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2025）：學會挑工作做、告別完美主義，用最少時間得到最大成效
+- [工作太忙怎麼改善？用 AI 找出可以刪除的重複流程](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：用 AI 盤點工作步驟，找出可以刪掉的重複流程
 
 看這一站的全部資源：[第 02 站｜時間與精力管理](../stations/02-time.md)
 

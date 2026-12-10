@@ -6,7 +6,7 @@
 
 **このステップで答えること**：自分の仕事をうまくこなす段階から、人を通じて仕事を進める段階へ。昇進前に身につける力、新任マネジャーの人の育て方、コーチング型の対話。
 
-無料リソース 29 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 30 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（20）
+## 記事とニュースレター（21）
 
 - ⭐ [履歴書提出、面接、給与交渉、昇進まで会社員の4つのハードル](https://www.vista.tw/ja/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：一枚の経験素材シートで、履歴書、面接、給与交渉、昇進までを通し、やってきたことを証拠に変える。
 - ⭐ [Vista ニュースレター No.156：会社員の四つの関門、応募、面接、給与交渉から昇進まで](https://iamvista.substack.com/p/vista-no156)（2026）：一枚の経験素材表を四回使い、履歴書、面接、給与交渉、昇進を突破する。
@@ -41,6 +41,7 @@
 - [味覚×判断力：AI時代のプロフェッショナルが機械OEMに成り下がりたくない2つの武器](https://www.vista.tw/ja/blog/taste-judgment-ai-era-workplace?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI が合格ラインを引き上げる中、センスと判断力が機械に代われない二つの武器になる。
 - [Vista ニュースレター No.130：企業の AI 導入でいちばん高くつく失敗は、買っても使われないこと](https://iamvista.substack.com/p/vista-no130-ai)（2026）：チームに AI を導入する管理職は利用率を目標に置くべき。四つの確認質問つき。
 - [Vista ニュースレター No.120：時間がない、ネタがない、目立つのが怖い会社員でも、パーソナルブランドはつくれるか？](https://iamvista.substack.com/p/vista-no120)（2026）：会社員がパーソナルブランドを築く三つのステップ：まず絞り込み、サイドプロジェクトを公開で進め、AI を増幅器にする。
+- [仕事の指示がうまく伝わらない？AI であいまいな依頼を実行できるチェックリストに](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：あいまいな依頼を、目標、基準、期限がはっきりしたチェックリストに AI で分解する
 - [AI エージェントのデジタル クローンを上手に活用して、中級から上級レベルの幹部からエージェント最高司令官にアップグレードします。](https://www.vista.tw/ja/blog/ai-agent-digital-twin-workflow?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：中堅・上級管理職がワークフローを組み直し、AI エージェントのデジタル分身に実行を任せる。
 - [Vista ニュースレター No.103：オノルドの極限クライミングに学ぶキャリアのはしご思考](https://iamvista.substack.com/p/vista-no103)（2026）：極限のクライミングから才能、リスク管理、集中力を学び、キャリアのはしご思考を築く。
 - [Chen Zongxian のビジネス方法論: データの意思決定からチーム管理までの包括的な戦略](https://www.vista.tw/ja/blog/chen-zongxians-business-methodology-a-comprehensive?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：データによる意思決定からチーム運営、業績評価まで、上司が使える経営の方法を学ぶ。

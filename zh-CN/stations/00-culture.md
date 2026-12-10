@@ -4,7 +4,7 @@
 
 **这一站回答什么**：职场没人明说的规则、同事之间的相处与内耗，先看懂环境，再决定怎么出力。
 
-共 31 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 32 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,13 +24,14 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（24）
+## 文章与电子报（25）
 
 - ⭐ [一个「但是」毁掉整段好话：《会沟通的同事有秘密》读书心得，学会职场没人教的隐形课程](https://www.vista.tw/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：职场没人教的语言规则，从少说一个「但是」开始学
 - ⭐ [最累的不是做事，是没做完的事在脑中重播：读《透视职场冰山》，看懂职场内耗的四种求生姿态](https://www.vista.tw/blog/workplace-iceberg-stop-inner-drain?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：看懂职场内耗的四种求生姿态，别让没做完的事在脑中重播
 - [老板与主管必读的 BCG 新研究：AI 跑在前面的公司，改变的是工作方式](https://www.vista.tw/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 领先企业改的是工作方式，决策权、知识沉淀与评估标准都要跟着变
 - [以 AI 驱动创意，打造 Z 世代有感创新的职场解题蓝图](https://www.vista.tw/blog/second-answer-ai-creativity-gen-z?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 让标准答案贬值，用第二答案思维做出 Z 世代有感的创新
 - [《情绪过劳》读书心得：带人比做事累，主管的情绪劳动要怎么修复](https://www.vista.tw/blog/emotionally-charged-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：带人比做事累，看懂主管的情绪劳动并找到修复方法
+- [跨部门合作为什么总是卡住？用 AI 找出资讯断点与责任空白](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：用 AI 找出跨部门合作的资讯断点与没人负责的空白
 - [《你只是看起来很努力》读书心得：AI 时代，别让假努力吞噬你的能量](https://www.vista.tw/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：辨识假努力、停止无谓焦虑，把力气花在真正有产出的地方
 - [我看《心态致胜》：追求卓越，请内建成长型思维](https://www.vista.tw/blog/i-read-mindset-to-win-in?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2025）：内建成长型思维，把挫折当成追求卓越的练习
 - [万言万当，不如一默：黄庭坚名句的意思、出处，与 AI 时代的启示](https://www.vista.tw/blog/the-power-of-not-telling-huang?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2025）：人人都在发声的时代，懂得何时沉默也是职场上的表达力

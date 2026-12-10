@@ -6,7 +6,7 @@
 
 **What this station answers**: From doing your own work well to getting work done through others: the skills to build before a promotion, how new managers lead people, and coaching conversations.
 
-29 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+30 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (20)
+## Articles and newsletters (21)
 
 - ⭐ [The four hurdles for office workers, from resume submission, interview, salary negotiation to promotion](https://www.vista.tw/en/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): One experience inventory covers your resume, interviews, salary talks and promotion, turning what you have done into evidence.
 - ⭐ [Vista Newsletter No.156: Four Hurdles for Office Workers, From Applications and Interviews to Salary Negotiation and Promotion](https://iamvista.substack.com/p/vista-no156) (2026): Use one experience inventory four times to get through résumés, interviews, salary negotiation and promotion.
@@ -41,6 +41,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Taste × Judgment: Two weapons for professionals in the AI era to refuse to be reduced to machine OEMs](https://www.vista.tw/en/blog/taste-judgment-ai-era-workplace?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): AI raises the passing grade; taste and judgment are the two weapons machines can't replace.
 - [Vista Newsletter No.130: The Costliest Way for a Company to Adopt AI Is Buying It and Having No One Use It](https://iamvista.substack.com/p/vista-no130-ai) (2026): Managers leading AI adoption should track the usage rate; includes four check questions.
 - [Vista Newsletter No.120: No Time, Nothing to Show, Afraid of Exposure: Can Office Workers Still Build a Personal Brand?](https://iamvista.substack.com/p/vista-no120) (2026): Three steps to a personal brand for office workers: narrow down, do side projects in public, and let AI amplify.
+- [Can't Explain Assignments Clearly? Use AI to Turn Vague Tasks into an Actionable Checklist](https://ai.innovators.tw/articles/ai-task-clarification-checklist/) (2026): Use AI to break a vague assignment into a checklist with clear goals, standards and deadlines
 - [Make good use of AI Agent digital clones to upgrade from mid- to senior-level executives to Agent Commander-in-Chief](https://www.vista.tw/en/blog/ai-agent-digital-twin-workflow?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Mid- and senior-level managers rebuild their workflow so an AI agent digital twin shares the execution.
 - [Vista Newsletter No.103: Learning Career-Ladder Thinking From Honnold's Extreme Climbing](https://iamvista.substack.com/p/vista-no103) (2026): What extreme climbing teaches about talent, risk management and focus, building a career-ladder mindset.
 - [Chen Zongxian’s business methodology: a comprehensive strategy from data decision-making to team management](https://www.vista.tw/en/blog/chen-zongxians-business-methodology-a-comprehensive?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): From data-driven decisions and team management to performance reviews: a management method managers can actually use.

@@ -5805,5 +5805,219 @@
     "takeaway": "七章十八課，把 AI 接進日常工作流程，重塑 AI 時代的職涯競爭力",
     "featured": true,
     "paid": false
+  },
+  {
+    "id": "arron-ai-work-efficiency-guide",
+    "kind": "article",
+    "title": "AI 工作效率完全指南：23 個職場實作方法與提示詞",
+    "url": "https://ai.innovators.tw/ai-work-efficiency-guide/",
+    "creator": "arron-chen",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "23 個職場實作方法與提示詞，用 AI 改善會議、交辦與日常流程",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-meeting-action-plan",
+    "kind": "article",
+    "title": "會議沒有結論怎麼辦？用 AI 把討論變成負責人與下一步",
+    "url": "https://ai.innovators.tw/articles/ai-meeting-action-plan/",
+    "date": "2026-05-31",
+    "creator": "arron-chen",
+    "stations": [
+      "communication",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "散會前用 AI 整理出決策、負責人與期限，會議才有結論",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-task-clarification",
+    "kind": "article",
+    "title": "工作交辦總是說不清楚？用 AI 把模糊任務變成可執行清單",
+    "url": "https://ai.innovators.tw/articles/ai-task-clarification-checklist/",
+    "date": "2026-05-31",
+    "creator": "arron-chen",
+    "stations": [
+      "communication",
+      "promotion"
+    ],
+    "roles": [
+      "manager",
+      "staff"
+    ],
+    "takeaway": "用 AI 把模糊的交辦拆成目標、標準與期限都清楚的清單",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-remove-repetitive-workflow",
+    "kind": "article",
+    "title": "工作太忙怎麼改善？用 AI 找出可以刪除的重複流程",
+    "url": "https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/",
+    "date": "2026-05-30",
+    "creator": "arron-chen",
+    "stations": [
+      "efficiency",
+      "time"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用 AI 盤點工作步驟，找出可以刪掉的重複流程",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-cross-functional",
+    "kind": "article",
+    "title": "跨部門合作為什麼總是卡住？用 AI 找出資訊斷點與責任空白",
+    "url": "https://ai.innovators.tw/articles/ai-cross-functional-collaboration/",
+    "date": "2026-05-31",
+    "creator": "arron-chen",
+    "stations": [
+      "communication",
+      "culture"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "用 AI 找出跨部門合作的資訊斷點與沒人負責的空白",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-task-dispatcher",
+    "kind": "tool",
+    "title": "AI 任務分派站",
+    "url": "https://ai.innovators.tw/tools/ai-task-dispatcher/",
+    "creator": "arron-chen",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "依手上的工作任務，挑出適合的 AI 工具與提示詞",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-ai-rethinking",
+    "kind": "tool",
+    "title": "重新思考引導工具",
+    "url": "https://ai.innovators.tw/tools/ai-rethinking/",
+    "creator": "arron-chen",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "打破慣性思考，重新定義問題並找出不同解法",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-cause-explorer",
+    "kind": "tool",
+    "title": "關鍵成因探勘器",
+    "url": "https://ai.innovators.tw/tools/cause-explorer/",
+    "creator": "arron-chen",
+    "stations": [
+      "efficiency",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "一步步拆解工作問題，找出最值得優先處理的關鍵成因",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-cross-industry-inspiration",
+    "kind": "tool",
+    "title": "跨領域靈感橋",
+    "url": "https://ai.innovators.tw/tools/cross-industry-inspiration/",
+    "creator": "arron-chen",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "借用其他產業的做法，突破工作與發想的瓶頸",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-innovation-judge",
+    "kind": "tool",
+    "title": "創新裁判所",
+    "url": "https://ai.innovators.tw/tools/innovation-judge/",
+    "creator": "arron-chen",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "manager"
+    ],
+    "takeaway": "評估創意方案，釐清背後的假設與風險",
+    "featured": false,
+    "paid": false
+  },
+  {
+    "id": "arron-book-inspiration-machine",
+    "kind": "book",
+    "title": "靈感製造機",
+    "url": "https://www.books.com.tw/products/0010822478",
+    "creator": "arron-chen",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "發明家整理的創意發想方法，學會有系統地產生點子",
+    "featured": false,
+    "paid": true
+  },
+  {
+    "id": "arron-hahow-creativity",
+    "kind": "course",
+    "title": "創新先生瘋狂創造力：創造力思維與發想流程",
+    "url": "https://hahow.in/cr/idea-0706",
+    "creator": "arron-chen",
+    "stations": [
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "線上課程，學創造力思維與一套完整的發想流程",
+    "featured": false,
+    "paid": true
   }
 ]

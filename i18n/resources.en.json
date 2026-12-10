@@ -1242,5 +1242,53 @@
   "builder-mini-course-ai-work": {
     "title": "AI Work Skills for the Future (Online Mini Course)",
     "takeaway": "Seven chapters, 18 lessons on bringing AI into your daily workflow and staying competitive in your career"
+  },
+  "arron-ai-work-efficiency-guide": {
+    "title": "The Complete Guide to AI Work Efficiency: 23 Workplace Methods and Prompts",
+    "takeaway": "23 workplace methods and prompts for using AI to improve meetings, delegation and daily workflows"
+  },
+  "arron-ai-meeting-action-plan": {
+    "title": "Meetings That Never Reach a Conclusion? Use AI to Turn Discussion into Owners and Next Steps",
+    "takeaway": "Before the meeting ends, use AI to pull out decisions, owners and deadlines so it actually concludes"
+  },
+  "arron-ai-task-clarification": {
+    "title": "Can't Explain Assignments Clearly? Use AI to Turn Vague Tasks into an Actionable Checklist",
+    "takeaway": "Use AI to break a vague assignment into a checklist with clear goals, standards and deadlines"
+  },
+  "arron-ai-remove-repetitive-workflow": {
+    "title": "Too Busy at Work? Use AI to Find Repetitive Steps You Can Delete",
+    "takeaway": "Use AI to audit your work steps and find repetitive processes you can drop"
+  },
+  "arron-ai-cross-functional": {
+    "title": "Why Does Cross-Department Work Keep Stalling? Use AI to Find Information Gaps and Ownership Blanks",
+    "takeaway": "Use AI to spot where information breaks down and where nobody owns the work across departments"
+  },
+  "arron-ai-task-dispatcher": {
+    "title": "AI Task Dispatcher",
+    "takeaway": "Pick the right AI tool and prompt for the task in front of you"
+  },
+  "arron-ai-rethinking": {
+    "title": "Rethinking Guide",
+    "takeaway": "Break habitual thinking, redefine the problem and find different solutions"
+  },
+  "arron-cause-explorer": {
+    "title": "Root Cause Explorer",
+    "takeaway": "Break a work problem down step by step to find the key cause worth tackling first"
+  },
+  "arron-cross-industry-inspiration": {
+    "title": "Cross-Industry Inspiration Bridge",
+    "takeaway": "Borrow practices from other industries to get past work and ideation bottlenecks"
+  },
+  "arron-innovation-judge": {
+    "title": "Innovation Court",
+    "takeaway": "Evaluate idea proposals and surface their hidden assumptions and risks"
+  },
+  "arron-book-inspiration-machine": {
+    "title": "The Inspiration Machine",
+    "takeaway": "An inventor's methods for generating ideas systematically"
+  },
+  "arron-hahow-creativity": {
+    "title": "Mr. Innovation's Crazy Creativity: Creative Thinking and the Ideation Process",
+    "takeaway": "An online course on creative thinking and a complete ideation process"
   }
 }

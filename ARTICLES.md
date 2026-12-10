@@ -2,9 +2,9 @@
 
 # 全部文章
 
-共 209 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
+共 214 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
 
-## 2026（90）
+## 2026（94）
 
 | 文章 | 站別 |
 |---|---|
@@ -71,6 +71,10 @@
 | [自律不是苦行，是自由的乘法：聽劉奕酉談《自律到自由的本事》](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [02](stations/02-time.md) |
 | [讓 Claude 讀懂你的筆記：寫給上班族的 Anytype × MCP 第二大腦入門指南](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [01](stations/01-efficiency.md)、[09](stations/09-ai.md) |
 | [Vista電子報 No.117：我做了一個 AI 人格產生器，幫你把 ChatGPT 變成多位專業助理](https://iamvista.substack.com/p/vista-no117-ai-10-ai) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
+| [會議沒有結論怎麼辦？用 AI 把討論變成負責人與下一步](https://ai.innovators.tw/articles/ai-meeting-action-plan/) | [03](stations/03-communication.md)、[01](stations/01-efficiency.md) |
+| [工作交辦總是說不清楚？用 AI 把模糊任務變成可執行清單](https://ai.innovators.tw/articles/ai-task-clarification-checklist/) | [03](stations/03-communication.md)、[06](stations/06-promotion.md) |
+| [跨部門合作為什麼總是卡住？用 AI 找出資訊斷點與責任空白](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/) | [03](stations/03-communication.md)、[00](stations/00-culture.md) |
+| [工作太忙怎麼改善？用 AI 找出可以刪除的重複流程](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | ⭐ [活用 AI 的起點不是挑工具，而是拆解工作流程：寫給 AI agent 與 vibe coding 元年的你](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [從讀書會主持人視角讀《郝會讀書》：把讀過的書，變成自己人生的一部分](https://www.vista.tw/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [01](stations/01-efficiency.md)、[08](stations/08-career.md) |
 | [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [03](stations/03-communication.md)、[04](stations/04-managing-up.md) |
@@ -272,3 +276,9 @@
 | 文章 | 站別 |
 |---|---|
 | [《先問，為什麼？》：成為領導人的第一步](https://www.vista.tw/blog/first-ask-why-the-first?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [06](stations/06-promotion.md) |
+
+## 年份待補（1）
+
+| 文章 | 站別 |
+|---|---|
+| [AI 工作效率完全指南：23 個職場實作方法與提示詞](https://ai.innovators.tw/ai-work-efficiency-guide/) | [01](stations/01-efficiency.md)、[09](stations/09-ai.md) |

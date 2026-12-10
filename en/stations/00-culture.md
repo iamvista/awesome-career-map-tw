@@ -6,7 +6,7 @@
 
 **What this station answers**: The unspoken rules of the workplace, how colleagues get along and where energy drains away: understand the environment first, then decide where to put your effort.
 
-31 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+32 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,13 +26,14 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (24)
+## Articles and newsletters (25)
 
 - ⭐ [A "but" ruins an entire good sentence: My reading experience from "Colleagues who are good at communicating have secrets" and learn the invisible lessons that no one teaches in the workplace](https://www.vista.tw/en/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Learn the unspoken language rules of the workplace, starting with one fewer "but."
 - ⭐ [The most tiring thing is not the work you do, but the unfinished work replaying in your mind: "Perspective on the Workplace Iceberg" and four survival stances of burnout](https://www.vista.tw/en/blog/workplace-iceberg-stop-inner-drain?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Recognize the four survival postures behind workplace burnout, and stop replaying unfinished tasks in your head.
 - [BCG’s new research, a must-read for bosses and supervisors: Companies that are ahead of the curve in AI are changing the way they work.](https://www.vista.tw/en/blog/bcg-ai-front-runners-redesign-work?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): AI leaders change how work is done: decision rights, knowledge capture and evaluation criteria all have to change with it.
 - [Use AI to drive creativity to create an innovative workplace problem-solving blueprint for Generation Z](https://www.vista.tw/en/blog/second-answer-ai-creativity-gen-z?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): AI cheapens the standard answer; use second-answer thinking to create innovation that resonates with Gen Z.
 - [Reading experience of "Emotional Overwork": Leading people is more tiring than doing work. How to repair the emotional labor of supervisors](https://www.vista.tw/en/blog/emotionally-charged-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Managing people is more draining than doing the work; understand a manager's emotional labor and how to recover.
+- [Why Does Cross-Department Work Keep Stalling? Use AI to Find Information Gaps and Ownership Blanks](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/) (2026): Use AI to spot where information breaks down and where nobody owns the work across departments
 - [Reading experience of "You Just Look Hard": In the AI era, don't let fake efforts swallow up your energy](https://www.vista.tw/en/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Spot fake effort, stop pointless anxiety, and spend your energy where it really produces results.
 - [I read "Mindset to Win": In the pursuit of excellence, please build in a growth mindset](https://www.vista.tw/en/blog/i-read-mindset-to-win-in?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): Build in a growth mindset and treat setbacks as practice in pursuing excellence.
 - [The power of "not telling": Huang Tingjian's eternal silence brings inspiration to the AI era](https://www.vista.tw/en/blog/the-power-of-not-telling-huang?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): When everyone is speaking up, knowing when to stay silent is also a form of workplace expression.

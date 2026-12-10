@@ -44,11 +44,11 @@
 - ⭐ [むしろ負けた試合のことを知りたいのですが、「17勝1敗！」を読んでください。 「高勝率簡易強化法」の感想](https://www.vista.tw/ja/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：提案は交渉。相手の立場と利害を先に把握すれば、勝負の大半は口を開く前に決まる。
 - ⭐ [『Vistaの小さな声』EP.160 上司の対話革命：命令から気づきへ、コーチング力でチームに響かせる！feat. 侯安璐コーチ](https://www.youtube.com/watch?v=ofVuQRCbE8A)（ポッドキャスト・Vista Cheng、2025）：上司の対話を命令から傾聴、質問、導きへ変えれば、チームに響く。
 - [アイデア着地器](https://lab.vista.tw/m/grounding/)（ツール、2026）：七つのステップで、頭の中のアイデアを目標の明確な実行できる企画にまとめる。
+- [会議で結論が出ない？AI で議論を担当者と次の一手に変える](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：会議の終わりに AI で決定事項、担当者、期限を整理し、結論の出る会議にする
+- [仕事の指示がうまく伝わらない？AI であいまいな依頼を実行できるチェックリストに](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：あいまいな依頼を、目標、基準、期限がはっきりしたチェックリストに AI で分解する
+- [部門をまたぐ協力はなぜ止まるのか？AI で情報の断絶と責任の空白を見つける](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：部門間で情報が途切れる箇所と、誰も担当していない空白を AI で見つける
 - [AI によって回答が安価になる場合、本当に価値があるのは、質問が十分に正確であるかどうかです](https://www.vista.tw/ja/blog/precision-questioning-skills-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：答えが安くなるほど良い質問の価値が上がる。質問の力で会議や交渉の主導権を握る。
 - [Vista ニュースレター No.88：AI 議事録の錬金術](https://iamvista.substack.com/p/vista-no88ai)（2025）：AI を使った議事録の流れをつくり、毎回の会議で要点を押さえる。
-- [『Vistaの小さな声』EP.128 データ思考で突破する思考力をつくるには feat.『高勝算的本事』著者の劉奕酉](https://www.youtube.com/watch?v=wFTcyX3xwmU)（ポッドキャスト・Vista Cheng、2023）：直感だけに頼らず、データ思考で考え、伝え、問題を解決する。
-- [『Vistaの小さな声』EP.125 働く人必修の仕事のプレゼン講座 feat.『四張表搞定所有工作簡報』著者 林宜璟](https://www.youtube.com/watch?v=X39oeAk96nA)（ポッドキャスト・Vista Cheng、2023）：4枚の表で仕事のプレゼンを片づけ、成果を見てもらい、協力もスムーズにする。
-- [【大物講演 Live！ビジネスパーソンのための ChatGPT ライティング講座】鄭緯筌](https://www.youtube.com/watch?v=vaN4whcHs_Q)（講演・ChatGPT應用社群、2023）：ビジネスパーソン向けの ChatGPT ライティング講座。内容の質と効率を両立する。
 
 このステップのすべてのリソース：[ステップ 03｜コミュニケーション・プレゼン・ビジネス文書](../stations/03-communication.md)
 

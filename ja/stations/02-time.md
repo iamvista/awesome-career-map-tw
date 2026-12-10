@@ -6,7 +6,7 @@
 
 **このステップで答えること**：何を先にやり、何をやらないかを決め、エネルギーとリズムを整えて、自律をがまんではなく習慣にする。
 
-無料リソース 38 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 39 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（28）
+## 記事とニュースレター（29）
 
 - ⭐ [会社員の年次振り返りはどうやって書くの？ 自分の考えや欲しいものリストをただ書き留めるのではなく、自分の仕事と生活を一緒に見直し、達成可能な新年の抱負を立てましょう。](https://www.vista.tw/ja/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AAR、KPT、OKR で仕事と生活をまとめて振り返り、追いかけられる新年の目標を書く。
 - ⭐ [石を押す人が必ずしも罰せられるわけではありません: Jia Jiang の「Easy Self-Discipline」を読んで、自己規律についての私の見解を話してください](https://www.vista.tw/ja/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：続けられるかを決めるのは意志力ではなく、楽しさと仕組み、そしてひとつに絞った行動目標。
@@ -34,6 +34,7 @@
 - [「エネルギー複利」を読みました。電子商取引業者は複利の計算が最も得意ですが、計算するのは最後です。](https://www.vista.tw/ja/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：エネルギーを複利で増える資本として管理し、まず毎日のエネルギー収支を把握する。
 - [健康を減価償却資産として扱う：チェン・シャオウェイの「もうしがみつかないという知恵」はサンドイッチ世代に健康リスク管理の教訓を与える](https://www.vista.tw/ja/blog/health-as-depreciating-asset?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：35歳を過ぎたら健康を減価する資産とみなし、まず棚卸しをして、毎日少しずつ目減りを抑える。
 - [自己規律は禁欲ではなく、自由の増大です:「自由への自己規律」についてリウ・イーヨウの話を聞く](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：自律は苦行ではない。最小限の効果的な自律から始めて、より多くの自由を手に入れる。
+- [忙しすぎる仕事を改善するには？AI で削れる重複プロセスを見つける](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：AI で作業手順を棚卸しし、削れる重複プロセスを見つける
 - [「20% の高強度の仕事に集中する: 「やるべき仕事を選ぶ」ことを学び、最小限の時間で最大の結果を得る」 推奨序文: 完璧主義に別れを告げて、高濃度の労働者になろう](https://www.vista.tw/ja/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：仕事を選び、完璧主義をやめて、最小の時間で最大の成果を出す。
 - [「ちょっとゆっくり」の理念：速いと遅いの両方のリズムを追求する](https://www.vista.tw/ja/blog/slow-down-for-a-second-philosophy-1?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2025）：マルチタスクが当たり前のときこそ、意識して一秒遅くし、緩急のある仕事のリズムを取り戻す。
 - [Vista ニュースレター No.56：時間管理の新しい体験](https://iamvista.substack.com/p/vista-no56)（2024）：8ページの小冊子をめくり、FAST の効率的な仕事のルールを体験する。

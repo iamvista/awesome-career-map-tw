@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：會議、簡報、Email 與報告，把想法說清楚、寫清楚，讓對方一聽就懂、一看就能決定。
 
-共 59 項免費資源，另有 2 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 62 項免費資源，另有 2 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（40）
+## 文章與電子報（43）
 
 - ⭐ [我比較想知道輸掉的那一場：讀《17勝1敗！高勝率簡報強化術》有感](https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：提案是一場談判，先摸清立場與利害關係，勝負在開口前就決定大半
 - ⭐ [一個「但是」毀掉整段好話：《會溝通的同事有祕密》讀書心得，學會職場沒人教的隱形課程](https://www.vista.tw/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：職場沒人教的語言規則，從少說一個「但是」開始學
@@ -33,6 +33,9 @@
 - [Vista電子報 No.148：AI 做不出你要的東西，多半是需求沒講清楚](https://iamvista.substack.com/p/vista-no148ai)（2026）：用五段式說法把腦中畫面交給 AI，少走三個常見卡關
 - [說不清楚，多半不是口才問題：《有想法，卻說不到位？5 天學會精準表達》的 3 分鐘筆記術](https://www.vista.tw/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：說不清楚多半是想不清楚，用 3 分鐘筆記先整理再開口
 - [圖很美，卻沒人看懂重點：資訊圖表的三萬年演化，與內容工作者的三道檢查題](https://www.vista.tw/blog/infographic-not-just-charts?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：做圖表前先過三道檢查題，讓讀者一眼看懂重點
+- [會議沒有結論怎麼辦？用 AI 把討論變成負責人與下一步](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：散會前用 AI 整理出決策、負責人與期限，會議才有結論
+- [工作交辦總是說不清楚？用 AI 把模糊任務變成可執行清單](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：用 AI 把模糊的交辦拆成目標、標準與期限都清楚的清單
+- [跨部門合作為什麼總是卡住？用 AI 找出資訊斷點與責任空白](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：用 AI 找出跨部門合作的資訊斷點與沒人負責的空白
 - [精準數據敘事：讓報表開口賣錢，AI 時代最稀缺的商業翻譯力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：會拉數據不稀奇，能把報表說成商業故事的人才稀缺
 - [讀完《狄波諾的水平思考式對話法》，我重新理解了什麼叫會聊天](https://www.vista.tw/blog/debono-beautiful-mind-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：學會加法式同意與岔題的藝術，讓職場對話更有意思也更有收穫
 - [簡報不只是技術，更是一場傳播的修煉：參加福哥《簡報的技術》新書發表會有感](https://www.vista.tw/blog/presentation-technique-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：簡報是一場傳播的修煉，AI 時代上臺說服人的依然是你自己

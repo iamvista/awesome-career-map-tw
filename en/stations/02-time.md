@@ -6,7 +6,7 @@
 
 **What this station answers**: Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
 
-38 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+39 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (28)
+## Articles and newsletters (29)
 
 - ⭐ [How to write an annual review for office workers? Don’t just write down your thoughts and wish lists: review your work and life together and make achievable New Year’s resolutions](https://www.vista.tw/en/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Review work and life together with AAR, KPT and OKR, then write New Year goals you can actually track.
 - ⭐ [Pushing the Boulder Isn't Always a Punishment: Reading Jia Jiang's "Easy Discipline" and My Take on Self-Discipline](https://www.vista.tw/en/blog/easy-discipline-jia-jiang-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): What keeps you going is not willpower but enjoyment, systems and a single action goal.
@@ -34,6 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - [I read "Energy Compound Interest": E-commerce merchants are the best at calculating compound interest, but they are the last to calculate it.](https://www.vista.tw/en/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Manage energy as capital that compounds, starting with an honest account of your daily energy.
 - [Treat health as a depreciating asset: Chen Xiaowei’s “wisdom of no longer holding on” provides health risk management lessons to the sandwich generation](https://www.vista.tw/en/blog/health-as-depreciating-asset?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): After 35, treat your health as a depreciating asset: take stock, then slow the depreciation a little each day.
 - [Self-discipline is not asceticism, it is the multiplication of freedom: Listen to Liu Yiyou talk about "Self-Discipline to Freedom"](https://www.vista.tw/en/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Self-discipline is not self-punishment: start with the minimum effective discipline and gain more freedom.
+- [Too Busy at Work? Use AI to Find Repetitive Steps You Can Delete](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) (2026): Use AI to audit your work steps and find repetitive processes you can drop
 - ["Focus on 20% High-Intensity Work: Learn to "Pick Work to Do" and Get Maximum Results in the Minimum Time" Recommended Preface: Say goodbye to perfectionism and become a high-density worker](https://www.vista.tw/en/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): Learn to choose your work and let go of perfectionism to get the most out of the least time.
 - ["Slow down for a second" philosophy: pursue a rhythm that is both fast and slow](https://www.vista.tw/en/blog/slow-down-for-a-second-philosophy-1?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): When multitasking is the norm, deliberately slow down a second to regain a work rhythm with both speed and pause.
 - [Vista Newsletter No.56: A New Experience in Time Management](https://iamvista.substack.com/p/vista-no56) (2024): Flip through an eight-page mini book to try the FAST rules for efficient work.

@@ -4,9 +4,9 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-209 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+214 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（90）
+## 2026（94）
 
 | 記事 | ステップ |
 |---|---|
@@ -73,6 +73,10 @@
 | [自己規律は禁欲ではなく、自由の増大です:「自由への自己規律」についてリウ・イーヨウの話を聞く](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [02](stations/02-time.md) |
 | [クロードにメモを読んでもらいましょう: Anytype × MCP オフィスワーカーのための Second Brain 入門ガイド](https://www.vista.tw/ja/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [01](stations/01-efficiency.md)、[09](stations/09-ai.md) |
 | [Vista ニュースレター No.117：ChatGPT を複数の専門アシスタントに変える AI ペルソナ生成ツールをつくった](https://iamvista.substack.com/p/vista-no117-ai-10-ai) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
+| [会議で結論が出ない？AI で議論を担当者と次の一手に変える](https://ai.innovators.tw/articles/ai-meeting-action-plan/) | [03](stations/03-communication.md)、[01](stations/01-efficiency.md) |
+| [仕事の指示がうまく伝わらない？AI であいまいな依頼を実行できるチェックリストに](https://ai.innovators.tw/articles/ai-task-clarification-checklist/) | [03](stations/03-communication.md)、[06](stations/06-promotion.md) |
+| [部門をまたぐ協力はなぜ止まるのか？AI で情報の断絶と責任の空白を見つける](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/) | [03](stations/03-communication.md)、[00](stations/00-culture.md) |
+| [忙しすぎる仕事を改善するには？AI で削れる重複プロセスを見つける](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | ⭐ [AI を最大限に活用するための出発点は、ツールを選択することではなく、ワークフローを解体することです: AI エージェントとバイブ コーディングの初年度のあなたのために書かれました](https://www.vista.tw/ja/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [読書会主催者の視点で読む「ハオ・フイ・リーディング」：読んだ本を生活の一部に変える](https://www.vista.tw/ja/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [01](stations/01-efficiency.md)、[08](stations/08-career.md) |
 | [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [03](stations/03-communication.md)、[04](stations/04-managing-up.md) |
@@ -274,3 +278,9 @@
 | 記事 | ステップ |
 |---|---|
 | [「まず聞いてください、なぜですか？」 》：リーダーへの第一歩](https://www.vista.tw/ja/blog/first-ask-why-the-first?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [06](stations/06-promotion.md) |
+
+## 年不明（1）
+
+| 記事 | ステップ |
+|---|---|
+| [AI 仕事効率化完全ガイド：職場で使える 23 の実践法とプロンプト](https://ai.innovators.tw/ai-work-efficiency-guide/) | [01](stations/01-efficiency.md)、[09](stations/09-ai.md) |

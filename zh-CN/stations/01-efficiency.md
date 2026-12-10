@@ -4,7 +4,7 @@
 
 **这一站回答什么**：把重复的事变成流程、把资讯整理成找得到的系统，同样的时间做出更好的成果。
 
-共 81 项免费资源。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 86 项免费资源，另有 2 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（47）
+## 文章与电子报（50）
 
 - ⭐ [做完了，不等于做好了：上班族、学生与接案者都用得上的三个工作习惯](https://www.vista.tw/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：开工先问清楚、做到一半主动回报、交件附摘要，让成果被主管认可
 - ⭐ [Vista电子报 No.166：做完了，不等于做好了](https://iamvista.substack.com/p/vista-no166)（2026）：开工先问三个问题、中途回报、交件附摘要，附三份范本
@@ -43,6 +43,8 @@
 - [你会、但每次都得重讲的那件事，值得写成一张卡：把拿手绝活变成 AI 的说明书](https://www.vista.tw/blog/turn-your-skill-into-a-recipe-card?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：把只存在脑中的拿手本事写成一张卡，才交得出去给新人或 AI
 - [让 Claude 读懂你的笔记：写给上班族的 Anytype × MCP 第二大脑入门指南](https://www.vista.tw/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：零基础把 Claude 串上笔记软体，让第二大脑回应你的工作提问
 - [Vista电子报 No.117：我做了一个 AI 人格产生器，帮你把 ChatGPT 变成多位专业助理](https://iamvista.substack.com/p/vista-no117-ai-10-ai)（2026）：四步骤把 ChatGPT 调教成多位专业助理，一个人活成一支团队
+- [会议没有结论怎么办？用 AI 把讨论变成负责人与下一步](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：散会前用 AI 整理出决策、负责人与期限，会议才有结论
+- [工作太忙怎么改善？用 AI 找出可以删除的重复流程](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：用 AI 盘点工作步骤，找出可以删掉的重复流程
 - [从读书会主持人视角读《郝会读书》：把读过的书，变成自己人生的一部分](https://www.vista.tw/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：用四一读书法把书的故事接上自己的故事，读过的知识才留得下来
 - [别再只收藏 AI 工具：四步骤设计工作流，搭上第二波 AI 红利](https://www.vista.tw/blog/stop-collecting-design-ai-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：别再收藏 AI 工具，用一张 A4 纸四个步骤设计自己的工作流
 - [《你只是看起来很努力》读书心得：AI 时代，别让假努力吞噬你的能量](https://www.vista.tw/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：辨识假努力、停止无谓焦虑，把力气花在真正有产出的地方
@@ -73,6 +75,7 @@
 - [《搞定！》推荐序：「搞定」所有事，「搞定」幸福](https://www.vista.tw/blog/done-recommended-sequence-get-everything-done?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2018）：用搞定工作法清空脑袋，把注意力留给真正的要事
 - [我看《拆解问题的技术：让工作、学习、人生难事变简单的30张思考图表》：现代人必备的职场生存术](https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2018）：用思考图表拆解问题，让工作上的难事变简单
 - [《Deep Work 深度工作力》推荐序：自我精进，为每一个今天加油](https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2017）：杜绝浅薄工作，用深度工作力每天精进自己
+- [AI 工作效率完全指南：23 个职场实作方法与提示词](https://ai.innovators.tw/ai-work-efficiency-guide/)：23 个职场实作方法与提示词，用 AI 改善会议、交办与日常流程
 
 ## 影片、访谈与 Podcast（24）
 
@@ -107,7 +110,7 @@
 - [Claude Code × Anytype：打造职场第二大脑](https://slides.vista.tw/claude-code-anytype/)（简报，2026）：把笔记软体升级成会回答、会动手的职场知识系统
 - [创意有方法：用 AI 跑完创意五步](https://slides.vista.tw/creative-method-talk/)（简报，2026）：自认没创意的上班族，也能用 AI 跑完创意五个步骤
 
-## 免费工具、手册与课程（7）
+## 免费工具、手册与课程（9）
 
 - ⭐ [这事该不该交出去](https://lab.vista.tw/m/handoff/)（工具，2026）：用八个讯号判断工作该自己做或交办，顺手产出一份交办说明书
 - ⭐ [超越工具：建立持久的时间管理习惯（线上迷你课）](https://share.minicoursegenerator.com/-638741370857962175)（课程）：五章十九课，从自我认知、优先顺序到日常习惯，练出撑得住的时间管理
@@ -116,6 +119,15 @@
 - [盲点巡查器](https://lab.vista.tw/blindspot/)（工具，2026）：交办 AI 前先补齐受众、格式、底线与限制，少改十遍
 - [输出笔记器](https://lab.vista.tw/m/output-note/)（工具，2026）：读完书把精华浓缩成短句，每条接上一个具体的工作行动
 - [AI 人格产生器](https://lab.vista.tw/persona/)（工具，2026）：十分钟做出多个 AI 分身设定，让 ChatGPT 与 Claude 各司其职
+- [AI 任务分派站](https://ai.innovators.tw/tools/ai-task-dispatcher/)（工具）：依手上的工作任务，挑出适合的 AI 工具与提示词
+- [关键成因探勘器](https://ai.innovators.tw/tools/cause-explorer/)（工具）：一步步拆解工作问题，找出最值得优先处理的关键成因
+
+## 付费延伸：职场手册、书与课程（2）
+
+以下是需要付费的职场手册、书与课程，列出来方便想深入的读者找到，所有作者（包括维护者）规则相同。全部清单见[付费延伸](../PRODUCTS.md)。
+
+- [灵感制造机](https://www.books.com.tw/products/0010822478)（书）｜创新先生 陈建铭：发明家整理的创意发想方法，学会有系统地产生点子
+- [创新先生疯狂创造力：创造力思维与发想流程](https://hahow.in/cr/idea-0706)（课程）｜创新先生 陈建铭：线上课程，学创造力思维与一套完整的发想流程
 
 ---
 

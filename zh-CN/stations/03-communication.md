@@ -4,7 +4,7 @@
 
 **这一站回答什么**：会议、简报、Email 与报告，把想法说清楚、写清楚，让对方一听就懂、一看就能决定。
 
-共 59 项免费资源，另有 2 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 62 项免费资源，另有 2 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（40）
+## 文章与电子报（43）
 
 - ⭐ [我比较想知道输掉的那一场：读《17胜1败！高胜率简报强化术》有感](https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：提案是一场谈判，先摸清立场与利害关系，胜负在开口前就决定大半
 - ⭐ [一个「但是」毁掉整段好话：《会沟通的同事有秘密》读书心得，学会职场没人教的隐形课程](https://www.vista.tw/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：职场没人教的语言规则，从少说一个「但是」开始学
@@ -33,6 +33,9 @@
 - [Vista电子报 No.148：AI 做不出你要的东西，多半是需求没讲清楚](https://iamvista.substack.com/p/vista-no148ai)（2026）：用五段式说法把脑中画面交给 AI，少走三个常见卡关
 - [说不清楚，多半不是口才问题：《有想法，却说不到位？5 天学会精准表达》的 3 分钟笔记术](https://www.vista.tw/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：说不清楚多半是想不清楚，用 3 分钟笔记先整理再开口
 - [图很美，却没人看懂重点：资讯图表的三万年演化，与内容工作者的三道检查题](https://www.vista.tw/blog/infographic-not-just-charts?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：做图表前先过三道检查题，让读者一眼看懂重点
+- [会议没有结论怎么办？用 AI 把讨论变成负责人与下一步](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：散会前用 AI 整理出决策、负责人与期限，会议才有结论
+- [工作交办总是说不清楚？用 AI 把模糊任务变成可执行清单](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：用 AI 把模糊的交办拆成目标、标准与期限都清楚的清单
+- [跨部门合作为什么总是卡住？用 AI 找出资讯断点与责任空白](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：用 AI 找出跨部门合作的资讯断点与没人负责的空白
 - [精准数据叙事：让报表开口卖钱，AI 时代最稀缺的商业翻译力](https://www.vista.tw/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：会拉数据不稀奇，能把报表说成商业故事的人才稀缺
 - [读完《狄波诺的水平思考式对话法》，我重新理解了什么叫会聊天](https://www.vista.tw/blog/debono-beautiful-mind-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：学会加法式同意与岔题的艺术，让职场对话更有意思也更有收获
 - [简报不只是技术，更是一场传播的修炼：参加福哥《简报的技术》新书发表会有感](https://www.vista.tw/blog/presentation-technique-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：简报是一场传播的修炼，AI 时代上台说服人的依然是你自己

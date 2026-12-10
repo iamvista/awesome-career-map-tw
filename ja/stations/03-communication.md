@@ -6,7 +6,7 @@
 
 **このステップで答えること**：会議、プレゼン、メール、報告書。考えをはっきり話し、はっきり書いて、相手がすぐ理解し、ひと目で判断できるようにする。
 
-無料リソース 59 件。ほかにキャリア手冊と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 62 件。ほかにキャリア手冊と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（40）
+## 記事とニュースレター（43）
 
 - ⭐ [むしろ負けた試合のことを知りたいのですが、「17勝1敗！」を読んでください。 「高勝率簡易強化法」の感想](https://www.vista.tw/ja/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：提案は交渉。相手の立場と利害を先に把握すれば、勝負の大半は口を開く前に決まる。
 - ⭐ [「でも」は良い文章全体を台無しにする：「コミュニケーションの上手な同僚には秘密がある」からの私の読書体験、職場では誰も教えてくれない目に見えない教訓を学ぶ](https://www.vista.tw/ja/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：誰も教えてくれない職場の言葉のルールは、「でも」を一つ減らすところから学ぶ。
@@ -35,6 +35,9 @@
 - [Vista ニュースレター No.148：AI が思いどおりのものを作れないのは、たいてい要望がはっきりしていないから](https://iamvista.substack.com/p/vista-no148ai)（2026）：五段構成の伝え方で頭の中のイメージを AI に渡し、よくある三つのつまずきを避ける。
 - [はっきりとは言えないし、おそらく雄弁さの問題ではない 「アイデアはあるけどうまく表現できない？『5日で正確な表現が身につく』3分間メモ術」](https://www.vista.tw/ja/blog/precise-expression-3-minute-note-taking?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：うまく話せないのは、たいてい考えが整理できていないから。3分間ノートで整理してから話す。
 - [写真は美しいですが、誰もその要点を理解していません: インフォグラフィックの 3 万年にわたる進化とコンテンツ ワーカーのための 3 つのチェック質問](https://www.vista.tw/ja/blog/infographic-not-just-charts?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：グラフを作る前に三つの確認質問を通し、読み手が一目で要点をつかめるようにする。
+- [会議で結論が出ない？AI で議論を担当者と次の一手に変える](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：会議の終わりに AI で決定事項、担当者、期限を整理し、結論の出る会議にする
+- [仕事の指示がうまく伝わらない？AI であいまいな依頼を実行できるチェックリストに](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：あいまいな依頼を、目標、基準、期限がはっきりしたチェックリストに AI で分解する
+- [部門をまたぐ協力はなぜ止まるのか？AI で情報の断絶と責任の空白を見つける](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：部門間で情報が途切れる箇所と、誰も担当していない空白を AI で見つける
 - [正確なデータの物語: レポートをお金で売る、AI 時代で最も不足しているビジネス翻訳力](https://www.vista.tw/ja/blog/precise-data-storytelling-monetize-reports?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：データを引ける人は珍しくない。レポートをビジネスの物語として語れる人が希少。
 - [『ディ・ボノの水平思考対話法』を読んで、雑談ができるということの意味を改めて理解しました。](https://www.vista.tw/ja/blog/debono-beautiful-mind-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：足し算の同意と脱線の技術を身につけ、職場の会話をもっと面白く、実りあるものにする。
 - [プレゼンテーションは単なる技術ではなく、コミュニケーションの実践でもあります。傅格氏の新刊『プレゼンテーションの技術』の出版に参加して感じたこと](https://www.vista.tw/ja/blog/presentation-technique-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：プレゼンはコミュニケーションの修練。AI 時代でも、壇上で人を説得するのはあなた自身。

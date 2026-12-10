@@ -17,9 +17,16 @@ Career toolkits, books and courses that cost money. The map is built around free
 | [Salary Negotiation and Offer Evaluation Toolkit](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA?utm_source=github&utm_medium=career-map&utm_campaign=en) (Career toolkit, 2026) | Vista Cheng | [08](stations/08-career.md), [07](stations/07-job-search.md) | Convert every offer into total annual after-tax compensation, then negotiate and decide with evidence. |
 | [Year-End Review Self-Evaluation and Meeting Toolkit](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD?utm_source=github&utm_medium=career-map&utm_campaign=en) (Career toolkit, 2026) | Vista Cheng | [05](stations/05-review.md), [04](stations/04-managing-up.md) | Turn a year of results into a self-evaluation your manager can speak to, and know how to argue for your rating in the review meeting. |
 
-## Courses (2)
+## Books (1)
+
+| Title | Author | Station | In one line |
+|---|---|---|---|
+| [靈感製造機](https://www.books.com.tw/products/0010822478) (Book) | Arron Chen (Mr. Innovation) | [01](stations/01-efficiency.md) | An inventor's methods for generating ideas systematically |
+
+## Courses (3)
 
 | Title | Author | Station | In one line |
 |---|---|---|---|
 | ["Vista's Workplace Writing" Course Highlights Deck](https://course.vista.tw/courses/biz-writing) (Course) | Vista Cheng | [03](stations/03-communication.md), [04](stations/04-managing-up.md) | 66 slides on workplace writing: reports, business emails and proposals. |
 | [AI Copywriting Course: Essential AI Writing Strategy for Professionals (ETtoday)](https://etstar.ettoday.net/courses/k3) (Course) | Vista Cheng | [09](stations/09-ai.md), [03](stations/03-communication.md) | Nineteen units on writing workplace copy with ChatGPT and mastering an AI writing strategy. |
+| [Mr. Innovation's Crazy Creativity: Creative Thinking and the Ideation Process](https://hahow.in/cr/idea-0706) (Course) | Arron Chen (Mr. Innovation) | [01](stations/01-efficiency.md) | An online course on creative thinking and a complete ideation process |

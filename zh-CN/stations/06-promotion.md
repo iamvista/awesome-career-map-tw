@@ -4,7 +4,7 @@
 
 **这一站回答什么**：从做好自己的事到带人做事：升迁前要补的能力、新手主管的带人方法与教练式对话。
 
-共 29 项免费资源，另有 1 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 30 项免费资源，另有 1 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（20）
+## 文章与电子报（21）
 
 - ⭐ [上班族的四道关卡，从投履历、面试、谈薪到升迁](https://www.vista.tw/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：一张经历素材表打通履历、面试、谈薪与升迁，把做过的事变成证据
 - ⭐ [Vista电子报 No.156：上班族的四道关卡，从投履历、面试、谈薪到升迁](https://iamvista.substack.com/p/vista-no156)（2026）：一张经历素材表用四次，打通履历、面试、谈薪与升迁
@@ -39,6 +39,7 @@
 - [品味 × 判断力：AI 时代职场人士拒绝沦为机器代工的两把武器](https://www.vista.tw/blog/taste-judgment-ai-era-workplace?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 把及格线垫高，品味与判断力是不被机器取代的两把武器
 - [Vista电子报 No.130：企业导入 AI 最贵的死法，是买了没人用](https://iamvista.substack.com/p/vista-no130-ai)（2026）：主管带团队导入 AI，目标该看采用率，附四个检查问题
 - [Vista电子报 No.120：上班族没空、没料、怕曝光，还能打造个人品牌吗？](https://iamvista.substack.com/p/vista-no120)（2026）：上班族经营个人品牌三步骤：先窄、公开做支线、让 AI 当放大器
+- [工作交办总是说不清楚？用 AI 把模糊任务变成可执行清单](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：用 AI 把模糊的交办拆成目标、标准与期限都清楚的清单
 - [善用 AI Agent 数位分身，从中高阶主管升级为 Agent 总司令](https://www.vista.tw/blog/ai-agent-digital-twin-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：中高阶主管重构工作流，让 AI Agent 数位分身替你分担执行
 - [Vista电子报 No.103：从霍诺德的极限攀登，学会职涯的阶梯思维](https://iamvista.substack.com/p/vista-no103)（2026）：从极限攀登看天赋、风险管理与专注力，建立职涯阶梯思维
 - [陈宗贤的经营方法论：从数据决策到团队管理的全方位策略](https://www.vista.tw/blog/chen-zongxians-business-methodology-a-comprehensive?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2025）：从数据决策、团队管理到绩效评估，学一套主管用得上的经营方法

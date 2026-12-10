@@ -42,11 +42,11 @@
 - ⭐ [我比较想知道输掉的那一场：读《17胜1败！高胜率简报强化术》有感](https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：提案是一场谈判，先摸清立场与利害关系，胜负在开口前就决定大半
 - ⭐ [《Vista的小声音》EP.160 主管的对话革命：从命令到启发，教练力让团队更有感！feat. 侯安璐教练](https://www.youtube.com/watch?v=ofVuQRCbE8A)（Podcast・Vista Cheng，2025）：主管对话从命令改成倾听、提问与引导，团队才会有感
 - [想法落地器](https://lab.vista.tw/m/grounding/)（工具，2026）：七个步骤把脑中的想法写成目标清楚、可执行的企画
+- [会议没有结论怎么办？用 AI 把讨论变成负责人与下一步](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：散会前用 AI 整理出决策、负责人与期限，会议才有结论
+- [工作交办总是说不清楚？用 AI 把模糊任务变成可执行清单](https://ai.innovators.tw/articles/ai-task-clarification-checklist/)（2026）：用 AI 把模糊的交办拆成目标、标准与期限都清楚的清单
+- [跨部门合作为什么总是卡住？用 AI 找出资讯断点与责任空白](https://ai.innovators.tw/articles/ai-cross-functional-collaboration/)（2026）：用 AI 找出跨部门合作的资讯断点与没人负责的空白
 - [当 AI 把答案变便宜，真正值钱的是你问得够不够精准](https://www.vista.tw/blog/precision-questioning-skills-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：答案变便宜后好问题更值钱，用提问在会议与谈判中取得主导权
 - [Vista电子报 No.88：AI 会议记录炼金术](https://iamvista.substack.com/p/vista-no88ai)（2025）：建立 AI 辅助的会议记录流程，让每次开会都抓得到重点
-- [《Vista的小声音》 EP.128 如何用数据思维打造破局思考力 feat. 《高胜算的本事》作者刘奕酉](https://www.youtube.com/watch?v=wFTcyX3xwmU)（Podcast・Vista Cheng，2023）：用数据思维思考、表达与解决问题，不再只靠直觉
-- [《Vista的小声音》 EP.125 职场人士必学的工作简报课 feat. 《四张表搞定所有工作简报》作者林宜璟](https://www.youtube.com/watch?v=X39oeAk96nA)（Podcast・Vista Cheng，2023）：四张表搞定工作简报，让成果被看见、合作更顺利
-- [【大咖开讲Live！给企业人士的ChatGPT写作课】郑纬筌](https://www.youtube.com/watch?v=vaN4whcHs_Q)（讲座・ChatGPT应用社群，2023）：给企业人士的 ChatGPT 写作课，兼顾内容品质与效率
 
 看这一站的全部资源：[第 03 站｜沟通、简报与职场写作](../stations/03-communication.md)
 

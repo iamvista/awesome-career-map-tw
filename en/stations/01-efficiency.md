@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 
-81 free resources. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+86 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (47)
+## Articles and newsletters (50)
 
 - ⭐ [Just because you’ve done it doesn’t mean it’s done well: three work habits that can be used by office workers, students and case recipients](https://www.vista.tw/en/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Clarify the brief before you start, report back halfway and attach a summary when you deliver, so your manager recognizes the work.
 - ⭐ [Vista Newsletter No.166: Done Is Not the Same as Done Well](https://iamvista.substack.com/p/vista-no166) (2026): Ask three questions before starting, report halfway and attach a summary on delivery, with three templates.
@@ -45,6 +45,8 @@ The maintainer's suggested order. Skip around as you need.
 - [That thing you know but have to repeat every time deserves to be written down as a card: Instructions for turning your special skills into AI](https://www.vista.tw/en/blog/turn-your-skill-into-a-recipe-card?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Write the know-how that lives only in your head onto a card, so you can hand it to a newcomer or to AI.
 - [Let Claude read your notes: Anytype × MCP Second Brain Getting Started Guide for Office Workers](https://www.vista.tw/en/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Connect Claude to your notes app from scratch so your second brain can answer work questions.
 - [Vista Newsletter No.117: I Built an AI Persona Generator to Turn ChatGPT into a Team of Expert Assistants](https://iamvista.substack.com/p/vista-no117-ai-10-ai) (2026): Four steps to train ChatGPT into several expert assistants, so one person works like a team.
+- [Meetings That Never Reach a Conclusion? Use AI to Turn Discussion into Owners and Next Steps](https://ai.innovators.tw/articles/ai-meeting-action-plan/) (2026): Before the meeting ends, use AI to pull out decisions, owners and deadlines so it actually concludes
+- [Too Busy at Work? Use AI to Find Repetitive Steps You Can Delete](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) (2026): Use AI to audit your work steps and find repetitive processes you can drop
 - [Read "Hao Hui Reading" from the perspective of the book club host: Turn the books you have read into a part of your life](https://www.vista.tw/en/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Use the 4-1 reading method to connect a book's story with your own so the knowledge actually sticks.
 - [Don’t just collect AI tools anymore: Four-step design workflow to take advantage of the second wave of AI dividends](https://www.vista.tw/en/blog/stop-collecting-design-ai-workflow?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Stop collecting AI tools; design your own workflow in four steps on one sheet of A4 paper.
 - [Reading experience of "You Just Look Hard": In the AI era, don't let fake efforts swallow up your energy](https://www.vista.tw/en/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Spot fake effort, stop pointless anxiety, and spend your energy where it really produces results.
@@ -75,6 +77,7 @@ The maintainer's suggested order. Skip around as you need.
 - ["Done!" 》Recommended sequence: "Get everything done", "Get" happiness](https://www.vista.tw/en/blog/done-recommended-sequence-get-everything-done?utm_source=github&utm_medium=career-map&utm_campaign=en) (2018): Use Getting Things Done to clear your head and save your attention for what truly matters.
 - [I read "Techniques for Dismantling Problems: 30 Thinking Charts to Make Difficult Things in Work, Study, and Life Simple": A must-have workplace survival technique for modern people](https://www.vista.tw/en/blog/i-read-techniques-for-dismantling-problems?utm_source=github&utm_medium=career-map&utm_campaign=en) (2018): Break problems down with thinking diagrams to make hard work problems simple.
 - [Recommended sequence for "Deep Work": Self-improvement and cheer for every day](https://www.vista.tw/en/blog/recommended-sequence-of-deep-work-deep-work-self-improvement?utm_source=github&utm_medium=career-map&utm_campaign=en) (2017): Cut out shallow work and use the power of deep work to improve yourself every day.
+- [The Complete Guide to AI Work Efficiency: 23 Workplace Methods and Prompts](https://ai.innovators.tw/ai-work-efficiency-guide/): 23 workplace methods and prompts for using AI to improve meetings, delegation and daily workflows
 
 ## Videos, interviews and podcasts (24)
 
@@ -109,7 +112,7 @@ The maintainer's suggested order. Skip around as you need.
 - [Claude Code × Anytype: Building a Second Brain for Work](https://slides.vista.tw/claude-code-anytype/) (Slides, 2026): Upgrade your note-taking app into a workplace knowledge system that answers questions and takes action.
 - [Creativity Has a Method: Running the Five Creative Steps with AI](https://slides.vista.tw/creative-method-talk/) (Slides, 2026): Even office workers who think they lack creativity can run all five creative steps with AI.
 
-## Free tools, guides and courses (7)
+## Free tools, guides and courses (9)
 
 - ⭐ [Should You Hand This Off?](https://lab.vista.tw/m/handoff/) (Tool, 2026): Use eight signals to decide whether to do a task yourself or delegate it, and get a delegation brief along the way.
 - ⭐ [Beyond Tools: Building Time Management Habits That Last (Online Mini Course)](https://share.minicoursegenerator.com/-638741370857962175) (Course): Five chapters, 19 lessons, from self-awareness and priorities to daily habits that keep your time management on track
@@ -118,6 +121,15 @@ The maintainer's suggested order. Skip around as you need.
 - [Blind Spot Checker](https://lab.vista.tw/blindspot/) (Tool, 2026): Before delegating to AI, fill in audience, format, bottom lines and constraints so you revise ten times less.
 - [Output Note Maker](https://lab.vista.tw/m/output-note/) (Tool, 2026): Distill a book into short lines after reading, and connect each one to a concrete work action.
 - [AI Persona Generator](https://lab.vista.tw/persona/) (Tool, 2026): Create several AI persona settings in ten minutes so ChatGPT and Claude each play their own role.
+- [AI Task Dispatcher](https://ai.innovators.tw/tools/ai-task-dispatcher/) (Tool): Pick the right AI tool and prompt for the task in front of you
+- [Root Cause Explorer](https://ai.innovators.tw/tools/cause-explorer/) (Tool): Break a work problem down step by step to find the key cause worth tackling first
+
+## Paid extras: career toolkits, books and courses (2)
+
+These toolkits, books and courses cost money. They are listed for readers who want to go deeper, under the same rule for every author, including the maintainer. Full list: [Paid extras](../PRODUCTS.md).
+
+- [靈感製造機](https://www.books.com.tw/products/0010822478) (Book)｜Arron Chen (Mr. Innovation): An inventor's methods for generating ideas systematically
+- [Mr. Innovation's Crazy Creativity: Creative Thinking and the Ideation Process](https://hahow.in/cr/idea-0706) (Course)｜Arron Chen (Mr. Innovation): An online course on creative thinking and a complete ideation process
 
 ---
 

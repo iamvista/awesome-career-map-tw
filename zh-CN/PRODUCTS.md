@@ -15,9 +15,16 @@
 | [谈薪与 offer 评估包](https://go.vista.tw/product/aqPiaLRcPQXNKkDFvyUA?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（职场手册，2026） | Vista Cheng（郑纬筌） | [08](stations/08-career.md)、[07](stations/07-job-search.md) | 把每份 offer 换算成税后年度总报酬，带着依据谈薪与做决定 |
 | [年终考核自评与面谈包](https://go.vista.tw/product/d3UdSPjYh1rXYq3k7jWD?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（职场手册，2026） | Vista Cheng（郑纬筌） | [05](stations/05-review.md)、[04](stations/04-managing-up.md) | 盘点全年成果写成主管说得出口的自评，面谈时知道怎么争取考绩 |
 
-## 课程（2）
+## 书（1）
+
+| 名称 | 作者 | 站别 | 一句话 |
+|---|---|---|---|
+| [灵感制造机](https://www.books.com.tw/products/0010822478)（书） | 创新先生 陈建铭 | [01](stations/01-efficiency.md) | 发明家整理的创意发想方法，学会有系统地产生点子 |
+
+## 课程（3）
 
 | 名称 | 作者 | 站别 | 一句话 |
 |---|---|---|---|
 | [「Vista的职场写作力」课程精华简报](https://course.vista.tw/courses/biz-writing)（课程） | Vista Cheng（郑纬筌） | [03](stations/03-communication.md)、[04](stations/04-managing-up.md) | 66 页职场写作简报，学会写报告、商务邮件与提案企画 |
 | [AI文案写作课：职场人士的AI写作策略必修课](https://etstar.ettoday.net/courses/k3)（课程） | Vista Cheng（郑纬筌） | [09](stations/09-ai.md)、[03](stations/03-communication.md) | 十九个单元学会用 ChatGPT 写职场文案，掌握 AI 写作策略 |
+| [创新先生疯狂创造力：创造力思维与发想流程](https://hahow.in/cr/idea-0706)（课程） | 创新先生 陈建铭 | [01](stations/01-efficiency.md) | 线上课程，学创造力思维与一套完整的发想流程 |

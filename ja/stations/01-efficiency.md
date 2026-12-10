@@ -6,7 +6,7 @@
 
 **このステップで答えること**：繰り返す作業を手順にし、情報を探せる仕組みに整理して、同じ時間でよりよい成果を出す。
 
-無料リソース 81 件。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 86 件。ほかにキャリア手冊と講座 2 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（47）
+## 記事とニュースレター（50）
 
 - ⭐ [やったからといって、うまくいったとは限らない：会社員、学生、事件受信者が実践できる3つの仕事習慣](https://www.vista.tw/ja/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：着手前に確認し、途中で自分から報告し、納品時に要約を添える。成果を上司に認めてもらうための習慣。
 - ⭐ [Vista ニュースレター No.166：終わったことは、うまくできたことではない](https://iamvista.substack.com/p/vista-no166)（2026）：着手前に3つの質問、途中で報告、納品時に要約。3つのテンプレート付き。
@@ -45,6 +45,8 @@
 - [知っているけど毎回繰り返さないといけないことをカードに書き出す：あなたの特技をAI化するための手順](https://www.vista.tw/ja/blog/turn-your-skill-into-a-recipe-card?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：頭の中にしかない得意技を一枚のカードに書き出せば、新人にも AI にも渡せる。
 - [クロードにメモを読んでもらいましょう: Anytype × MCP オフィスワーカーのための Second Brain 入門ガイド](https://www.vista.tw/ja/blog/claude-read-your-notes-anytype-mcp-guide?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：ゼロから Claude をノートアプリにつなぎ、第二の脳が仕事の質問に答えるようにする。
 - [Vista ニュースレター No.117：ChatGPT を複数の専門アシスタントに変える AI ペルソナ生成ツールをつくった](https://iamvista.substack.com/p/vista-no117-ai-10-ai)（2026）：4ステップで ChatGPT を複数の専門アシスタントに育て、一人でチームのように働く。
+- [会議で結論が出ない？AI で議論を担当者と次の一手に変える](https://ai.innovators.tw/articles/ai-meeting-action-plan/)（2026）：会議の終わりに AI で決定事項、担当者、期限を整理し、結論の出る会議にする
+- [忙しすぎる仕事を改善するには？AI で削れる重複プロセスを見つける](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/)（2026）：AI で作業手順を棚卸しし、削れる重複プロセスを見つける
 - [読書会主催者の視点で読む「ハオ・フイ・リーディング」：読んだ本を生活の一部に変える](https://www.vista.tw/ja/blog/hao-reading-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：「四一読書法」で本の物語を自分の物語につなげれば、読んだ知識が残る。
 - [もう AI ツールを集めるだけではない: AI の配当の第 2 波を活用するための 4 ステップの設計ワークフロー](https://www.vista.tw/ja/blog/stop-collecting-design-ai-workflow?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI ツールを集めるのはやめて、A4 用紙1枚と4つのステップで自分のワークフローを設計する。
 - [『You Just Look Hard』の読書体験記：AI時代、偽りの努力にエネルギーを飲み込まれないように](https://www.vista.tw/ja/blog/you-just-look-hardworking-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：見せかけの努力を見抜き、無駄な不安をやめて、本当に成果が出るところに力を使う。
@@ -75,6 +77,7 @@
 - ["終わり！" 》おすすめの順序：「すべてをやり遂げる」、幸せを「手に入れる」](https://www.vista.tw/ja/blog/done-recommended-sequence-get-everything-done?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2018）：GTD で頭の中を空にし、注意力を本当に重要なことのために残す。
 - [現代人必携の職場サバイバル術『問題解体の技術 仕事・勉強・生活の難しいことをシンプルにする30の思考チャート』を読んだ](https://www.vista.tw/ja/blog/i-read-techniques-for-dismantling-problems?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2018）：思考の図表で問題を分解し、仕事の難題をシンプルにする。
 - [「Deep Work」の推奨シーケンス: 自己改善と毎日の応援](https://www.vista.tw/ja/blog/recommended-sequence-of-deep-work-deep-work-self-improvement?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2017）：浅い仕事を断ち、ディープワークの力で毎日自分を磨く。
+- [AI 仕事効率化完全ガイド：職場で使える 23 の実践法とプロンプト](https://ai.innovators.tw/ai-work-efficiency-guide/)：会議、仕事の割り振り、日々の業務フローを AI で改善する 23 の実践法とプロンプト
 
 ## 動画・インタビュー・ポッドキャスト（24）
 
@@ -109,7 +112,7 @@
 - [Claude Code × Anytype：仕事のための第二の脳をつくる](https://slides.vista.tw/claude-code-anytype/)（スライド、2026）：ノートアプリを、質問に答えて手も動かす職場のナレッジシステムに格上げする。
 - [創造性には方法がある：AI で創造の5ステップを回す](https://slides.vista.tw/creative-method-talk/)（スライド、2026）：自分には創造性がないと思う会社員でも、AI で創造の5つのステップを最後まで回せる。
 
-## 無料ツール・ガイド・講座（7）
+## 無料ツール・ガイド・講座（9）
 
 - ⭐ [この仕事は手放すべきか](https://lab.vista.tw/m/handoff/)（ツール、2026）：八つのサインで仕事を自分でやるか任せるかを判断し、ついでに業務委任の説明書もできあがる。
 - ⭐ [ツールを超えて：続く時間管理の習慣をつくる（オンラインミニ講座）](https://share.minicoursegenerator.com/-638741370857962175)（講座）：5章19レッスン。自己理解と優先順位から日々の習慣まで、続けられる時間管理を身につける
@@ -118,6 +121,15 @@
 - [盲点チェッカー](https://lab.vista.tw/blindspot/)（ツール、2026）：AI に任せる前に、読み手、形式、譲れない線、制約を補っておけば、直しが十回減る。
 - [アウトプットノートメーカー](https://lab.vista.tw/m/output-note/)（ツール、2026）：読み終えた本の要点を短い文に凝縮し、一つずつ具体的な仕事の行動につなげる。
 - [AI ペルソナジェネレーター](https://lab.vista.tw/persona/)（ツール、2026）：10 分で複数の AI 分身の設定をつくり、ChatGPT と Claude にそれぞれの役割を担わせる。
+- [AI タスク振り分けステーション](https://ai.innovators.tw/tools/ai-task-dispatcher/)（ツール）：目の前の仕事に合う AI ツールとプロンプトを選ぶ
+- [根本原因探査ツール](https://ai.innovators.tw/tools/cause-explorer/)（ツール）：仕事の問題を一歩ずつ分解し、最優先で取り組むべき原因を見つける
+
+## 有料で深める：キャリア手冊・書籍・講座（2）
+
+以下は有料のキャリア手冊、書籍、講座です。さらに深めたい読者のために掲載しており、メンテナーを含むすべての著者に同じルールを適用しています。一覧は[有料で深める](../PRODUCTS.md)へ。
+
+- [靈感製造機](https://www.books.com.tw/products/0010822478)（書籍）｜陳建銘（創新先生）：発明家による、体系的にアイデアを生み出す方法
+- [創新先生のクレイジー創造力：創造的思考と発想プロセス](https://hahow.in/cr/idea-0706)（講座）｜陳建銘（創新先生）：創造的思考と一連の発想プロセスを学ぶオンライン講座
 
 ---
 

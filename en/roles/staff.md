@@ -19,7 +19,7 @@ Decide what to do first and what not to do at all, look after your energy and rh
 - [I read "Energy Compound Interest": E-commerce merchants are the best at calculating compound interest, but they are the last to calculate it.](https://www.vista.tw/en/blog/energy-compounding-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Manage energy as capital that compounds, starting with an honest account of your daily energy.
 - [Goal-Breakdown Mandala Grid](https://lab.vista.tw/m/mandala/) (Tool, 2026): Spread a big annual goal across eight areas and 64 tasks to find the one to do first.
 - [Self-discipline is not asceticism, it is the multiplication of freedom: Listen to Liu Yiyou talk about "Self-Discipline to Freedom"](https://www.vista.tw/en/blog/discipline-to-freedom-liu-yiyou?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Self-discipline is not self-punishment: start with the minimum effective discipline and gain more freedom.
-- ["Focus on 20% High-Intensity Work: Learn to "Pick Work to Do" and Get Maximum Results in the Minimum Time" Recommended Preface: Say goodbye to perfectionism and become a high-density worker](https://www.vista.tw/en/blog/focus-20-high-density-work?utm_source=github&utm_medium=career-map&utm_campaign=en) (2025): Learn to choose your work and let go of perfectionism to get the most out of the least time.
+- [Too Busy at Work? Use AI to Find Repetitive Steps You Can Delete](https://ai.innovators.tw/articles/ai-remove-repetitive-workflow/) (2026): Use AI to audit your work steps and find repetitive processes you can drop
 
 Everything at this station: [Station 02 · Managing Time and Energy](../stations/02-time.md)
 
