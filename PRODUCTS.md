@@ -19,7 +19,7 @@
 
 | 名稱 | 作者 | 站別 | 一句話 |
 |---|---|---|---|
-| [靈感製造機](https://www.books.com.tw/products/0010822478)（書） | 創新先生 陳建銘 | [01](stations/01-efficiency.md) | 發明家整理的創意發想方法，學會有系統地產生點子 |
+| [靈感製造機](https://www.books.com.tw/products/0010822478)（書，釀出版） | 創新先生 陳建銘 | [01](stations/01-efficiency.md) | 發明家整理的創意發想方法，學會有系統地產生點子 |
 
 ## 課程（3）
 

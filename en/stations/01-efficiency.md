@@ -128,7 +128,7 @@ The maintainer's suggested order. Skip around as you need.
 
 These toolkits, books and courses cost money. They are listed for readers who want to go deeper, under the same rule for every author, including the maintainer. Full list: [Paid extras](../PRODUCTS.md).
 
-- [靈感製造機](https://www.books.com.tw/products/0010822478) (Book)｜Arron Chen (Mr. Innovation): An inventor's methods for generating ideas systematically
+- [The Inspiration Machine](https://www.books.com.tw/products/0010822478) (Book, 釀出版)｜Arron Chen (Mr. Innovation): An inventor's methods for generating ideas systematically
 - [Mr. Innovation's Crazy Creativity: Creative Thinking and the Ideation Process](https://hahow.in/cr/idea-0706) (Course)｜Arron Chen (Mr. Innovation): An online course on creative thinking and a complete ideation process
 
 ---

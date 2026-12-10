@@ -10,6 +10,7 @@ Inventor, corporate innovation trainer and author of The Inspiration Machine, wi
 
 - [AI 創新應用學院](https://ai.innovators.tw/): Articles and free tools on using AI and innovative thinking to solve work problems
 - [Next Idea 下一個點子](https://nextidea.tw/): Innovative thinking and idea-generation methods
+- [創新先生管理顧問](https://www.innovators.tw/): Corporate innovation training and consulting
 - [《第二答案》電子報](https://arronchen.substack.com/): A weekly newsletter on innovative thinking, rethinking and workplace cases
 
 ## Resources by station

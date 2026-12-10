@@ -21,7 +21,7 @@ Career toolkits, books and courses that cost money. The map is built around free
 
 | Title | Author | Station | In one line |
 |---|---|---|---|
-| [靈感製造機](https://www.books.com.tw/products/0010822478) (Book) | Arron Chen (Mr. Innovation) | [01](stations/01-efficiency.md) | An inventor's methods for generating ideas systematically |
+| [The Inspiration Machine](https://www.books.com.tw/products/0010822478) (Book, 釀出版) | Arron Chen (Mr. Innovation) | [01](stations/01-efficiency.md) | An inventor's methods for generating ideas systematically |
 
 ## Courses (3)
 

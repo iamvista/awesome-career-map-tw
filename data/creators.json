@@ -20,6 +20,7 @@
     "sites": [
       { "name": "AI 創新應用學院", "url": "https://ai.innovators.tw/", "desc": "用 AI 與創新思維解決工作問題的文章與免費工具" },
       { "name": "Next Idea 下一個點子", "url": "https://nextidea.tw/", "desc": "創新思維與發想方法" },
+      { "name": "創新先生管理顧問", "url": "https://www.innovators.tw/", "desc": "企業創新課程與顧問服務" },
       { "name": "《第二答案》電子報", "url": "https://arronchen.substack.com/", "desc": "每週分享創新思維、重新思考與職場案例" }
     ]
   }

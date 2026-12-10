@@ -10,6 +10,7 @@
 
 - [AI 創新應用學院](https://ai.innovators.tw/)：AI と創造的思考で仕事の問題を解決する記事と無料ツール
 - [Next Idea 下一個點子](https://nextidea.tw/)：創造的思考と発想の方法
+- [創新先生管理顧問](https://www.innovators.tw/)：企業向けイノベーション研修とコンサルティング
 - [《第二答案》電子報](https://arronchen.substack.com/)：創造的思考、考え直し、職場の事例を毎週届けるニュースレター
 
 ## ステップ別の掲載数

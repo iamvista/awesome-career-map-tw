@@ -232,8 +232,14 @@
       "sites": [
         "Articles and free tools on using AI and innovative thinking to solve work problems",
         "Innovative thinking and idea-generation methods",
+        "Corporate innovation training and consulting",
         "A weekly newsletter on innovative thinking, rethinking and workplace cases"
       ]
+    }
+  },
+  "books": {
+    "arron-book-inspiration-machine": {
+      "title": "The Inspiration Machine"
     }
   }
 }

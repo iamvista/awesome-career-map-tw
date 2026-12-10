@@ -19,7 +19,7 @@
 
 | 名称 | 作者 | 站别 | 一句话 |
 |---|---|---|---|
-| [灵感制造机](https://www.books.com.tw/products/0010822478)（书） | 创新先生 陈建铭 | [01](stations/01-efficiency.md) | 发明家整理的创意发想方法，学会有系统地产生点子 |
+| [灵感制造机](https://www.books.com.tw/products/0010822478)（书，酿出版） | 创新先生 陈建铭 | [01](stations/01-efficiency.md) | 发明家整理的创意发想方法，学会有系统地产生点子 |
 
 ## 课程（3）
 

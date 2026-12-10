@@ -8,6 +8,7 @@
 
 - [AI 创新应用学院](https://ai.innovators.tw/)：用 AI 与创新思维解决工作问题的文章与免费工具
 - [Next Idea 下一个点子](https://nextidea.tw/)：创新思维与发想方法
+- [创新先生管理顾问](https://www.innovators.tw/)：企业创新课程与顾问服务
 - [《第二答案》电子报](https://arronchen.substack.com/)：每周分享创新思维、重新思考与职场案例
 
 ## 各站收录
