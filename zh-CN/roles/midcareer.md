@@ -12,12 +12,12 @@
 
 - ⭐ [给中高年级的 AI 转型课：你的经验，是 AI 最欠缺的黄金资产](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：经验、直觉与信任是 AI 欠缺的资产，中高龄者可以主动引领
 - ⭐ [预见未来的 AI 工作术（线上迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（课程）：七章十八课，把 AI 接进日常工作流程，重塑 AI 时代的职涯竞争力
+- [Vista 选书试刊：明年先别急着订目标，先盘点你的十二项任务](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先把十二项任务分成 AI 可做、人机协作、需人判断三类，再订明年目标
 - [垫脚石，长得不像终点](https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：目标够远大时别硬拆里程碑，留意那些看似绕路的垫脚石
 - [目标订得愈准，离伟大愈远？读《为什么伟大不能被计划》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：目标订得太准反而绑手绑脚，用探索与新奇累积下一步的可能
 - [我读《算力时代》：拿工业革命当镜子，看清自己站在哪一边](https://www.vista.tw/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：拿工业革命当镜子，看懂 AI 大分流里自己该站在哪一边
 - [先想好退路，才敢往前冲：《人生是永远的测试版》读书心得，用 ABZ 计划把职涯当新创经营](https://www.vista.tw/blog/startup-of-you-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：把职涯当新创经营，用 ABZ 计划备好退路才敢往前冲
 - [《工作大重组》读书心得：当 AI 开始接手你的工作，你还剩下什么价值？](https://www.vista.tw/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 接手部分工作后，盘点自己还能留下的价值与该补的能力
-- [你的点子，AI 做得出来吗？职场人士自学 Vibe Coding 的心法](https://slides.vista.tw/vibe-coding-idea-alignment/)（简报，2026）：下班自学 Vibe Coding 前，先判断点子 AI 做不做得出来
 
 看这一站的全部资源：[第 08 站｜谈薪、转职与职涯规划](../stations/08-career.md)
 
@@ -28,11 +28,11 @@
 - ⭐ [给中高年级的 AI 转型课：你的经验，是 AI 最欠缺的黄金资产](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：经验、直觉与信任是 AI 欠缺的资产，中高龄者可以主动引领
 - ⭐ [EP163｜个人品牌专家郑纬筌谈AI与求职：AI时代的自我行销策略](https://www.youtube.com/watch?v=R-gHyc9mRo8)（访谈・品硕创新・职场冰淇淋，2024）：AI 时代怎么写履历、做自我行销，中年转职也适用
 - ⭐ [预见未来的 AI 工作术（线上迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（课程）：七章十八课，把 AI 接进日常工作流程，重塑 AI 时代的职涯竞争力
+- [Vista 选书试刊：明年先别急着订目标，先盘点你的十二项任务](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先把十二项任务分成 AI 可做、人机协作、需人判断三类，再订明年目标
 - [我读《算力时代》：拿工业革命当镜子，看清自己站在哪一边](https://www.vista.tw/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：拿工业革命当镜子，看懂 AI 大分流里自己该站在哪一边
 - [Anthropic 上市申报书 S-1 白话解读：三百多页文件里，上班族该看懂的 AI 时代七件事](https://www.vista.tw/blog/anthropic-s1-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：从 Anthropic 上市申报书看懂 AI 产业的逻辑与对工作的影响
 - [《工作大重组》读书心得：当 AI 开始接手你的工作，你还剩下什么价值？](https://www.vista.tw/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 接手部分工作后，盘点自己还能留下的价值与该补的能力
 - [你的点子，AI 做得出来吗？职场人士自学 Vibe Coding 的心法](https://slides.vista.tw/vibe-coding-idea-alignment/)（简报，2026）：下班自学 Vibe Coding 前，先判断点子 AI 做不做得出来
-- [Vista电子报 No.133：当答案变得不值钱，判断力就是你唯一的复利资产](https://iamvista.substack.com/p/vista-no133)（2026）：用注意力、微决策与预演练判断力，附每周九十分钟练习
 
 看这一站的全部资源：[第 09 站｜AI 时代的职场力](../stations/09-ai.md)
 

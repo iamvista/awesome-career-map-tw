@@ -4,7 +4,7 @@
 
 **这一站回答什么**：比较 offer、开口谈薪、决定要不要换跑道，也替十年后的自己留一条第二曲线。
 
-共 87 项免费资源，另有 1 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 88 项免费资源，另有 1 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（62）
+## 文章与电子报（63）
 
 - ⭐ [两份 offer 怎么选？先拆成三栏，再带依据谈薪](https://www.vista.tw/blog/offer-three-columns-salary-negotiation?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：把年薪拆层、offer 分成保障预期与说不准三栏，再带依据开口谈薪
 - ⭐ [上班族的四道关卡，从投履历、面试、谈薪到升迁](https://www.vista.tw/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：一张经历素材表打通履历、面试、谈薪与升迁，把做过的事变成证据
@@ -32,6 +32,7 @@
 - ⭐ [一个「但是」毁掉整段好话：《会沟通的同事有秘密》读书心得，学会职场没人教的隐形课程](https://www.vista.tw/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：职场没人教的语言规则，从少说一个「但是」开始学
 - ⭐ [AI 做不到的五件事：LinkedIn CEO 亲授 5C 框架，在 AI 时代成为不可取代的人](https://www.vista.tw/blog/5c-framework-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：好奇心、勇气、创造力、同理心与沟通力，是 AI 取代不了的五件事
 - ⭐ [给中高年级的 AI 转型课：你的经验，是 AI 最欠缺的黄金资产](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：经验、直觉与信任是 AI 欠缺的资产，中高龄者可以主动引领
+- [Vista 选书试刊：明年先别急着订目标，先盘点你的十二项任务](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先把十二项任务分成 AI 可做、人机协作、需人判断三类，再订明年目标
 - [垫脚石，长得不像终点](https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：目标够远大时别硬拆里程碑，留意那些看似绕路的垫脚石
 - [目标订得愈准，离伟大愈远？读《为什么伟大不能被计划》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：目标订得太准反而绑手绑脚，用探索与新奇累积下一步的可能
 - [八万小时，别只拿来换薪水：读《八万小时职涯复利》](https://www.vista.tw/blog/eighty-thousand-hours-career-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：八万小时的工作人生，靠好奇心、技能、导师与人脉累积职涯复利

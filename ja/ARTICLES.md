@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-215 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+216 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（95）
+## 2026（96）
 
 | 記事 | ステップ |
 |---|---|
+| [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [大学生よ、空回りの忙しさから抜け出そう：建国科技大学で話した四つの高効率習慣](https://www.vista.tw/ja/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/ja/blog/how-i-design-slides-with-claude?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [03](stations/03-communication.md)、[09](stations/09-ai.md) |
 | ⭐ [会社員の年次振り返りはどうやって書くの？ 自分の考えや欲しいものリストをただ書き留めるのではなく、自分の仕事と生活を一緒に見直し、達成可能な新年の抱負を立てましょう。](https://www.vista.tw/ja/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [05](stations/05-review.md)、[02](stations/02-time.md) |

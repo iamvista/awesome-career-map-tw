@@ -4,7 +4,7 @@
 
 **這一站回答什麼**：比較 offer、開口談薪、決定要不要換跑道，也替十年後的自己留一條第二曲線。
 
-共 87 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
+共 88 項免費資源，另有 1 項職場手冊與課程放在最後的付費延伸。⭐ 是維護者建議先看的，依內容紮實、適用面廣挑選；其餘依日期排列，新的在前。
 
 ## 建議先看這三篇
 
@@ -24,7 +24,7 @@
 
 <sub>練習題以 CC BY 4.0 授權，歡迎老師拿到課堂上使用，請註明出處。</sub>
 
-## 文章與電子報（62）
+## 文章與電子報（63）
 
 - ⭐ [兩份 offer 怎麼選？先拆成三欄，再帶依據談薪](https://www.vista.tw/blog/offer-three-columns-salary-negotiation?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：把年薪拆層、offer 分成保障預期與說不準三欄，再帶依據開口談薪
 - ⭐ [上班族的四道關卡，從投履歷、面試、談薪到升遷](https://www.vista.tw/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：一張經歷素材表打通履歷、面試、談薪與升遷，把做過的事變成證據
@@ -32,6 +32,7 @@
 - ⭐ [一個「但是」毀掉整段好話：《會溝通的同事有祕密》讀書心得，學會職場沒人教的隱形課程](https://www.vista.tw/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：職場沒人教的語言規則，從少說一個「但是」開始學
 - ⭐ [AI 做不到的五件事：LinkedIn CEO 親授 5C 框架，在 AI 時代成為不可取代的人](https://www.vista.tw/blog/5c-framework-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：好奇心、勇氣、創造力、同理心與溝通力，是 AI 取代不了的五件事
 - ⭐ [給中高年級的 AI 轉型課：你的經驗，是 AI 最欠缺的黃金資產](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：經驗、直覺與信任是 AI 欠缺的資產，中高齡者可以主動引領
+- [Vista 選書試刊：明年先別急著訂目標，先盤點你的十二項任務](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：先把十二項任務分成 AI 可做、人機協作、需人判斷三類，再訂明年目標
 - [墊腳石，長得不像終點](https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：目標夠遠大時別硬拆里程碑，留意那些看似繞路的墊腳石
 - [目標訂得愈準，離偉大愈遠？讀《為什麼偉大不能被計畫》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：目標訂得太準反而綁手綁腳，用探索與新奇累積下一步的可能
 - [八萬小時，別只拿來換薪水：讀《八萬小時職涯複利》](https://www.vista.tw/blog/eighty-thousand-hours-career-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：八萬小時的工作人生，靠好奇心、技能、導師與人脈累積職涯複利

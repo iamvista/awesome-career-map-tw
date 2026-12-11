@@ -8,5 +8,5 @@ Every resource on the map names its author. Workplace trainers, career coaches a
 
 | Author | About | Free resources |
 |---|---|---|
-| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He has been a software product manager, editor-in-chief at Business Next and product director at The Storm Media, and has taught presentations, workplace writing, time management and AI at work in companies and schools for many years. | 305 |
+| [Vista Cheng](creators/vista.md) (maintainer) | Author, speaker and solo-company operator, and maintainer of this map. He has been a software product manager, editor-in-chief at Business Next and product director at The Storm Media, and has taught presentations, workplace writing, time management and AI at work in companies and schools for many years. | 306 |
 | [Arron Chen (Mr. Innovation)](creators/arron-chen.md) | Inventor, corporate innovation trainer and author of The Inspiration Machine, with 27 years of hands-on innovation, more than 20 patents in Taiwan and abroad, and over 250 training sessions. He helps working professionals use innovative thinking and AI to solve problems and improve workflows. | 10 |

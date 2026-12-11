@@ -14,12 +14,12 @@
 
 - ⭐ [中高生のためのAI変革講座：あなたの経験がAIに最も欠けている黄金資産](https://www.vista.tw/ja/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：経験、直感、信頼は AI に欠けている資産。ミドル・シニア世代は自ら変化をリードできる。
 - ⭐ [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（講座）：7章18レッスン。AI を日々の仕事の流れに組み込み、AI 時代のキャリア競争力を高める
+- [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：毎日の重要な 12 のタスクを、AI だけでできる、人と AI の協働、人の判断が必要、の三つに分けてから来年の目標を立てる。
 - [踏み台、目的地に見えない](https://www.vista.tw/ja/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：目標が大きいときは無理にマイルストーンに分けず、回り道に見える踏み石に目を向ける。
 - [目標を正確に設定すればするほど、偉大さから遠ざかってしまうのでしょうか? 「なぜ偉大なことは計画できないのか」を読む](https://www.vista.tw/ja/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：目標を細かく決めすぎると身動きが取れない。探索と新しさで次の可能性を積み上げる。
 - [「The Age of Computing Power」を読みました: 産業革命を鏡として利用して、自分がどちらの側にいるのかを明確に確認してください](https://www.vista.tw/ja/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：産業革命を鏡にして、AI による大分岐のなかで自分がどちら側に立つべきかを見極める。
 - [前進する勇気を与える前に、後退について考えてください: 「人生は永遠のベータ版」を読んだ経験から、ABZ プランを使用してキャリアを新しい事業として扱います](https://www.vista.tw/ja/blog/startup-of-you-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：キャリアを新しい事業のように経営する。ABZ プランで退路を用意してこそ、前に踏み出せる。
 - [『仕事の大改革』の読書体験談：AIがあなたの仕事を引き継ぎ始めたとき、あなたにはどんな価値が残るでしょうか？](https://www.vista.tw/ja/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI が仕事の一部を引き受けた後に、自分に残る価値と補うべき能力を棚卸しする。
-- [あなたのアイデア、AI は作れる？ 会社員が Vibe Coding を独学する心得](https://slides.vista.tw/vibe-coding-idea-alignment/)（スライド、2026）：仕事の後に Vibe Coding を独学する前に、そのアイデアを AI が作れるかを見極める。
 
 このステップのすべてのリソース：[ステップ 08｜給与交渉・転職・キャリア設計](../stations/08-career.md)
 
@@ -30,11 +30,11 @@ AI で仕事の流れを分解して雑務を手放しつつ、AI に代えら�
 - ⭐ [中高生のためのAI変革講座：あなたの経験がAIに最も欠けている黄金資産](https://www.vista.tw/ja/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：経験、直感、信頼は AI に欠けている資産。ミドル・シニア世代は自ら変化をリードできる。
 - ⭐ [EP163｜パーソナルブランドの専門家・鄭緯筌が語る AI と就職：AI 時代のセルフマーケティング戦略｜職場冰淇淋](https://www.youtube.com/watch?v=R-gHyc9mRo8)（インタビュー・品碩創新・職場冰淇淋、2024）：AI 時代の履歴書の書き方と自己マーケティング。中年の転職にも使える。
 - ⭐ [未来を見据えた AI 仕事術（オンラインミニ講座）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（講座）：7章18レッスン。AI を日々の仕事の流れに組み込み、AI 時代のキャリア競争力を高める
+- [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：毎日の重要な 12 のタスクを、AI だけでできる、人と AI の協働、人の判断が必要、の三つに分けてから来年の目標を立てる。
 - [「The Age of Computing Power」を読みました: 産業革命を鏡として利用して、自分がどちらの側にいるのかを明確に確認してください](https://www.vista.tw/ja/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：産業革命を鏡にして、AI による大分岐のなかで自分がどちら側に立つべきかを見極める。
 - [Anthropicの上場申請書S-1現地語解釈：300ページを超える文書で、AI時代にオフィスワーカーが理解しておくべき7つのこと](https://www.vista.tw/ja/blog/anthropic-s1-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：Anthropic の上場申請書から、AI 産業の論理と仕事への影響を読み解く。
 - [『仕事の大改革』の読書体験談：AIがあなたの仕事を引き継ぎ始めたとき、あなたにはどんな価値が残るでしょうか？](https://www.vista.tw/ja/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI が仕事の一部を引き受けた後に、自分に残る価値と補うべき能力を棚卸しする。
 - [あなたのアイデア、AI は作れる？ 会社員が Vibe Coding を独学する心得](https://slides.vista.tw/vibe-coding-idea-alignment/)（スライド、2026）：仕事の後に Vibe Coding を独学する前に、そのアイデアを AI が作れるかを見極める。
-- [Vista ニュースレター No.133：答えが安くなったとき、判断力こそ唯一の複利資産](https://iamvista.substack.com/p/vista-no133)（2026）：注意力、小さな決断、リハーサルで判断力を鍛える。毎週90分の練習付き。
 
 このステップのすべてのリソース：[ステップ 09｜AI 時代の仕事力](../stations/09-ai.md)
 

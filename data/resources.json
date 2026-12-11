@@ -1,5 +1,25 @@
 [
   {
+    "id": "vista-book-picks-work-reorganized",
+    "kind": "article",
+    "title": "Vista 選書試刊：明年先別急著訂目標，先盤點你的十二項任務",
+    "url": "https://www.vista.tw/blog/vista-book-picks-work-reorganized",
+    "date": "2026-12-11",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "manager",
+      "midcareer"
+    ],
+    "takeaway": "先把十二項任務分成 AI 可做、人機協作、需人判斷三類，再訂明年目標",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "how-i-design-slides-with-claude",
     "kind": "article",
     "title": "三個月做了八十份簡報：我怎麼用 Claude 設計簡報，讓每一頁都改得動、驗得了",

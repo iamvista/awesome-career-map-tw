@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 215 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
+共 216 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
 
-## 2026（95）
+## 2026（96）
 
 | 文章 | 站别 |
 |---|---|
+| [Vista 选书试刊：明年先别急着订目标，先盘点你的十二项任务](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [大学生别再瞎忙：我在建国科大分享的四个高效习惯](https://www.vista.tw/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | [三个月做了八十份简报：我怎么用 Claude 设计简报，让每一页都改得动、验得了](https://www.vista.tw/blog/how-i-design-slides-with-claude?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [03](stations/03-communication.md)、[09](stations/09-ai.md) |
 | ⭐ [上班族的年度回顾怎么写？别再只写感想和愿望清单：把工作与生活一起覆盘，订出追得了的新年计划](https://www.vista.tw/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [05](stations/05-review.md)、[02](stations/02-time.md) |
