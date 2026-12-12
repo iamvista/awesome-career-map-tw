@@ -6,7 +6,7 @@
 
 **What this station answers**: Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.
 
-88 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+89 free resources, plus 1 paid toolkit or course under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (63)
+## Articles and newsletters (64)
 
 - ⭐ [How to choose between the two offers? First break it into three columns, and then use the basis to discuss salary.](https://www.vista.tw/en/blog/offer-three-columns-salary-negotiation?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Break salary into layers, sort each offer into guaranteed, expected and uncertain columns, then negotiate with evidence.
 - ⭐ [The four hurdles for office workers, from resume submission, interview, salary negotiation to promotion](https://www.vista.tw/en/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): One experience inventory covers your resume, interviews, salary talks and promotion, turning what you have done into evidence.
@@ -34,6 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - ⭐ [A "but" ruins an entire good sentence: My reading experience from "Colleagues who are good at communicating have secrets" and learn the invisible lessons that no one teaches in the workplace](https://www.vista.tw/en/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Learn the unspoken language rules of the workplace, starting with one fewer "but."
 - ⭐ [Five things that AI cannot do: LinkedIn CEO personally taught the 5C framework and became irreplaceable in the AI era](https://www.vista.tw/en/blog/5c-framework-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Curiosity, courage, creativity, empathy and communication are five things AI cannot replace.
 - ⭐ [AI transformation course for middle and high school students: Your experience is the most lacking golden asset of AI](https://www.vista.tw/en/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Experience, intuition and trust are assets AI lacks, and mid-career and older workers can take the lead.
+- [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Once everyone has an AI assistant, speed stops being an edge; judgment, trusted relationships and your own point of view make the difference.
 - [Vista Book Picks, trial issue: before setting next year's goals, take stock of your twelve tasks](https://www.vista.tw/en/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): List your twelve most important daily tasks, sort them into what AI can do alone, human-AI collaboration, and what needs human judgment, then set next year's goals.
 - [A stepping stone, it doesn’t look like the destination](https://www.vista.tw/en/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): When the goal is ambitious, don't force it into milestones; watch for stepping stones that look like detours.
 - [The more accurately the goal is set, the further away from greatness? Read "Why Greatness Cannot Be Planned"](https://www.vista.tw/en/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Goals set too precisely tie your hands; build options for the next step through exploration and novelty.

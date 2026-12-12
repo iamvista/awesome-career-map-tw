@@ -6,7 +6,7 @@
 
 **このステップで答えること**：オファーを比べ、給与交渉を切り出し、進路を変えるかを決める。十年後の自分のために第二の曲線も残しておく。
 
-無料リソース 88 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 89 件。ほかにキャリア手冊と講座 1 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,7 +26,7 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（63）
+## 記事とニュースレター（64）
 
 - ⭐ [2 つのオファーから選択するにはどうすればよいですか?まずそれを 3 つの列に分割し、次にその根拠を使用して給与について議論します。](https://www.vista.tw/ja/blog/offer-three-columns-salary-negotiation?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：年収を層に分け、オファーを「保証」「見込み」「不確か」の三列に分けてから、根拠を持って給与交渉に臨む。
 - ⭐ [履歴書提出、面接、給与交渉、昇進まで会社員の4つのハードル](https://www.vista.tw/ja/blog/career-four-gates-resume-interview-salary-promotion?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：一枚の経験素材シートで、履歴書、面接、給与交渉、昇進までを通し、やってきたことを証拠に変える。
@@ -34,6 +34,7 @@
 - ⭐ [「でも」は良い文章全体を台無しにする：「コミュニケーションの上手な同僚には秘密がある」からの私の読書体験、職場では誰も教えてくれない目に見えない教訓を学ぶ](https://www.vista.tw/ja/blog/colleague-communication-secrets-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：誰も教えてくれない職場の言葉のルールは、「でも」を一つ減らすところから学ぶ。
 - ⭐ [AIにはできない5つのこと：LinkedIn CEOが5Cフレームワークを直伝し、AI時代にかけがえのない存在になった](https://www.vista.tw/ja/blog/5c-framework-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：好奇心、勇気、創造力、共感力、コミュニケーション力は、AI に代われない五つの力。
 - ⭐ [中高生のためのAI変革講座：あなたの経験がAIに最も欠けている黄金資産](https://www.vista.tw/ja/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：経験、直感、信頼は AI に欠けている資産。ミドル・シニア世代は自ら変化をリードできる。
+- [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：誰もが AI アシスタントを持つ時代、速さはもう強みにならない。差をつけるのは判断力、信頼関係、そして自分ならではの視点。
 - [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：毎日の重要な 12 のタスクを、AI だけでできる、人と AI の協働、人の判断が必要、の三つに分けてから来年の目標を立てる。
 - [踏み台、目的地に見えない](https://www.vista.tw/ja/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：目標が大きいときは無理にマイルストーンに分けず、回り道に見える踏み石に目を向ける。
 - [目標を正確に設定すればするほど、偉大さから遠ざかってしまうのでしょうか? 「なぜ偉大なことは計画できないのか」を読む](https://www.vista.tw/ja/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：目標を細かく決めすぎると身動きが取れない。探索と新しさで次の可能性を積み上げる。

@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-216 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
+217 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
 
-## 2026 (96)
+## 2026 (97)
 
 | Article | Station |
 |---|---|
+| [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [08](stations/08-career.md) |
 | [Vista Book Picks, trial issue: before setting next year's goals, take stock of your twelve tasks](https://www.vista.tw/en/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [08](stations/08-career.md) |
 | [College students, stop being busy for nothing: four high-performance habits I shared at Chienkuo Technology University](https://www.vista.tw/en/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=en) | [01](stations/01-efficiency.md), [02](stations/02-time.md) |
 | [Eighty Slide Decks in Three Months: How I Design Presentations with Claude So Every Slide Stays Editable and Verifiable](https://www.vista.tw/en/blog/how-i-design-slides-with-claude?utm_source=github&utm_medium=career-map&utm_campaign=en) | [03](stations/03-communication.md), [09](stations/09-ai.md) |

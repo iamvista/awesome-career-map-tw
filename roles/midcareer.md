@@ -12,12 +12,12 @@
 
 - ⭐ [給中高年級的 AI 轉型課：你的經驗，是 AI 最欠缺的黃金資產](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：經驗、直覺與信任是 AI 欠缺的資產，中高齡者可以主動引領
 - ⭐ [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（課程）：七章十八課，把 AI 接進日常工作流程，重塑 AI 時代的職涯競爭力
+- [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 助理普及後，做得快不再是優勢，判斷、信任關係與個人觀點才拉開差距
 - [Vista 選書試刊：明年先別急著訂目標，先盤點你的十二項任務](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：先把十二項任務分成 AI 可做、人機協作、需人判斷三類，再訂明年目標
 - [墊腳石，長得不像終點](https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：目標夠遠大時別硬拆里程碑，留意那些看似繞路的墊腳石
 - [目標訂得愈準，離偉大愈遠？讀《為什麼偉大不能被計畫》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：目標訂得太準反而綁手綁腳，用探索與新奇累積下一步的可能
 - [我讀《算力時代》：拿工業革命當鏡子，看清自己站在哪一邊](https://www.vista.tw/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：拿工業革命當鏡子，看懂 AI 大分流裡自己該站在哪一邊
 - [先想好退路，才敢往前衝：《人生是永遠的測試版》讀書心得，用 ABZ 計畫把職涯當新創經營](https://www.vista.tw/blog/startup-of-you-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：把職涯當新創經營，用 ABZ 計畫備好退路才敢往前衝
-- [《工作大重組》讀書心得：當 AI 開始接手你的工作，你還剩下什麼價值？](https://www.vista.tw/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 接手部分工作後，盤點自己還能留下的價值與該補的能力
 
 看這一站的全部資源：[第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md)
 
@@ -28,11 +28,11 @@
 - ⭐ [給中高年級的 AI 轉型課：你的經驗，是 AI 最欠缺的黃金資產](https://www.vista.tw/blog/senior-ai-awakening?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：經驗、直覺與信任是 AI 欠缺的資產，中高齡者可以主動引領
 - ⭐ [EP163｜個人品牌專家鄭緯筌談AI與求職：AI時代的自我行銷策略](https://www.youtube.com/watch?v=R-gHyc9mRo8)（訪談・品碩創新・職場冰淇淋，2024）：AI 時代怎麼寫履歷、做自我行銷，中年轉職也適用
 - ⭐ [預見未來的 AI 工作術（線上迷你課）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（課程）：七章十八課，把 AI 接進日常工作流程，重塑 AI 時代的職涯競爭力
+- [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 助理普及後，做得快不再是優勢，判斷、信任關係與個人觀點才拉開差距
 - [Vista 選書試刊：明年先別急著訂目標，先盤點你的十二項任務](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：先把十二項任務分成 AI 可做、人機協作、需人判斷三類，再訂明年目標
 - [我讀《算力時代》：拿工業革命當鏡子，看清自己站在哪一邊](https://www.vista.tw/blog/compute-age-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：拿工業革命當鏡子，看懂 AI 大分流裡自己該站在哪一邊
 - [Anthropic 上市申報書 S-1 白話解讀：三百多頁文件裡，上班族該看懂的 AI 時代七件事](https://www.vista.tw/blog/anthropic-s1-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：從 Anthropic 上市申報書看懂 AI 產業的邏輯與對工作的影響
 - [《工作大重組》讀書心得：當 AI 開始接手你的工作，你還剩下什麼價值？](https://www.vista.tw/blog/work-reorganized-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 接手部分工作後，盤點自己還能留下的價值與該補的能力
-- [你的點子，AI 做得出來嗎？職場人士自學 Vibe Coding 的心法](https://slides.vista.tw/vibe-coding-idea-alignment/)（簡報，2026）：下班自學 Vibe Coding 前，先判斷點子 AI 做不做得出來
 
 看這一站的全部資源：[第 09 站｜AI 時代的職場力](../stations/09-ai.md)
 

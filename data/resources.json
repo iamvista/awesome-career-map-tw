@@ -6077,5 +6077,24 @@
     "takeaway": "線上課程，學創造力思維與一套完整的發想流程",
     "featured": false,
     "paid": true
+  },
+  {
+    "id": "ai-assistant-wave-impact",
+    "kind": "article",
+    "title": "當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊",
+    "url": "https://www.vista.tw/blog/ai-assistant-wave-impact",
+    "date": "2026-12-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "AI 助理普及後，做得快不再是優勢，判斷、信任關係與個人觀點才拉開差距",
+    "featured": false,
+    "paid": false
   }
 ]
