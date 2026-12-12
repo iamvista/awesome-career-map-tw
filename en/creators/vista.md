@@ -20,7 +20,7 @@ Author, speaker and solo-company operator, and maintainer of this map. He has be
 | Station | Free | Paid |
 |---|---|---|
 | [Station 00 · Reading Workplace Culture](../stations/00-culture.md) | 31 | 0 |
-| [Station 01 · Productivity and Ways of Working](../stations/01-efficiency.md) | 83 | 0 |
+| [Station 01 · Productivity and Ways of Working](../stations/01-efficiency.md) | 84 | 0 |
 | [Station 02 · Managing Time and Energy](../stations/02-time.md) | 40 | 1 |
 | [Station 03 · Communication, Presentations and Workplace Writing](../stations/03-communication.md) | 59 | 2 |
 | [Station 04 · Managing Up and Reporting Your Work](../stations/04-managing-up.md) | 16 | 3 |
@@ -28,7 +28,7 @@ Author, speaker and solo-company operator, and maintainer of this map. He has be
 | [Station 06 · Promotion and Leading a Team](../stations/06-promotion.md) | 29 | 1 |
 | [Station 07 · Job Hunting: Résumés and Interviews](../stations/07-job-search.md) | 20 | 3 |
 | [Station 08 · Salary Talks, Job Changes and Career Planning](../stations/08-career.md) | 89 | 1 |
-| [Station 09 · Career Skills for the AI Era](../stations/09-ai.md) | 93 | 1 |
+| [Station 09 · Career Skills for the AI Era](../stations/09-ai.md) | 94 | 1 |
 
 ---
 

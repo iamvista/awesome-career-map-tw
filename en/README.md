@@ -14,7 +14,7 @@ Workplace experience scattered across blogs, newsletters, courses and interview 
 The map starts from the workplace articles, courses, interviews and career toolkits of Vista Cheng (鄭緯筌). Other workplace trainers, career coaches and HR professionals are welcome to [join the map](JOIN.md) or [recommend a career resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 217 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
+10 stations | 218 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
 <!-- END:stats -->
 
 ---
@@ -60,7 +60,7 @@ The map starts from the workplace articles, courses, interviews and career toolk
 
 <!-- BEGIN:stations -->
 - **[Station 00 · Reading Workplace Culture](stations/00-culture.md)** (32 items): The unspoken rules of the workplace, how colleagues get along and where energy drains away: understand the environment first, then decide where to put your effort.
-- **[Station 01 · Productivity and Ways of Working](stations/01-efficiency.md)** (88 items + 2 paid): Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
+- **[Station 01 · Productivity and Ways of Working](stations/01-efficiency.md)** (89 items + 2 paid): Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 - **[Station 02 · Managing Time and Energy](stations/02-time.md)** (41 items + 1 paid): Decide what to do first and what not to do at all, look after your energy and rhythm, and make self-discipline a habit rather than a grind.
 - **[Station 03 · Communication, Presentations and Workplace Writing](stations/03-communication.md)** (62 items + 2 paid): Meetings, presentations, emails and reports: say and write your ideas clearly so others understand at once and can decide at a glance.
 - **[Station 04 · Managing Up and Reporting Your Work](stations/04-managing-up.md)** (16 items + 3 paid): Ask what your manager really wants, report back midway without being asked, and attach a summary when you deliver, so your effort is seen and understood.
@@ -68,7 +68,7 @@ The map starts from the workplace articles, courses, interviews and career toolk
 - **[Station 06 · Promotion and Leading a Team](stations/06-promotion.md)** (30 items + 1 paid): From doing your own work well to getting work done through others: the skills to build before a promotion, how new managers lead people, and coaching conversations.
 - **[Station 07 · Job Hunting: Résumés and Interviews](stations/07-job-search.md)** (20 items + 3 paid): Organize your real experience into material, write a résumé that holds up to follow-up questions, and prepare stories you can tell in an interview.
 - **[Station 08 · Salary Talks, Job Changes and Career Planning](stations/08-career.md)** (89 items + 1 paid): Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.
-- **[Station 09 · Career Skills for the AI Era](stations/09-ai.md)** (99 items + 1 paid): Use AI to break down your workflow and hand off chores, while building the judgment, questioning and communication skills AI can't replace.
+- **[Station 09 · Career Skills for the AI Era](stations/09-ai.md)** (100 items + 1 paid): Use AI to break down your workflow and hand off chores, while building the judgment, questioning and communication skills AI can't replace.
 <!-- END:stations -->
 
 **Not sure where to begin? Try these first:**

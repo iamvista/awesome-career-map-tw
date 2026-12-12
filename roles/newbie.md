@@ -29,10 +29,10 @@
 - ⭐ [Vista電子報 No.166：做完了，不等於做好了](https://iamvista.substack.com/p/vista-no166)（2026）：開工先問三個問題、中途回報、交件附摘要，附三份範本
 - ⭐ [專注力是你最珍貴的資產：《誰也偷不走你的專注力》讀書心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：專注力不是被偷走而是被自己交出去，學會把它守回來
 - ⭐ [超越工具：建立持久的時間管理習慣（線上迷你課）](https://share.minicoursegenerator.com/-638741370857962175)（課程）：五章十九課，從自我認知、優先順序到日常習慣，練出撐得住的時間管理
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)（2026）：每天追文獻交給 AI 助理照固定欄位存進 Obsidian，自己留每週精讀判斷。
 - [大學生別再瞎忙：我在建國科大分享的四個高效習慣](https://www.vista.tw/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：讓環境替你決定、縮到兩分鐘、一次一件事、替深度工作上鎖，附寒假四週練習
 - [別再瞎忙：高效工作者都在練的十個習慣](https://deck.researcher.tw/decks/high-performer-habits/)（簡報，2026）：從專注、優先序、時間區塊到每週覆盤，十個習慣附十二個當場能做的演練
 - [Vista電子報 No.135：AI 時代的知識管理術](https://iamvista.substack.com/p/vista-no135ai)（2026）：知識管理的重點從收藏轉向調用，附每天實際做的四件事
-- [盲點巡查器](https://lab.vista.tw/blindspot/)（工具，2026）：交辦 AI 前先補齊受眾、格式、底線與限制，少改十遍
 
 看這一站的全部資源：[第 01 站｜效率與工作方法](../stations/01-efficiency.md)
 

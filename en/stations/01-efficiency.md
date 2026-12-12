@@ -6,7 +6,7 @@
 
 **What this station answers**: Turn repeated tasks into processes and organize information into a system you can search, so the same hours produce better results.
 
-88 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+89 free resources, plus 2 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,7 +26,7 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (51)
+## Articles and newsletters (52)
 
 - ⭐ [Just because you’ve done it doesn’t mean it’s done well: three work habits that can be used by office workers, students and case recipients](https://www.vista.tw/en/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Clarify the brief before you start, report back halfway and attach a summary when you deliver, so your manager recognizes the work.
 - ⭐ [Vista Newsletter No.166: Done Is Not the Same as Done Well](https://iamvista.substack.com/p/vista-no166) (2026): Ask three questions before starting, report halfway and attach a summary on delivery, with three templates.
@@ -34,6 +34,7 @@ The maintainer's suggested order. Skip around as you need.
 - ⭐ [Reading experience of "The Supervisor's Strongest Work Technique": When AI can give the answer, why does the supervisor have to define the problem himself?](https://www.vista.tw/en/blog/manager-work-method-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): AI can give answers; a manager's job is to define the problem clearly first.
 - ⭐ [The starting point for making full use of AI is not to pick tools, but to dismantle the workflow: Written for you in the first year of AI agent and vibe coding](https://www.vista.tw/en/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Making good use of AI starts not with picking tools but with breaking down your own workflow.
 - ⭐ [Concentration is your most precious asset: Reading experience of "No one can steal your concentration"](https://www.vista.tw/en/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Your focus isn't stolen, you hand it over; learn to take it back.
+- [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) (2026): Hand daily literature tracking to an AI assistant that files papers into Obsidian with fixed fields; keep the weekly close reading and judgment for yourself.
 - [College students, stop being busy for nothing: four high-performance habits I shared at Chienkuo Technology University](https://www.vista.tw/en/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Let your environment decide, shrink habits to two minutes, do one thing at a time and lock in deep work, plus a four-week winter-break plan and a three-question weekly review.
 - [Done Is Not the Same as Done Well: Reading Ryu Rang-do's "Outcome Thinking" on the Work Habits That Matter Most in the AI Era](https://www.vista.tw/en/blog/outcome-thinking-ryu-rang-do-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Being busy no longer proves your value: first ask what the other person needs, then let results speak.
 - [AI intelligence translation to expand competitiveness](https://www.vista.tw/en/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Define what the intelligence is for before teaching AI to translate it, so industry information becomes internal action.

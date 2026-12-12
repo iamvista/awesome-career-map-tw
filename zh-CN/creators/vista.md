@@ -18,7 +18,7 @@
 | 站别 | 免费 | 付费 |
 |---|---|---|
 | [第 00 站｜看懂职场文化](../stations/00-culture.md) | 31 | 0 |
-| [第 01 站｜效率与工作方法](../stations/01-efficiency.md) | 83 | 0 |
+| [第 01 站｜效率与工作方法](../stations/01-efficiency.md) | 84 | 0 |
 | [第 02 站｜时间与精力管理](../stations/02-time.md) | 40 | 1 |
 | [第 03 站｜沟通、简报与职场写作](../stations/03-communication.md) | 59 | 2 |
 | [第 04 站｜向上管理与工作报告](../stations/04-managing-up.md) | 16 | 3 |
@@ -26,7 +26,7 @@
 | [第 06 站｜升迁与带团队](../stations/06-promotion.md) | 29 | 1 |
 | [第 07 站｜求职：履历与面试](../stations/07-job-search.md) | 20 | 3 |
 | [第 08 站｜谈薪、转职与职涯规划](../stations/08-career.md) | 89 | 1 |
-| [第 09 站｜AI 时代的职场力](../stations/09-ai.md) | 93 | 1 |
+| [第 09 站｜AI 时代的职场力](../stations/09-ai.md) | 94 | 1 |
 
 ---
 

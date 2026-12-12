@@ -31,10 +31,10 @@
 - ⭐ [Vista ニュースレター No.166：終わったことは、うまくできたことではない](https://iamvista.substack.com/p/vista-no166)（2026）：着手前に3つの質問、途中で報告、納品時に要約。3つのテンプレート付き。
 - ⭐ [集中力はあなたの最も貴重な財産です：「あなたの集中力は誰にも盗めない」の読書体験談](https://www.vista.tw/ja/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：集中力は奪われるのではなく自分から差し出している。それを取り戻す方法を学ぶ。
 - ⭐ [ツールを超えて：続く時間管理の習慣をつくる（オンラインミニ講座）](https://share.minicoursegenerator.com/-638741370857962175)（講座）：5章19レッスン。自己理解と優先順位から日々の習慣まで、続けられる時間管理を身につける
+- [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/)（2026）：毎日の文献追跡は AI アシスタントに任せ、決まった項目で Obsidian に整理。週ごとの精読と判断は自分に残す。
 - [大学生よ、空回りの忙しさから抜け出そう：建国科技大学で話した四つの高効率習慣](https://www.vista.tw/ja/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：環境に決めさせる、2 分に縮める、一度に一つだけ、深い仕事に鍵をかける。冬休み 4 週間の練習と毎週 3 問の振り返り付き。
 - [空回りはもう終わり：成果を出す人が続けている十の習慣](https://deck.researcher.tw/decks/high-performer-habits/)（スライド、2026）：集中、優先順位、タイムブロックから毎週の振り返りまで、その場でできる十二の演習つきで十の習慣を学ぶ。
 - [Vista ニュースレター No.135：AI 時代の知識管理術](https://iamvista.substack.com/p/vista-no135ai)（2026）：知識管理の重点は集めることから引き出すことへ。毎日実際にやっている四つのことも紹介。
-- [盲点チェッカー](https://lab.vista.tw/blindspot/)（ツール、2026）：AI に任せる前に、読み手、形式、譲れない線、制約を補っておけば、直しが十回減る。
 
 このステップのすべてのリソース：[ステップ 01｜効率と仕事の進め方](../stations/01-efficiency.md)
 

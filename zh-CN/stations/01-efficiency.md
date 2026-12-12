@@ -4,7 +4,7 @@
 
 **这一站回答什么**：把重复的事变成流程、把资讯整理成找得到的系统，同样的时间做出更好的成果。
 
-共 88 项免费资源，另有 2 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 89 项免费资源，另有 2 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,7 +24,7 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（51）
+## 文章与电子报（52）
 
 - ⭐ [做完了，不等于做好了：上班族、学生与接案者都用得上的三个工作习惯](https://www.vista.tw/blog/done-is-not-done-well?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：开工先问清楚、做到一半主动回报、交件附摘要，让成果被主管认可
 - ⭐ [Vista电子报 No.166：做完了，不等于做好了](https://iamvista.substack.com/p/vista-no166)（2026）：开工先问三个问题、中途回报、交件附摘要，附三份范本
@@ -32,6 +32,7 @@
 - ⭐ [《主管的最强工作术》读书心得：当 AI 会给答案了，主管为什么还得自己定义问题](https://www.vista.tw/blog/manager-work-method-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 给得出答案，主管的工作是先把问题定义清楚
 - ⭐ [活用 AI 的起点不是挑工具，而是拆解工作流程：写给 AI agent 与 vibe coding 元年的你](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：活用 AI 的起点不是挑工具，而是先拆解自己的工作流程
 - ⭐ [专注力是你最珍贵的资产：《谁也偷不走你的专注力》读书心得](https://www.vista.tw/blog/focus-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：专注力不是被偷走而是被自己交出去，学会把它守回来
+- [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)（2026）：每天追文献交给 AI 助理照固定栏位存进 Obsidian，自己留每周精读判断。
 - [大学生别再瞎忙：我在建国科大分享的四个高效习惯](https://www.vista.tw/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：让环境替你决定、缩到两分钟、一次一件事、替深度工作上锁，附寒假四周练习
 - [做完了，不等于做好了：读柳朗道的《成果思维》，谈 AI 时代最值钱的工作习惯](https://www.vista.tw/blog/outcome-thinking-ryu-rang-do-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：忙碌不再是价值证明，先问清楚对方要什么，再用成果说话
 - [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先定义情报用途再教 AI 转译，让产业资讯真正变成内部行动

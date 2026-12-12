@@ -6096,5 +6096,24 @@
     "takeaway": "AI 助理普及後，做得快不再是優勢，判斷、信任關係與個人觀點才拉開差距",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "researcher-daily-academic-papers-obsidian",
+    "kind": "article",
+    "title": "我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian",
+    "url": "https://researcher.tw/articles/daily-academic-papers-obsidian/",
+    "date": "2026-12-12",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "newbie",
+      "staff"
+    ],
+    "takeaway": "每天追文獻交給 AI 助理照固定欄位存進 Obsidian，自己留每週精讀判斷。",
+    "featured": false,
+    "paid": false
   }
 ]

@@ -4,13 +4,14 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-217 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+218 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（97）
+## 2026（98）
 
 | 記事 | ステップ |
 |---|---|
 | [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
+| [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [大学生よ、空回りの忙しさから抜け出そう：建国科技大学で話した四つの高効率習慣](https://www.vista.tw/ja/blog/college-students-busywork-four-habits?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [01](stations/01-efficiency.md)、[02](stations/02-time.md) |
 | [3 か月で 80 本のスライド：Claude でプレゼンをデザインし、どのページも直せて検証できるようにする方法](https://www.vista.tw/ja/blog/how-i-design-slides-with-claude?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [03](stations/03-communication.md)、[09](stations/09-ai.md) |

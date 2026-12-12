@@ -1306,5 +1306,9 @@
   "ai-assistant-wave-impact": {
     "title": "どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃",
     "takeaway": "誰もが AI アシスタントを持つ時代、速さはもう強みにならない。差をつけるのは判断力、信頼関係、そして自分ならではの視点。"
+  },
+  "researcher-daily-academic-papers-obsidian": {
+    "title": "AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法",
+    "takeaway": "毎日の文献追跡は AI アシスタントに任せ、決まった項目で Obsidian に整理。週ごとの精読と判断は自分に残す。"
   }
 }

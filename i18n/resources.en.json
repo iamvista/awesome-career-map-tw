@@ -1306,5 +1306,9 @@
   "ai-assistant-wave-impact": {
     "title": "When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants",
     "takeaway": "Once everyone has an AI assistant, speed stops being an edge; judgment, trusted relationships and your own point of view make the difference."
+  },
+  "researcher-daily-academic-papers-obsidian": {
+    "title": "How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian",
+    "takeaway": "Hand daily literature tracking to an AI assistant that files papers into Obsidian with fixed fields; keep the weekly close reading and judgment for yourself."
   }
 }
