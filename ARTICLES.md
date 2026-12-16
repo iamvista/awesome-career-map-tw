@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 218 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
+共 219 篇，依發表年份排列，新的在前。想照職場問題找，請回[總覽](README.md)挑一站。
 
-## 2026（98）
+## 2026（99）
 
 | 文章 | 站別 |
 |---|---|
+| [我替自己組了一支 AI 小團隊，分工的單位是任務](https://www.vista.tw/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [當每家 AI 公司都發給你一個助理：2026 年 AI 助理開放潮帶來的六個衝擊](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [Vista 選書試刊：明年先別急著訂目標，先盤點你的十二項任務](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh) | [09](stations/09-ai.md)、[08](stations/08-career.md) |

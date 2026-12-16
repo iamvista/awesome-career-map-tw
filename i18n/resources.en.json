@@ -1310,5 +1310,9 @@
   "researcher-daily-academic-papers-obsidian": {
     "title": "How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian",
     "takeaway": "Hand daily literature tracking to an AI assistant that files papers into Obsidian with fixed fields; keep the weekly close reading and judgment for yourself."
+  },
+  "ai-small-team-divide-by-task": {
+    "title": "I Built Myself a Small AI Team, Divided by Task, Not by Function",
+    "takeaway": "Give each line of work its own AI assistant; splitting by task keeps rules and context from interfering with each other."
   }
 }
