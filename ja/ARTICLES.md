@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-218 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+219 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（98）
+## 2026（99）
 
 | 記事 | ステップ |
 |---|---|
+| [自分専用の小さな AI チームを作りました。分業の単位はタスクです](https://www.vista.tw/ja/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [どの AI 企業もアシスタントを配る時代に：2026 年の AI アシスタント開放ラッシュがもたらす 6 つの衝撃](https://www.vista.tw/ja/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法](https://researcher.tw/articles/daily-academic-papers-obsidian/) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [Vista 選書・試刊号：来年の目標を急ぐ前に、自分の 12 のタスクを棚卸しする](https://www.vista.tw/ja/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md)、[08](stations/08-career.md) |

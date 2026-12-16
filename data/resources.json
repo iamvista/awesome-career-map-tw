@@ -6115,5 +6115,24 @@
     "takeaway": "每天追文獻交給 AI 助理照固定欄位存進 Obsidian，自己留每週精讀判斷。",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai-small-team-divide-by-task",
+    "kind": "article",
+    "title": "我替自己組了一支 AI 小團隊，分工的單位是任務",
+    "url": "https://www.vista.tw/blog/ai-small-team-divide-by-task",
+    "date": "2026-12-15",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "efficiency"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "一條工作線配一個 AI 助理，按任務切開，規則與上下文才不互相干擾",
+    "featured": false,
+    "paid": false
   }
 ]

@@ -1310,5 +1310,9 @@
   "researcher-daily-academic-papers-obsidian": {
     "title": "AI アシスタント Muse に毎日学術論文を集めてもらい、Obsidian に保存する方法",
     "takeaway": "毎日の文献追跡は AI アシスタントに任せ、決まった項目で Obsidian に整理。週ごとの精読と判断は自分に残す。"
+  },
+  "ai-small-team-divide-by-task": {
+    "title": "自分専用の小さな AI チームを作りました。分業の単位はタスクです",
+    "takeaway": "仕事のラインごとに専属の AI アシスタントを置く。タスク単位で分ければ、ルールや文脈が互いに干渉しない。"
   }
 }
