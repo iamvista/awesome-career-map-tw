@@ -6,7 +6,7 @@
 
 **このステップで答えること**：自己評価、評価面談、KPI と OKR、年間の振り返り。一年の成果を証拠として整理し、達成できる目標を立てる。
 
-無料リソース 23 件。ほかにキャリア手冊と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
+無料リソース 24 件。ほかにキャリア手冊と講座 3 件を最後の「有料で深める」に掲載。⭐ はメンテナーがまず勧めるもので、内容の確かさと汎用性で選んでいます。そのほかは日付の新しい順です。
 
 ## まずはこの三本から
 
@@ -26,11 +26,12 @@
 
 <sub>練習問題は CC BY 4.0 で公開しています。出典を明記すれば授業で自由に使えます。</sub>
 
-## 記事とニュースレター（13）
+## 記事とニュースレター（14）
 
 - ⭐ [会社員の年次振り返りはどうやって書くの？ 自分の考えや欲しいものリストをただ書き留めるのではなく、自分の仕事と生活を一緒に見直し、達成可能な新年の抱負を立てましょう。](https://www.vista.tw/ja/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AAR、KPT、OKR で仕事と生活をまとめて振り返り、追いかけられる新年の目標を書く。
 - ⭐ [年末の業績自己評価はどうやって書くの？](https://www.vista.tw/ja/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：自己評価は、上司が評価調整会議であなたのために説明できる証拠として書く。
 - ⭐ [Vista ニュースレター No.154：年末の業績自己評価は、結局どう書けばいいのか](https://iamvista.substack.com/p/vista-no154)（2026）：自己評価の5つの原則、未達のときの書き方、面談前に上司と15分話しておくこと。
+- [AIで30分の年間振り返り：6つのステップで2026年を取り戻し、2027年に最も大切な3つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/ja/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：月ごとに事実を取り戻し、事実と感情を分けたうえで、来年の3つはAIではなく自分で選ぶ。
 - [年末の振り返りレポート、AIが大いに役立つ](https://www.vista.tw/ja/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI に一年分のレポートを突き合わせさせ、企画をストレステストすれば、年末の振り返りと予算提案に自信が持てる。
 - [目標を正確に設定すればするほど、偉大さから遠ざかってしまうのでしょうか? 「なぜ偉大なことは計画できないのか」を読む](https://www.vista.tw/ja/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：目標を細かく決めすぎると身動きが取れない。探索と新しさで次の可能性を積み上げる。
 - [「高いコラボレーション チームを引き出す OGSM 2.0」の読書体験: 会社は目標を調整するために表を使用しており、年末の自己評価は論文を提出することになっています](https://www.vista.tw/ja/blog/ogsm-2-book-review?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：OGSM で会社の目標と自分の仕事をそろえれば、年末の自己評価は答え合わせになる。

@@ -6,7 +6,7 @@
 
 **What this station answers**: Self-assessments, review meetings, KPIs and OKRs, and the annual retrospective: turn a year of results into evidence, then set goals you can actually reach.
 
-23 free resources, plus 3 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
+24 free resources, plus 3 paid toolkits and courses under "Paid extras" at the end. ⭐ marks the maintainer's picks to start with, chosen for solid content and broad usefulness; the rest are ordered by date, newest first.
 
 ## Start with these three
 
@@ -26,11 +26,12 @@ The maintainer's suggested order. Skip around as you need.
 
 <sub>Exercises are licensed under CC BY 4.0. Teachers are welcome to use them in class with attribution.</sub>
 
-## Articles and newsletters (13)
+## Articles and newsletters (14)
 
 - ⭐ [How to write an annual review for office workers? Don’t just write down your thoughts and wish lists: review your work and life together and make achievable New Year’s resolutions](https://www.vista.tw/en/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Review work and life together with AAR, KPT and OKR, then write New Year goals you can actually track.
 - ⭐ [How to write your year-end performance self-evaluation?](https://www.vista.tw/en/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Write your self-evaluation as evidence your manager can clearly argue for you in the calibration meeting.
 - ⭐ [Vista Newsletter No.154: How Should You Actually Write Your Year-End Self-Evaluation?](https://iamvista.substack.com/p/vista-no154) (2026): Five principles for self-evaluations, how to write about missed targets, and booking 15 minutes with your manager before the review.
+- [A 30-Minute Year-End Review with AI: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/en/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Rebuild the year month by month, separate facts from feelings, then choose next year's three priorities yourself instead of letting AI decide.
 - [Year-end review report, AI helps a lot](https://www.vista.tw/en/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Let AI cross-check a year of reports and stress-test your plans so your year-end review and budget pitch stand on firmer ground.
 - [The more accurately the goal is set, the further away from greatness? Read "Why Greatness Cannot Be Planned"](https://www.vista.tw/en/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Goals set too precisely tie your hands; build options for the next step through exploration and novelty.
 - [Reading experience of "OGSM 2.0 Bringing Out High Collaboration Teams": The company uses a table to align the goals, and your year-end self-evaluation is to turn in the paper](https://www.vista.tw/en/blog/ogsm-2-book-review?utm_source=github&utm_medium=career-map&utm_campaign=en) (2026): Use OGSM to align company goals with your own work, so the year-end self-review is just handing in your answers.
