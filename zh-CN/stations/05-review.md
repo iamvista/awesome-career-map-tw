@@ -4,7 +4,7 @@
 
 **这一站回答什么**：绩效自评、考核面谈、KPI 与 OKR、年度覆盘，把一年的成果整理成证据，再订出做得到的目标。
 
-共 23 项免费资源，另有 3 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
+共 24 项免费资源，另有 3 项职场手册与课程放在最后的付费延伸。⭐ 是维护者建议先看的，依内容扎实、适用面广挑选；其余依日期排列，新的在前。
 
 ## 建议先看这三篇
 
@@ -24,11 +24,12 @@
 
 <sub>练习题以 CC BY 4.0 授权，欢迎老师拿到课堂上使用，请注明出处。</sub>
 
-## 文章与电子报（13）
+## 文章与电子报（14）
 
 - ⭐ [上班族的年度回顾怎么写？别再只写感想和愿望清单：把工作与生活一起覆盘，订出追得了的新年计划](https://www.vista.tw/blog/annual-review-new-year-plan?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：用 AAR、KPT 与 OKR 把工作和生活一起覆盘，写出追得了的新年目标
 - ⭐ [你的年终绩效自评，到底该怎么写](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：自评要写成主管在校准会议上替你说得清楚的证据
 - ⭐ [Vista电子报 No.154：你的年终绩效自评，到底该怎么写](https://iamvista.substack.com/p/vista-no154)（2026）：绩效自评的五个原则，没达标怎么写，面谈前先约主管十五分钟
+- [30 分钟用 AI 做年度回顾：六个步骤找回 2026 年，选出 2027 年最重要的三件事（附免费提示词包）](https://www.vista.tw/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先按月份找回事实、拆开事实与感受，再由自己而非 AI 选出明年三件事
 - [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：让 AI 交叉比对全年报表并压力测试企画，年终检讨与预算提案更有底气
 - [目标订得愈准，离伟大愈远？读《为什么伟大不能被计划》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：目标订得太准反而绑手绑脚，用探索与新奇累积下一步的可能
 - [《OGSM 2.0 带出高协作团队》读书心得：公司用一张表对齐目标，你的年终自评就是回头交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：用 OGSM 对齐公司目标与个人工作，年终自评就是回头交卷

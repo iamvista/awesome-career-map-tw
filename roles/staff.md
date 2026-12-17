@@ -44,10 +44,10 @@
 - ⭐ [年終績效自評怎麼寫？寫成主管念得出口的那一句](https://www.youtube.com/watch?v=l8TDP1Sudhk)（自製節目・Vista Cheng，2026）：績效自評要寫成主管在考核會議上念得出口的句子
 - ⭐ [你的年終績效自評，到底該怎麼寫](https://www.vista.tw/blog/year-end-self-evaluation-how-to-write?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：自評要寫成主管在校準會議上替你說得清楚的證據
 - ⭐ [Vista電子報 No.154：你的年終績效自評，到底該怎麼寫](https://iamvista.substack.com/p/vista-no154)（2026）：績效自評的五個原則，沒達標怎麼寫，面談前先約主管十五分鐘
+- [30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）](https://www.vista.tw/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：先按月份找回事實、拆開事實與感受，再由自己而非 AI 選出明年三件事
 - [年終檢討報告，AI 幫大忙](https://www.vista.tw/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：讓 AI 交叉比對全年報表並壓力測試企畫，年終檢討與預算提案更有底氣
 - [目標訂得愈準，離偉大愈遠？讀《為什麼偉大不能被計畫》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：目標訂得太準反而綁手綁腳，用探索與新奇累積下一步的可能
 - [《OGSM 2.0 帶出高協作團隊》讀書心得：公司用一張表對齊目標，你的年終自評就是回頭交卷](https://www.vista.tw/blog/ogsm-2-book-review?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：用 OGSM 對齊公司目標與個人工作，年終自評就是回頭交卷
-- [年終績效自評這樣寫，主管才能幫你說得出口](https://www.youtube.com/watch?v=mzse-pZbokk)（自製節目・Vista Cheng，2026）：40 秒學會四個做法，讓年終自評成為主管手上的證據
 
 看這一站的全部資源：[第 05 站｜年終考核與目標設定](../stations/05-review.md)
 

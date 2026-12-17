@@ -24,11 +24,11 @@
 | [ステップ 02｜時間とエネルギーの管理](../stations/02-time.md) | 40 | 1 |
 | [ステップ 03｜コミュニケーション・プレゼン・ビジネス文書](../stations/03-communication.md) | 59 | 2 |
 | [ステップ 04｜上司との関係づくりと仕事の報告](../stations/04-managing-up.md) | 16 | 3 |
-| [ステップ 05｜人事評価と目標設定](../stations/05-review.md) | 23 | 3 |
+| [ステップ 05｜人事評価と目標設定](../stations/05-review.md) | 24 | 3 |
 | [ステップ 06｜昇進とチームづくり](../stations/06-promotion.md) | 29 | 1 |
 | [ステップ 07｜就職活動：履歴書と面接](../stations/07-job-search.md) | 20 | 3 |
 | [ステップ 08｜給与交渉・転職・キャリア設計](../stations/08-career.md) | 89 | 1 |
-| [ステップ 09｜AI 時代の仕事力](../stations/09-ai.md) | 95 | 1 |
+| [ステップ 09｜AI 時代の仕事力](../stations/09-ai.md) | 96 | 1 |
 
 ---
 

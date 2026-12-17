@@ -56,6 +56,25 @@
     "paid": false
   },
   {
+    "id": "ai-annual-review-30-minutes",
+    "kind": "article",
+    "title": "30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）",
+    "url": "https://www.vista.tw/blog/ai-annual-review-30-minutes",
+    "date": "2026-12-18",
+    "creator": "vista",
+    "stations": [
+      "review",
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "先按月份找回事實、拆開事實與感受，再由自己而非 AI 選出明年三件事",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "annual-review-new-year-plan",
     "kind": "article",
     "title": "上班族的年度回顧怎麼寫？別再只寫感想和願望清單：把工作與生活一起覆盤，訂出追得了的新年計畫",

@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-219 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
+220 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
 
-## 2026 (99)
+## 2026 (100)
 
 | Article | Station |
 |---|---|
+| [A 30-Minute Year-End Review with AI: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/en/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=en) | [05](stations/05-review.md), [09](stations/09-ai.md) |
 | [I Built Myself a Small AI Team, Divided by Task, Not by Function](https://www.vista.tw/en/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [01](stations/01-efficiency.md) |
 | [When Every AI Company Hands You an Assistant: Six Impacts of the 2026 Wave of AI Assistants](https://www.vista.tw/en/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [08](stations/08-career.md) |
 | [How I Let Muse Collect Journal Articles for Me Every Day and File Them in Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | [09](stations/09-ai.md), [01](stations/01-efficiency.md) |
