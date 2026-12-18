@@ -2,13 +2,14 @@
 
 # 全部文章
 
-共 220 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
+共 221 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
 
-## 2026（100）
+## 2026（101）
 
 | 文章 | 站别 |
 |---|---|
 | [30 分钟用 AI 做年度回顾：六个步骤找回 2026 年，选出 2027 年最重要的三件事（附免费提示词包）](https://www.vista.tw/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [05](stations/05-review.md)、[09](stations/09-ai.md) |
+| [AI 时代，比学新工具更重要的是安装「责任包」](https://www.vista.tw/blog/ai-era-responsibility-package?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |
 | [当每家 AI 公司都发给你一个助理：2026 年 AI 助理开放潮带来的六个冲击](https://www.vista.tw/blog/ai-assistant-wave-impact?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md)、[08](stations/08-career.md) |
 | [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/) | [09](stations/09-ai.md)、[01](stations/01-efficiency.md) |

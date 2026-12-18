@@ -1318,5 +1318,9 @@
   "ai-small-team-divide-by-task": {
     "title": "I Built Myself a Small AI Team, Divided by Task, Not by Function",
     "takeaway": "Give each line of work its own AI assistant; splitting by task keeps rules and context from interfering with each other."
+  },
+  "ai-era-responsibility-package": {
+    "title": "In the AI Era, a \"Responsibility Package\" Matters More Than Learning New Tools",
+    "takeaway": "AI makes skill packages built on the old division of labor obsolete; the judgment to own the outcome is your real moat at work."
   }
 }

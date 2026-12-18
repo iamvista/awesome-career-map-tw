@@ -25,8 +25,8 @@
 | [第 05 站｜年終考核與目標設定](../stations/05-review.md) | 24 | 3 |
 | [第 06 站｜升遷與帶團隊](../stations/06-promotion.md) | 29 | 1 |
 | [第 07 站｜求職：履歷與面試](../stations/07-job-search.md) | 20 | 3 |
-| [第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md) | 89 | 1 |
-| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 96 | 1 |
+| [第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md) | 90 | 1 |
+| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 97 | 1 |
 
 ---
 

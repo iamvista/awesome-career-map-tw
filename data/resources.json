@@ -6153,5 +6153,25 @@
     "takeaway": "一條工作線配一個 AI 助理，按任務切開，規則與上下文才不互相干擾",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai-era-responsibility-package",
+    "kind": "article",
+    "title": "AI 時代，比學新工具更重要的是安裝「責任包」",
+    "url": "https://www.vista.tw/blog/ai-era-responsibility-package",
+    "date": "2026-12-18",
+    "creator": "vista",
+    "stations": [
+      "ai",
+      "career"
+    ],
+    "roles": [
+      "newbie",
+      "staff",
+      "midcareer"
+    ],
+    "takeaway": "AI 淘汰的是舊分工的技能包，能對結果負責的判斷力才是職場護城河",
+    "featured": false,
+    "paid": false
   }
 ]
