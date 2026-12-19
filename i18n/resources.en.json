@@ -1322,5 +1322,9 @@
   "ai-era-responsibility-package": {
     "title": "In the AI Era, a \"Responsibility Package\" Matters More Than Learning New Tools",
     "takeaway": "AI makes skill packages built on the old division of labor obsolete; the judgment to own the outcome is your real moat at work."
+  },
+  "ai-assistant-30-rules-privacy": {
+    "title": "Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?",
+    "takeaway": "Rules you give an AI are only discipline; permissions and approvals are what actually protect personal data and company secrets."
   }
 }

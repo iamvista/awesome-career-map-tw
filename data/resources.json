@@ -6173,5 +6173,23 @@
     "takeaway": "AI 淘汰的是舊分工的技能包，能對結果負責的判斷力才是職場護城河",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "ai-assistant-30-rules-privacy",
+    "kind": "article",
+    "title": "給 AI 助理立三十條規矩，能擋住個資外洩嗎？",
+    "url": "https://www.vista.tw/blog/ai-assistant-30-rules-privacy",
+    "date": "2026-12-19",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "manager"
+    ],
+    "takeaway": "交代給 AI 的規則只是紀律，權限與核准才守得住個資與企業機密",
+    "featured": false,
+    "paid": false
   }
 ]

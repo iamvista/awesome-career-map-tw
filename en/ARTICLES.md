@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-221 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
+222 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
 
-## 2026 (101)
+## 2026 (102)
 
 | Article | Station |
 |---|---|
+| [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/en/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md) |
 | [A 30-Minute Year-End Review with AI: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/en/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=en) | [05](stations/05-review.md), [09](stations/09-ai.md) |
 | [In the AI Era, a "Responsibility Package" Matters More Than Learning New Tools](https://www.vista.tw/en/blog/ai-era-responsibility-package?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [08](stations/08-career.md) |
 | [I Built Myself a Small AI Team, Divided by Task, Not by Function](https://www.vista.tw/en/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md), [01](stations/01-efficiency.md) |

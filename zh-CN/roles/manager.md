@@ -57,11 +57,11 @@
 - ⭐ [活用 AI 的起点不是挑工具，而是拆解工作流程：写给 AI agent 与 vibe coding 元年的你](https://www.vista.tw/blog/ai-agent-era-decompose-your-workflow?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：活用 AI 的起点不是挑工具，而是先拆解自己的工作流程
 - ⭐ [还在跟 AI 抢工作？学会带 AI 同事，你才有被加薪与升职的资格](https://www.youtube.com/watch?v=wbxBRtS-L_E)（自制节目・Vista Cheng，2025）：别跟 AI 抢工作，学会带 AI 同事，才有加薪升职的本钱
 - ⭐ [预见未来的 AI 工作术（线上迷你课）](https://share.minicoursegenerator.com/yu-jian-wei-lai-de-aigong-zuo-shu-f61ca7)（课程）：七章十八课，把 AI 接进日常工作流程，重塑 AI 时代的职涯竞争力
+- [给 AI 助理立三十条规矩，能挡住个资外泄吗？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：交代给 AI 的规则只是纪律，权限与核准才守得住个资与企业机密
 - [我替自己组了一支 AI 小团队，分工的单位是任务](https://www.vista.tw/blog/ai-small-team-divide-by-task?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：一条工作线配一个 AI 助理，按任务切开，规则与上下文才不互相干扰
 - [Vista 选书试刊：明年先别急着订目标，先盘点你的十二项任务](https://www.vista.tw/blog/vista-book-picks-work-reorganized?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先把十二项任务分成 AI 可做、人机协作、需人判断三类，再订明年目标
 - [年终检讨报告，AI 帮大忙](https://www.vista.tw/blog/ai-year-end-marketing-review?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：让 AI 交叉比对全年报表并压力测试企画，年终检讨与预算提案更有底气
 - [AI 情报转译，扩大竞争力](https://www.vista.tw/blog/ai-intel-translation-competitiveness?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：先定义情报用途再教 AI 转译，让产业资讯真正变成内部行动
-- [AI 时代的专案经理该何去何从？从日本 JSOL 一场「利益」定义之争，看懂 PM 的五个新基本功](https://www.vista.tw/blog/ai-era-project-manager-skills?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn)（2026）：AI 接手进度追踪后，PM 的价值在翻译业务语言与定义问题
 
 看这一站的全部资源：[第 09 站｜AI 时代的职场力](../stations/09-ai.md)
 
