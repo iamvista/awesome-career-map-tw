@@ -26,7 +26,7 @@
 | [第 06 站｜升遷與帶團隊](../stations/06-promotion.md) | 29 | 1 |
 | [第 07 站｜求職：履歷與面試](../stations/07-job-search.md) | 20 | 3 |
 | [第 08 站｜談薪、轉職與職涯規劃](../stations/08-career.md) | 90 | 1 |
-| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 98 | 1 |
+| [第 09 站｜AI 時代的職場力](../stations/09-ai.md) | 99 | 1 |
 
 ---
 

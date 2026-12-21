@@ -28,7 +28,7 @@ Author, speaker and solo-company operator, and maintainer of this map. He has be
 | [Station 06 · Promotion and Leading a Team](../stations/06-promotion.md) | 29 | 1 |
 | [Station 07 · Job Hunting: Résumés and Interviews](../stations/07-job-search.md) | 20 | 3 |
 | [Station 08 · Salary Talks, Job Changes and Career Planning](../stations/08-career.md) | 90 | 1 |
-| [Station 09 · Career Skills for the AI Era](../stations/09-ai.md) | 98 | 1 |
+| [Station 09 · Career Skills for the AI Era](../stations/09-ai.md) | 99 | 1 |
 
 ---
 

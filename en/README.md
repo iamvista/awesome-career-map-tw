@@ -14,7 +14,7 @@ Workplace experience scattered across blogs, newsletters, courses and interview 
 The map starts from the workplace articles, courses, interviews and career toolkits of Vista Cheng (鄭緯筌). Other workplace trainers, career coaches and HR professionals are welcome to [join the map](JOIN.md) or [recommend a career resource you find useful](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 stations | 222 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
+10 stations | 223 articles and newsletters | 76 videos and podcasts | 5 slide decks | 19 free tools and courses | 10 paid extras | 2 authors
 <!-- END:stats -->
 
 ---
@@ -68,7 +68,7 @@ The map starts from the workplace articles, courses, interviews and career toolk
 - **[Station 06 · Promotion and Leading a Team](stations/06-promotion.md)** (30 items + 1 paid): From doing your own work well to getting work done through others: the skills to build before a promotion, how new managers lead people, and coaching conversations.
 - **[Station 07 · Job Hunting: Résumés and Interviews](stations/07-job-search.md)** (20 items + 3 paid): Organize your real experience into material, write a résumé that holds up to follow-up questions, and prepare stories you can tell in an interview.
 - **[Station 08 · Salary Talks, Job Changes and Career Planning](stations/08-career.md)** (90 items + 1 paid): Compare offers, open a salary negotiation, decide whether to change tracks, and keep a second curve open for yourself ten years from now.
-- **[Station 09 · Career Skills for the AI Era](stations/09-ai.md)** (104 items + 1 paid): Use AI to break down your workflow and hand off chores, while building the judgment, questioning and communication skills AI can't replace.
+- **[Station 09 · Career Skills for the AI Era](stations/09-ai.md)** (105 items + 1 paid): Use AI to break down your workflow and hand off chores, while building the judgment, questioning and communication skills AI can't replace.
 <!-- END:stations -->
 
 **Not sure where to begin? Try these first:**

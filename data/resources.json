@@ -6191,5 +6191,23 @@
     "takeaway": "交代給 AI 的規則只是紀律，權限與核准才守得住個資與企業機密",
     "featured": false,
     "paid": false
+  },
+  {
+    "id": "2027-embrace-ai-future-of-jobs",
+    "kind": "article",
+    "title": "走進 2027，怎麼看待 AI 才不會被時代推著走？從世界經濟論壇《2027 未來就業報告》理解的五件事",
+    "url": "https://www.vista.tw/blog/2027-embrace-ai-future-of-jobs",
+    "date": "2026-12-19",
+    "creator": "vista",
+    "stations": [
+      "ai"
+    ],
+    "roles": [
+      "staff",
+      "switcher"
+    ],
+    "takeaway": "從就業報告看懂技能需求的變化，練好 AI 素養，也累積看得見的成果",
+    "featured": false,
+    "paid": false
   }
 ]

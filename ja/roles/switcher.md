@@ -51,13 +51,13 @@
 AI で仕事の流れを分解して雑務を手放しつつ、AI に代えられない判断力、問う力、伝える力を鍛える。
 
 - ⭐ [EP163｜パーソナルブランドの専門家・鄭緯筌が語る AI と就職：AI 時代のセルフマーケティング戦略｜職場冰淇淋](https://www.youtube.com/watch?v=R-gHyc9mRo8)（インタビュー・品碩創新・職場冰淇淋、2024）：AI 時代の履歴書の書き方と自己マーケティング。中年の転職にも使える。
+- [2027 年、時代に流されずに AI と向き合うには：世界経済フォーラム「仕事の未来レポート 2027」から読み解く五つのこと](https://www.vista.tw/ja/blog/2027-embrace-ai-future-of-jobs?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：レポートから求められるスキルの変化を読み取り、AI リテラシーを磨きながら、目に見える成果を積み重ねよう。
 - [文系学生はAI時代にどのように足がかりを得ることができるのでしょうか？ あなたの強みはあなたが思っているよりも強いです](https://www.vista.tw/ja/blog/liberal-arts-ai-era-positioning?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：文系の批判的思考、曖昧さへの対応、物語る力こそ、AI 時代の強みになる。
 - [PMの美しさと悲しさ：AI時代、プロダクトマネージャーは更迭されるか、アップグレードを余儀なくされるのか？](https://www.vista.tw/ja/blog/pm-beautiful-sorrow-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2026）：AI がプロダクトマネージャーの役割を変える。調整役から作り手へ、三層の能力アップグレード。
 - [Vista ニュースレター No.81：AI ツールを活用してキャリアの競争力を高める](https://iamvista.substack.com/p/vista-no81-ai)（2025）：AI で履歴書を書く5つのコツと、模擬面接を含む4週間の就職活動プラン。
 - [職場革命: ChatGPT で非の打ちどころのない履歴書を作成する](https://www.vista.tw/ja/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2024）：ChatGPT で目標を明確にし、実績とキーワードを際立たせて履歴書を磨く。
 - [ChatGPT を上手に使って、作業パスを変更するための提案を提供する](https://www.vista.tw/ja/blog/use-chatgpt-skillfully-to-provide-suggestions?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2024）：キャリアチェンジの前に、ChatGPT に能力の棚卸し、業界調査、進路の計画を手伝ってもらう。
 - [パーソナルブランドのつくり方｜オンラインキャリア講座【完全版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講演・1111人力銀行、2023）：なぜ会社員にもパーソナルブランドが必要なのか、そして AI でどう築くか。
-- [AI コピーライティングを使用して自分自身を売り込む: オンライン履歴書健康クリニック](https://www.vista.tw/ja/blog/use-ai-copywriting-to-market-yourself?utm_source=github&utm_medium=career-map&utm_campaign=ja)（2023）：AI のコピーライティング力で履歴書を診断し、面接官に自分を売り込む。
 
 このステップのすべてのリソース：[ステップ 09｜AI 時代の仕事力](../stations/09-ai.md)
 

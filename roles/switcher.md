@@ -49,13 +49,13 @@
 用 AI 拆解工作流程、交出雜事，同時練好 AI 取代不了的判斷力、提問力與溝通力。
 
 - ⭐ [EP163｜個人品牌專家鄭緯筌談AI與求職：AI時代的自我行銷策略](https://www.youtube.com/watch?v=R-gHyc9mRo8)（訪談・品碩創新・職場冰淇淋，2024）：AI 時代怎麼寫履歷、做自我行銷，中年轉職也適用
+- [走進 2027，怎麼看待 AI 才不會被時代推著走？從世界經濟論壇《2027 未來就業報告》理解的五件事](https://www.vista.tw/blog/2027-embrace-ai-future-of-jobs?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：從就業報告看懂技能需求的變化，練好 AI 素養，也累積看得見的成果
 - [文科生在 AI 時代如何立足？你的優勢比你想的更強大](https://www.vista.tw/blog/liberal-arts-ai-era-positioning?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：文科生的批判思維、模糊處理與說故事能力，正是 AI 時代的優勢
 - [PM 的美麗與哀愁：AI 時代，產品經理會被取代還是被迫升級？](https://www.vista.tw/blog/pm-beautiful-sorrow-ai-era?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2026）：AI 重塑產品經理角色，從協調者轉型為建造者的三層能力升級
 - [Vista電子報 No.81：善用 AI 工具，打造你的職涯競爭力](https://iamvista.substack.com/p/vista-no81-ai)（2025）：用 AI 寫履歷的五個訣竅與四週求職計畫，含模擬面試
 - [職場革命：運用ChatGPT打造無懈可擊的履歷](https://www.vista.tw/blog/workplace-revolution-build-an-impeccable-resume?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2024）：用 ChatGPT 釐清目標、凸顯成就與關鍵詞，優化自己的履歷
 - [巧用ChatGPT，為轉換工作跑道出謀劃策](https://www.vista.tw/blog/use-chatgpt-skillfully-to-provide-suggestions?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2024）：轉換跑道前讓 ChatGPT 幫你盤點能力、研究產業與規劃路徑
 - [如何打造個人品牌｜線上職涯講座【完整版】](https://www.youtube.com/watch?v=nfMNR67JGx4)（講座・1111人力銀行，2023）：為什麼上班族也需要個人品牌，以及如何善用 AI 打造
-- [用AI文案力行銷自己：線上履歷健診](https://www.vista.tw/blog/use-ai-copywriting-to-market-yourself?utm_source=github&utm_medium=career-map&utm_campaign=zh)（2023）：用 AI 文案力健診履歷，把自己行銷給面試官
 
 看這一站的全部資源：[第 09 站｜AI 時代的職場力](../stations/09-ai.md)
 
