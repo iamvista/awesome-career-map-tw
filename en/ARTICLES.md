@@ -4,12 +4,13 @@
 
 > Most resources on this map are in Traditional Chinese. Article links point to the English translations on vista.tw; videos and tools are in Chinese.
 
-223 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
+224 articles by year, newest first. Links point to the English translations on vista.tw. To browse by workplace problem, pick a station from the [overview](README.md).
 
-## 2026 (103)
+## 2026 (104)
 
 | Article | Station |
 |---|---|
+| [Don't Rush to Write New Year's Goals. First, Name Where You Are Stuck](https://www.vista.tw/en/blog/name-where-you-are-stuck?utm_source=github&utm_medium=career-map&utm_campaign=en) | [05](stations/05-review.md) |
 | [Can 30 Rules for Your AI Assistant Stop Personal Data Leaks?](https://www.vista.tw/en/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md) |
 | [Stepping Into 2027 Without Being Swept Along by AI: Five Takeaways from the World Economic Forum's Future of Jobs Report 2027](https://www.vista.tw/en/blog/2027-embrace-ai-future-of-jobs?utm_source=github&utm_medium=career-map&utm_campaign=en) | [09](stations/09-ai.md) |
 | [A 30-Minute Year-End Review with AI: Six Steps to Recover 2026 and Pick Your Three Priorities for 2027 (Free Prompt Pack)](https://www.vista.tw/en/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=en) | [05](stations/05-review.md), [09](stations/09-ai.md) |

@@ -2,12 +2,13 @@
 
 # 全部文章
 
-共 223 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
+共 224 篇，依发表年份排列，新的在前。想照职场问题找，请回[总览](README.md)挑一站。
 
-## 2026（103）
+## 2026（104）
 
 | 文章 | 站别 |
 |---|---|
+| [新年目标别急着写，先写下你卡在哪一关](https://www.vista.tw/blog/name-where-you-are-stuck?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [05](stations/05-review.md) |
 | [给 AI 助理立三十条规矩，能挡住个资外泄吗？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md) |
 | [走进 2027，怎么看待 AI 才不会被时代推着走？从世界经济论坛《2027 未来就业报告》理解的五件事](https://www.vista.tw/blog/2027-embrace-ai-future-of-jobs?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [09](stations/09-ai.md) |
 | [30 分钟用 AI 做年度回顾：六个步骤找回 2026 年，选出 2027 年最重要的三件事（附免费提示词包）](https://www.vista.tw/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=zh-cn) | [05](stations/05-review.md)、[09](stations/09-ai.md) |
