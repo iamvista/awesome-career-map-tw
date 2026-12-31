@@ -24,7 +24,7 @@ Author, speaker and solo-company operator, and maintainer of this map. He has be
 | [Station 02 · Managing Time and Energy](../stations/02-time.md) | 40 | 1 |
 | [Station 03 · Communication, Presentations and Workplace Writing](../stations/03-communication.md) | 59 | 2 |
 | [Station 04 · Managing Up and Reporting Your Work](../stations/04-managing-up.md) | 16 | 3 |
-| [Station 05 · Performance Reviews and Goal Setting](../stations/05-review.md) | 24 | 3 |
+| [Station 05 · Performance Reviews and Goal Setting](../stations/05-review.md) | 25 | 3 |
 | [Station 06 · Promotion and Leading a Team](../stations/06-promotion.md) | 29 | 1 |
 | [Station 07 · Job Hunting: Résumés and Interviews](../stations/07-job-search.md) | 20 | 3 |
 | [Station 08 · Salary Talks, Job Changes and Career Planning](../stations/08-career.md) | 90 | 1 |

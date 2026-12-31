@@ -22,7 +22,7 @@
 | [第 02 站｜时间与精力管理](../stations/02-time.md) | 40 | 1 |
 | [第 03 站｜沟通、简报与职场写作](../stations/03-communication.md) | 59 | 2 |
 | [第 04 站｜向上管理与工作报告](../stations/04-managing-up.md) | 16 | 3 |
-| [第 05 站｜年终考核与目标设定](../stations/05-review.md) | 24 | 3 |
+| [第 05 站｜年终考核与目标设定](../stations/05-review.md) | 25 | 3 |
 | [第 06 站｜升迁与带团队](../stations/06-promotion.md) | 29 | 1 |
 | [第 07 站｜求职：履历与面试](../stations/07-job-search.md) | 20 | 3 |
 | [第 08 站｜谈薪、转职与职涯规划](../stations/08-career.md) | 90 | 1 |

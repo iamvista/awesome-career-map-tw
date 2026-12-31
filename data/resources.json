@@ -56,6 +56,24 @@
     "paid": false
   },
   {
+    "id": "name-where-you-are-stuck",
+    "kind": "article",
+    "title": "新年目標別急著寫，先寫下你卡在哪一關",
+    "url": "https://www.vista.tw/blog/name-where-you-are-stuck",
+    "date": "2026-12-31",
+    "creator": "vista",
+    "stations": [
+      "review"
+    ],
+    "roles": [
+      "staff",
+      "newbie"
+    ],
+    "takeaway": "先找出自己卡在哪一關，再把目標改寫成「如果，就」的行動計畫",
+    "featured": false,
+    "paid": false
+  },
+  {
     "id": "ai-annual-review-30-minutes",
     "kind": "article",
     "title": "30 分鐘用 AI 做年度回顧：六個步驟找回 2026 年，選出 2027 年最重要的三件事（附免費提示詞包）",

@@ -4,12 +4,13 @@
 
 > 本マップのリソースの多くは繁体字中国語です。記事のリンク先は vista.tw の日本語訳で、動画とツールは中国語です。
 
-223 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
+224 本を年ごとに新しい順で並べています。リンク先は vista.tw の日本語訳です。仕事の悩みから探すときは、[トップ](README.md)でステップを選んでください。
 
-## 2026（103）
+## 2026（104）
 
 | 記事 | ステップ |
 |---|---|
+| [新年の目標を急いで書く前に、どこでつまずいているのかを書き出そう](https://www.vista.tw/ja/blog/name-where-you-are-stuck?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [05](stations/05-review.md) |
 | [AI アシスタントに 30 のルールを課せば、個人情報の漏えいは防げるのか？](https://www.vista.tw/ja/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md) |
 | [2027 年、時代に流されずに AI と向き合うには：世界経済フォーラム「仕事の未来レポート 2027」から読み解く五つのこと](https://www.vista.tw/ja/blog/2027-embrace-ai-future-of-jobs?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [09](stations/09-ai.md) |
 | [AIで30分の年間振り返り：6つのステップで2026年を取り戻し、2027年に最も大切な3つを選ぶ（無料プロンプト集つき）](https://www.vista.tw/ja/blog/ai-annual-review-30-minutes?utm_source=github&utm_medium=career-map&utm_campaign=ja) | [05](stations/05-review.md)、[09](stations/09-ai.md) |
